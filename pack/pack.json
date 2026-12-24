@@ -1,0 +1,36 @@
+{
+  "id": "csm",
+  "name": "Chaos Space Marines",
+  "value": 14,
+  "donor": "SpaceMarine",
+  "heroes": [
+    {
+      "id": "unit_csm_lord",
+      "donor": "unit_spm_termcptuniq_default",
+      "name": "Chaos Lord",
+      "card": "lord",
+      "blurb": "Warlord of the traitor legions (Terminator Captain rules)."
+    },
+    {
+      "id": "unit_csm_sorcerer",
+      "donor": "unit_spm_chflibruniq_default",
+      "name": "Sorcerer",
+      "card": "sorcerer",
+      "blurb": "Master of the warp (Chief Librarian rules)."
+    },
+    {
+      "id": "unit_csm_apostle",
+      "donor": "unit_spm_chaplainuniq_default",
+      "name": "Dark Apostle",
+      "card": "apostle",
+      "blurb": "Preacher of the ruinous powers (Chaplain rules)."
+    },
+    {
+      "id": "unit_csm_champion",
+      "donor": "unit_spm_phoboscptuniq_default",
+      "name": "Aspiring Champion",
+      "card": "champion",
+      "blurb": "Raider captain (Phobos Captain rules)."
+    }
+  ]
+}

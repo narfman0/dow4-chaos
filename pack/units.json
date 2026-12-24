@@ -1,0 +1,20 @@
+{
+  "units": [
+    {
+      "id": "unit_csm_lord",
+      "donor": "unit_spm_termcptuniq_default"
+    },
+    {
+      "id": "unit_csm_sorcerer",
+      "donor": "unit_spm_chflibruniq_default"
+    },
+    {
+      "id": "unit_csm_apostle",
+      "donor": "unit_spm_chaplainuniq_default"
+    },
+    {
+      "id": "unit_csm_champion",
+      "donor": "unit_spm_phoboscptuniq_default"
+    }
+  ]
+}
