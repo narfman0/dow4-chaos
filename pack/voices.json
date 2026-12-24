@@ -1,0 +1,69 @@
+{
+  "ids": {
+    "_infiltrat": [
+      "renegades"
+    ],
+    "_intercessor": [
+      "aspiring"
+    ],
+    "_eradic": [
+      "aspiring"
+    ],
+    "_infernus": [
+      "plague_marines"
+    ],
+    "_asintercessor": [
+      "aspiring"
+    ],
+    "_asintjumppack": [
+      "raptor"
+    ],
+    "_bladeguard": [
+      "possessed_alternative"
+    ],
+    "_eliminator": [
+      "noise_marines"
+    ],
+    "_terminator": [
+      "terminators"
+    ],
+    "_outrider": [
+      "biker"
+    ],
+    "_dreadnoughtrdm": [
+      "dreadnought"
+    ],
+    "_invictor": [
+      "dreadnought"
+    ],
+    "_gladiator": [
+      "chaos_landraider"
+    ],
+    "_repulsorexec": [
+      "chaos_landraider"
+    ],
+    "_primarch": [
+      "demon_prince"
+    ],
+    "_termcptuniq": [
+      "lord_terminator"
+    ],
+    "_chflibruniq": [
+      "sorcerer_lord",
+      "sorceror_lord"
+    ],
+    "_chaplainuniq": [
+      "aspiring_sorcerer"
+    ],
+    "_phoboscptuniq": [
+      "lord_khorne"
+    ]
+  },
+  "default": [
+    "aspiring"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}
