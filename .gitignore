@@ -6,3 +6,4 @@ src/
 *.png
 !docs/*.png
 __pycache__/
+pack/art.tsv

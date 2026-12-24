@@ -40,9 +40,129 @@
     "bdg_csm_turretlarge": "Hellfire Turret"
   },
   "words": [
-    ["Space Marines", "Chaos Space Marines"],
-    ["Space Marine", "Chaos Space Marine"],
-    ["Drop Pod", "Dreadclaw"],
-    ["Chapter", "Warband"]
+    [
+      "Invictor Tactical Warsuit Squad",
+      "Defiler"
+    ],
+    [
+      "Redemptor Dreadnought Squad",
+      "Hellbrute"
+    ],
+    [
+      "Assault Intercessor Squad",
+      "Khorne Berzerkers"
+    ],
+    [
+      "Invictor Tactical Warsuit",
+      "Defiler"
+    ],
+    [
+      "Bladeguard Veteran Squad",
+      "Chosen"
+    ],
+    [
+      "Redemptor Dreadnought",
+      "Hellbrute"
+    ],
+    [
+      "Assault Intercessor",
+      "Khorne Berzerkers"
+    ],
+    [
+      "Bladeguard Veteran",
+      "Chosen"
+    ],
+    [
+      "Infiltrator Squad",
+      "Cultists"
+    ],
+    [
+      "Intercessor Squad",
+      "Chaos Space Marines"
+    ],
+    [
+      "Thunderhawk Relay",
+      "Warp Gate"
+    ],
+    [
+      "Hammerfall Bunker",
+      "Hellfire Turret"
+    ],
+    [
+      "Eliminator Squad",
+      "Noise Marines"
+    ],
+    [
+      "Eradicator Squad",
+      "Havocs"
+    ],
+    [
+      "Terminator Squad",
+      "Chaos Terminators"
+    ],
+    [
+      "Tarantula Turret",
+      "Heavy Bolter Turret"
+    ],
+    [
+      "Chapel Barracks",
+      "Chaos Temple"
+    ],
+    [
+      "Space Marines",
+      "Chaos Space Marines"
+    ],
+    [
+      "Auspex Shrine",
+      "Listening Post"
+    ],
+    [
+      "Space Marine",
+      "Chaos Space Marine"
+    ],
+    [
+      "Chapter Keep",
+      "Desecrated Stronghold"
+    ],
+    [
+      "Infiltrator",
+      "Cultists"
+    ],
+    [
+      "Intercessor",
+      "Chaos Space Marines"
+    ],
+    [
+      "Eliminator",
+      "Noise Marines"
+    ],
+    [
+      "Eradicator",
+      "Havocs"
+    ],
+    [
+      "Terminator",
+      "Chaos Terminators"
+    ],
+    [
+      "Strategium",
+      "Sacrificial Circle"
+    ],
+    [
+      "Drop Pod",
+      "Dreadclaw"
+    ],
+    [
+      "Chapter",
+      "Warband"
+    ],
+    [
+      "Armoury",
+      "Machine Pit"
+    ],
+    [
+      "Sanctum",
+      "Daemon Pit"
+    ]
   ]
 }

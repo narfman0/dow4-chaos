@@ -1,4 +1,598 @@
 {
-  "models": {},
-  "units": {}
+  "models": {
+    "cultist": {
+      "source": "cultist",
+      "height": 4.75,
+      "idle": [
+        "2hand_idle_1",
+        "2hand_idle_2",
+        "2hand_idle_3"
+      ],
+      "move": [
+        "2hand_run",
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "marine_heavy_bolter_melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "2hand_fire",
+        "2hand_fire_overlay"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "chaos_marine": {
+      "source": "chaos_marine",
+      "height": 5.52,
+      "idle": [
+        "idle_01_lc",
+        "idle_01_power_fist",
+        "idle_02_lc"
+      ],
+      "move": [
+        "claw_run",
+        "marine_heavy_bolter_run_1"
+      ],
+      "melee": [
+        "claw_melee_1",
+        "claw_melee_2",
+        "claw_melee_3"
+      ],
+      "fire": [
+        "fire",
+        "fire_2"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ]
+    },
+    "plague_marine": {
+      "source": "plague_marine",
+      "height": 5.52,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_run_1"
+      ],
+      "fire": [
+        "idle_firing_bolter_1",
+        "idle_firing_bolter_2"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "berzerker": {
+      "source": "berzerker",
+      "height": 4.69,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_firing_1"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "raptor": {
+      "source": "raptor",
+      "height": 5.59,
+      "idle": [
+        "fly_idle",
+        "fly_idle_flamer",
+        "idle_1"
+      ],
+      "move": [
+        "claw_run",
+        "fly_climb"
+      ],
+      "melee": [
+        "claw_melee_1",
+        "claw_melee_2",
+        "claw_melee_3"
+      ],
+      "fire": [
+        "idle_firing_flamer",
+        "idle_firing_melta_gun"
+      ],
+      "die": [
+        "die",
+        "die_2",
+        "die_3"
+      ]
+    },
+    "possessed": {
+      "source": "possessed",
+      "height": 4.66,
+      "idle": [
+        "idle_1"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "idle_fire"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "noise_marine": {
+      "source": "noise_marine",
+      "height": 5.52,
+      "idle": [
+        "bm_idle_1",
+        "bm_idle_2",
+        "bm_idle_3"
+      ],
+      "move": [
+        "bm_move_run",
+        "move_run_1"
+      ],
+      "melee": [
+        "bm_melee_1",
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "bm_idle_firing_aslt",
+        "bm_idle_firing_hvy"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "terminator": {
+      "source": "terminator",
+      "height": 5.52,
+      "idle": [
+        "assault_cannon_idle_1",
+        "assault_cannon_idle_2",
+        "assault_cannon_idle_3"
+      ],
+      "move": [
+        "assault_cannon_run_1",
+        "run_1"
+      ],
+      "melee": [
+        "assault_cannon_melee_run_1",
+        "claw_melee_1",
+        "claw_melee_2"
+      ],
+      "fire": [
+        "assault_cannon_idle_fire_1",
+        "fire_1"
+      ],
+      "die": [
+        "assault_cannon_die_1",
+        "die_1"
+      ]
+    },
+    "biker": {
+      "source": "biker",
+      "height": 2.65,
+      "idle": [
+        "copy of idle_1",
+        "grenade_idle",
+        "idle_1"
+      ],
+      "move": [
+        "pistolrun",
+        "pistolrun_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "fire",
+        "fire_heavy_bolter"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ]
+    },
+    "dreadnought": {
+      "source": "dreadnought",
+      "height": 4.14,
+      "idle": [
+        "idle_1",
+        "turn_idle_1",
+        "weapon_left_idle"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "weapon_r_fire_autocannon",
+        "weapon_r_fire_heavy_bolter"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "defiler": {
+      "source": "defiler",
+      "height": 7.67,
+      "idle": [
+        "banner_motion_idle",
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "fire_havoc",
+        "fire_lascannon_right"
+      ],
+      "die": [
+        "die"
+      ]
+    },
+    "predator": {
+      "source": "predator",
+      "height": 3.71,
+      "idle": [
+        "gunner_idle_1",
+        "gunner_idle_2",
+        "gunner_idle_3"
+      ],
+      "move": [
+        "plume_run"
+      ],
+      "fire": [
+        "fire_main_autocannon",
+        "fire_main_lascannon"
+      ],
+      "die": [
+        "death_2",
+        "die_1",
+        "gunner_die"
+      ]
+    },
+    "vindicator": {
+      "source": "vindicator",
+      "height": 3.2,
+      "idle": [
+        "gunner_idle_1",
+        "gunner_idle_2",
+        "gunner_idle_3"
+      ],
+      "move": [
+        "plume_run"
+      ],
+      "fire": [
+        "gunner_fire",
+        "havoc_firing"
+      ],
+      "die": [
+        "death_1",
+        "death_2",
+        "gunner_die"
+      ]
+    },
+    "land_raider": {
+      "source": "land_raider",
+      "height": 4.2,
+      "idle": [
+        "gunner_idle_1",
+        "gunner_idle_2",
+        "gunner_idle_3"
+      ],
+      "move": [
+        "plume_run"
+      ],
+      "fire": [
+        "fire_left",
+        "fire_main"
+      ],
+      "die": [
+        "death_1",
+        "death_2",
+        "gunner_die"
+      ]
+    },
+    "daemon_prince": {
+      "source": "daemon_prince",
+      "height": 6.1,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ]
+    },
+    "lord": {
+      "source": "lord",
+      "height": 6.48,
+      "idle": [
+        "assault_cannon_idle_overlay_1",
+        "assault_cannon_idle_overlay_2",
+        "idle_1"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "assault_cannon_melee_overlay",
+        "melee_1",
+        "melee_1_chain_axe"
+      ],
+      "fire": [
+        "assault_cannon_idle_fire_overlay_1",
+        "fire_1"
+      ],
+      "die": [
+        "assault_cannon_die_1",
+        "die_1",
+        "heavy_flamer_die_1"
+      ]
+    },
+    "sorcerer": {
+      "source": "sorcerer",
+      "height": 2.97,
+      "idle": [
+        "idle_1_overlay",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_1",
+        "single_player_talk_walk_icon_1"
+      ],
+      "melee": [
+        "daemon_hammer_melee_2",
+        "daemon_hammer_melee_3",
+        "librarian_force_weapon_melee_1"
+      ],
+      "fire": [
+        "fire",
+        "moving_fire"
+      ],
+      "die": [
+        "die_1"
+      ]
+    },
+    "apostle": {
+      "source": "apostle",
+      "height": 5.49,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1",
+        "plume_run"
+      ],
+      "melee": [
+        "melee_attack_1",
+        "melee_attack_2",
+        "melee_attack_3"
+      ],
+      "fire": [
+        "idle_bolter_firing",
+        "idle_firing"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ]
+    },
+    "champion": {
+      "source": "champion",
+      "height": 3.39,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_1",
+        "single_player_talking_walk_1"
+      ],
+      "melee": [
+        "daemon_hammer_melee_1",
+        "daemon_hammer_melee_2",
+        "daemon_hammer_melee_3"
+      ],
+      "fire": [
+        "fire",
+        "moving_fire"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ]
+    },
+    "bld_hq": {
+      "source": "bld_hq",
+      "height": 7.88,
+      "idle": [
+        "IDLE_1"
+      ]
+    },
+    "bld_temple": {
+      "source": "bld_temple",
+      "height": 8.0,
+      "idle": [
+        "FACE_IDLE_1"
+      ]
+    },
+    "bld_machine_pit": {
+      "source": "bld_machine_pit",
+      "height": 8.62,
+      "idle": [
+        "IDLE_1"
+      ]
+    },
+    "bld_warp_forge": {
+      "source": "bld_warp_forge",
+      "height": 7.77,
+      "idle": [
+        "idle_01"
+      ]
+    },
+    "bld_circle": {
+      "source": "bld_circle",
+      "height": 3.57,
+      "idle": [
+        "IDLE_1"
+      ]
+    },
+    "bld_warpgate": {
+      "source": "bld_warpgate",
+      "height": 19.61,
+      "idle": [
+        "idle"
+      ]
+    },
+    "bld_listening_post": {
+      "source": "bld_listening_post",
+      "height": 4.79,
+      "idle": [
+        "IDLE_1"
+      ]
+    },
+    "bld_generator": {
+      "source": "bld_generator",
+      "height": 7.24,
+      "idle": [
+        "idle_1"
+      ]
+    },
+    "bld_tower": {
+      "source": "bld_tower",
+      "height": 15.9,
+      "idle": [
+        "idle_01"
+      ]
+    }
+  },
+  "units": {
+    "spm_infiltrat*": "cultist",
+    "mod_spm_infiltrat*": "cultist",
+    "csm_infiltrat*": "cultist",
+    "spm_intercessor*": "chaos_marine",
+    "mod_spm_intercessor*": "chaos_marine",
+    "csm_intercessor*": "chaos_marine",
+    "spm_eradic*": "chaos_marine",
+    "mod_spm_eradic*": "chaos_marine",
+    "csm_eradic*": "chaos_marine",
+    "spm_infernus*": "plague_marine",
+    "mod_spm_infernus*": "plague_marine",
+    "csm_infernus*": "plague_marine",
+    "spm_asintercessor*": "berzerker",
+    "mod_spm_asintercessor*": "berzerker",
+    "csm_asintercessor*": "berzerker",
+    "spm_asintjumppack*": "raptor",
+    "mod_spm_asintjumppack*": "raptor",
+    "csm_asintjumppack*": "raptor",
+    "spm_bladeguard*": "possessed",
+    "mod_spm_bladeguard*": "possessed",
+    "csm_bladeguard*": "possessed",
+    "spm_eliminator*": "noise_marine",
+    "mod_spm_eliminator*": "noise_marine",
+    "csm_eliminator*": "noise_marine",
+    "spm_terminator*": "terminator",
+    "mod_spm_terminator*": "terminator",
+    "csm_terminator*": "terminator",
+    "spm_outrider*": "biker",
+    "mod_spm_outrider*": "biker",
+    "csm_outrider*": "biker",
+    "spm_dreadnoughtrdm*": "dreadnought",
+    "mod_spm_dreadnoughtrdm*": "dreadnought",
+    "csm_dreadnoughtrdm*": "dreadnought",
+    "spm_invictor*": "defiler",
+    "mod_spm_invictor*": "defiler",
+    "csm_invictor*": "defiler",
+    "spm_gladiator_reaper*": "predator",
+    "mod_spm_gladiator_reaper*": "predator",
+    "csm_gladiator_reaper*": "predator",
+    "spm_gladiator_valiant*": "vindicator",
+    "mod_spm_gladiator_valiant*": "vindicator",
+    "csm_gladiator_valiant*": "vindicator",
+    "spm_repulsorexec*": "land_raider",
+    "mod_spm_repulsorexec*": "land_raider",
+    "csm_repulsorexec*": "land_raider",
+    "spm_primarch*": "daemon_prince",
+    "mod_spm_primarch*": "daemon_prince",
+    "csm_primarch*": "daemon_prince",
+    "spm_termcptuniq*": "lord",
+    "mod_spm_termcptuniq*": "lord",
+    "csm_termcptuniq*": "lord",
+    "spm_chflibruniq*": "sorcerer",
+    "mod_spm_chflibruniq*": "sorcerer",
+    "csm_chflibruniq*": "sorcerer",
+    "spm_chaplainuniq*": "apostle",
+    "mod_spm_chaplainuniq*": "apostle",
+    "csm_chaplainuniq*": "apostle",
+    "spm_phoboscptuniq*": "champion",
+    "mod_spm_phoboscptuniq*": "champion",
+    "csm_phoboscptuniq*": "champion",
+    "bdg_csm_hq*": "bld_hq",
+    "bdg_csm_production1*": "bld_temple",
+    "bdg_csm_production2*": "bld_machine_pit",
+    "bdg_csm_production3*": "bld_warp_forge",
+    "bdg_csm_researchcenter*": "bld_circle",
+    "bdg_csm_redeployment*": "bld_warpgate",
+    "bdg_csm_listeningpost*": "bld_listening_post",
+    "bdg_csm_powergenerator*": "bld_generator",
+    "bdg_csm_turretlarge*": "bld_tower"
+  }
 }
