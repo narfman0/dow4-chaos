@@ -5,5 +5,44 @@
     "unit_csm_apostle_name": "Dark Apostle",
     "unit_csm_champion_name": "Aspiring Champion"
   },
-  "words": []
+  "prefixes": {
+    "unit_csm_infiltrat": "Cultists",
+    "unit_csm_intercessor": "Chaos Space Marines",
+    "unit_csm_infernus": "Plague Marines",
+    "unit_csm_asintercessor": "Khorne Berzerkers",
+    "unit_csm_asintjumppack": "Raptors",
+    "unit_csm_bladeguard": "Chosen",
+    "unit_csm_eliminator": "Noise Marines",
+    "unit_csm_eradic": "Havocs",
+    "unit_csm_terminator": "Chaos Terminators",
+    "unit_csm_outrider": "Chaos Bikers",
+    "unit_csm_dreadnoughtrdm": "Hellbrute",
+    "unit_csm_invictor": "Defiler",
+    "unit_csm_gladiator_reaper": "Chaos Predator",
+    "unit_csm_gladiator_valiant": "Chaos Vindicator",
+    "unit_csm_repulsorexec": "Chaos Land Raider",
+    "unit_csm_primarch": "Daemon Prince",
+    "unit_csm_termcptuniq": "Chaos Lord",
+    "unit_csm_chflibruniq": "Sorcerer",
+    "unit_csm_chaplainuniq": "Dark Apostle",
+    "unit_csm_phoboscptuniq": "Aspiring Champion",
+    "bdg_csm_hq": "Desecrated Stronghold",
+    "bdg_csm_production1": "Chaos Temple",
+    "bdg_csm_production2": "Machine Pit",
+    "bdg_csm_production3": "Daemon Pit",
+    "bdg_csm_researchcenter": "Sacrificial Circle",
+    "bdg_csm_redeployment": "Warp Gate",
+    "bdg_csm_droppod": "Dreadclaw",
+    "bdg_csm_listeningpost": "Listening Post",
+    "bdg_csm_powergenerator": "Plasma Generator",
+    "bdg_csm_powernode": "Power Node",
+    "bdg_csm_turretsmall": "Heavy Bolter Turret",
+    "bdg_csm_turretlarge": "Hellfire Turret"
+  },
+  "words": [
+    ["Space Marines", "Chaos Space Marines"],
+    ["Space Marine", "Chaos Space Marine"],
+    ["Drop Pod", "Dreadclaw"],
+    ["Chapter", "Warband"]
+  ]
 }
