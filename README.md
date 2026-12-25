@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Chaos Space Marines** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** Names and commanders only so far: units and buildings still look and play like the donor's.
+**Status:** Tables only. The model, clip, name, number and voice tables are complete drafts (39 models) made from file, mesh and clip names. No art has been built from them and this revision has not been run in the game, so units and buildings still look like the donor's.
 
 ## Commanders
 

@@ -57,6 +57,22 @@
     ],
     "_phoboscptuniq": [
       "lord_khorne"
+    ],
+    "_asint_jumppack": [
+      "raptor"
+    ],
+    "unit_csm_lord": [
+      "lord_terminator"
+    ],
+    "unit_csm_sorcerer": [
+      "sorcerer_lord",
+      "sorceror_lord"
+    ],
+    "unit_csm_apostle": [
+      "aspiring_sorcerer"
+    ],
+    "unit_csm_champion": [
+      "lord_khorne"
     ]
   },
   "default": [

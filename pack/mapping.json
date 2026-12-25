@@ -2,46 +2,42 @@
   "models": {
     "cultist": {
       "source": "cultist",
-      "height": 4.75,
+      "height": 2.1,
       "idle": [
-        "2hand_idle_1",
-        "2hand_idle_2",
-        "2hand_idle_3"
+        "idle_1",
+        "idle_2",
+        "idle_3"
       ],
       "move": [
-        "2hand_run",
         "run_1"
       ],
       "melee": [
-        "melee_1",
-        "marine_heavy_bolter_melee_1",
-        "melee_2"
+        "melee_1"
       ],
       "fire": [
-        "2hand_fire",
-        "2hand_fire_overlay"
+        "fire"
       ],
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "_note": "pistol and sword (vis_laspistol_sword); height estimated"
     },
     "chaos_marine": {
       "source": "chaos_marine",
-      "height": 5.52,
+      "height": 3.15,
       "idle": [
-        "idle_01_lc",
-        "idle_01_power_fist",
-        "idle_02_lc"
+        "idle_1",
+        "idle_2",
+        "idle_3"
       ],
       "move": [
-        "claw_run",
-        "marine_heavy_bolter_run_1"
+        "run_1",
+        "run_2"
       ],
       "melee": [
-        "claw_melee_1",
-        "claw_melee_2",
-        "claw_melee_3"
+        "melee_1_sword",
+        "melee_2_sword"
       ],
       "fire": [
         "fire",
@@ -51,11 +47,32 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "_note": "bolter loadout from the model's own vis table; bind height 2.60 (horns), helmet top 2.05"
+    },
+    "havoc": {
+      "source": "havoc",
+      "height": 3.0,
+      "idle": [
+        "marine_lascannon_idle_1"
+      ],
+      "move": [
+        "marine_heavy_bolter_run_1"
+      ],
+      "melee": [
+        "marine_heavy_bolter_melee_1"
+      ],
+      "fire": [
+        "marine_lascannon_fire"
+      ],
+      "die": [
+        "marine_heavy_bolter_die_1"
+      ],
+      "_note": "same source as chaos_marine, lascannon loadout; bind height 2.46 (horns)"
     },
     "plague_marine": {
       "source": "plague_marine",
-      "height": 5.52,
+      "height": 2.75,
       "idle": [
         "idle_1",
         "idle_2",
@@ -66,21 +83,20 @@
       ],
       "melee": [
         "melee_1",
-        "melee_2",
-        "melee_run_1"
+        "melee_2"
       ],
       "fire": [
-        "idle_firing_bolter_1",
-        "idle_firing_bolter_2"
+        "idle_firing_flamer"
       ],
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "_note": "flamer loadout; the Infernus squad's puppet is spm_intercessor_pyreblaster; height estimated"
     },
     "berzerker": {
       "source": "berzerker",
-      "height": 4.69,
+      "height": 2.75,
       "idle": [
         "idle_1",
         "idle_2",
@@ -100,38 +116,38 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "_note": "axe and bolt pistol, no banner; height estimated"
     },
     "raptor": {
       "source": "raptor",
-      "height": 5.59,
+      "height": 3.0,
       "idle": [
-        "fly_idle",
-        "fly_idle_flamer",
-        "idle_1"
+        "idle_pistol_1",
+        "idle_pistol_2",
+        "idle_pistol_3"
       ],
       "move": [
-        "claw_run",
-        "fly_climb"
+        "run_pistol"
       ],
       "melee": [
-        "claw_melee_1",
-        "claw_melee_2",
-        "claw_melee_3"
+        "melee_1",
+        "melee_2",
+        "melee_3"
       ],
       "fire": [
-        "idle_firing_flamer",
-        "idle_firing_melta_gun"
+        "idle_firing_pistol"
       ],
       "die": [
         "die",
         "die_2",
         "die_3"
-      ]
+      ],
+      "_note": "chainsword and bolt pistol; height estimated"
     },
     "possessed": {
       "source": "possessed",
-      "height": 4.66,
+      "height": 2.8,
       "idle": [
         "idle_1"
       ],
@@ -142,99 +158,90 @@
         "melee_1",
         "melee_2"
       ],
-      "fire": [
-        "idle_fire"
-      ],
+      "fire": [],
       "die": [
         "die_1"
-      ]
+      ],
+      "_note": "one mutation set (claw right, tentacle left); no gun, so shooting plays the melee clips; height estimated"
     },
     "noise_marine": {
       "source": "noise_marine",
-      "height": 5.52,
+      "height": 2.9,
       "idle": [
-        "bm_idle_1",
-        "bm_idle_2",
-        "bm_idle_3"
+        "sb_idle_1",
+        "sb_idle_2",
+        "sb_idle_3"
       ],
       "move": [
-        "bm_move_run",
-        "move_run_1"
+        "sb_move_run"
       ],
       "melee": [
-        "bm_melee_1",
-        "melee_1",
-        "melee_2"
+        "sb_melee_1"
       ],
       "fire": [
-        "bm_idle_firing_aslt",
-        "bm_idle_firing_hvy"
+        "sb_idle_firing_aslt"
       ],
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "_note": "sonic blaster loadout (sb_ clips); height estimated"
     },
     "terminator": {
       "source": "terminator",
-      "height": 5.52,
+      "height": 3.0,
       "idle": [
-        "assault_cannon_idle_1",
-        "assault_cannon_idle_2",
-        "assault_cannon_idle_3"
+        "idle_1",
+        "idle_2",
+        "idle_3"
       ],
       "move": [
-        "assault_cannon_run_1",
         "run_1"
       ],
       "melee": [
-        "assault_cannon_melee_run_1",
-        "claw_melee_1",
-        "claw_melee_2"
+        "melee_1",
+        "melee_2"
       ],
       "fire": [
-        "assault_cannon_idle_fire_1",
-        "fire_1"
+        "fire_1",
+        "fire_2"
       ],
       "die": [
-        "assault_cannon_die_1",
         "die_1"
-      ]
+      ],
+      "_note": "combi-bolter and power fist; every unnamed body part kept; height estimated"
     },
     "biker": {
       "source": "biker",
-      "height": 2.65,
+      "height": 2.6,
       "idle": [
-        "copy of idle_1",
-        "grenade_idle",
-        "idle_1"
+        "idle_1",
+        "idle_2"
       ],
       "move": [
-        "pistolrun",
-        "pistolrun_1"
+        "run_1",
+        "run_2"
       ],
       "melee": [
         "melee_1",
-        "melee_2",
-        "melee_3"
+        "melee_2"
       ],
       "fire": [
-        "fire",
-        "fire_heavy_bolter"
+        "fire"
       ],
       "die": [
         "die_1",
-        "die_2",
-        "die_3"
-      ]
+        "die_2"
+      ],
+      "_note": "twin bolters; the box/cylinder/gengon meshes (bike parts, maybe sidecar guns) cannot be told apart by name and stay on"
     },
-    "dreadnought": {
-      "source": "dreadnought",
-      "height": 4.14,
+    "aspiring_champion": {
+      "source": "aspiring_champion",
+      "height": 2.75,
       "idle": [
         "idle_1",
-        "turn_idle_1",
-        "weapon_left_idle"
+        "idle_2",
+        "idle_3"
       ],
       "move": [
         "run_1"
@@ -245,18 +252,108 @@
         "melee_3"
       ],
       "fire": [
-        "weapon_r_fire_autocannon",
-        "weapon_r_fire_heavy_bolter"
+        "fire"
+      ],
+      "die": [
+        "die_2",
+        "die_3"
+      ],
+      "_note": "squad leader; every clip is borrowed from the Space Marine sergeant and marine models; height estimated"
+    },
+    "berzerker_champion": {
+      "source": "berzerker_champion",
+      "height": 2.75,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_firing_1"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "_note": "squad leader, power axe and bolt pistol; height estimated"
+    },
+    "raptor_champion": {
+      "source": "raptor_champion",
+      "height": 2.9,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "IDLE_FIRE"
+      ],
+      "die": [],
+      "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; height estimated"
+    },
+    "noise_champion": {
+      "source": "noise_champion",
+      "height": 2.8,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "idle_firing"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "_note": "squad leader, power sword and bolt pistol; height estimated"
+    },
+    "dreadnought": {
+      "source": "dreadnought",
+      "height": 6.5,
+      "idle": [
+        "idle_1"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "weapon_r_fire_autocannon"
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "_note": "plain hull (vis_master), left claw, right autocannon; scaled up towards the donor walker's size"
     },
     "defiler": {
       "source": "defiler",
-      "height": 7.67,
+      "height": 5.2,
       "idle": [
-        "banner_motion_idle",
         "idle_1",
         "idle_2"
       ],
@@ -269,79 +366,68 @@
         "melee_3"
       ],
       "fire": [
-        "fire_havoc",
-        "fire_lascannon_right"
+        "fire_overlay_right"
       ],
       "die": [
         "die"
-      ]
+      ],
+      "_note": "autocannon and heavy flamer from the model's own vis table; body clips borrowed from the base-game Defiler; bind height 5.16"
     },
     "predator": {
       "source": "predator",
-      "height": 3.71,
+      "height": 4.0,
       "idle": [
-        "gunner_idle_1",
-        "gunner_idle_2",
-        "gunner_idle_3"
+        "idle_1"
       ],
-      "move": [
-        "plume_run"
-      ],
+      "move": [],
       "fire": [
-        "fire_main_autocannon",
-        "fire_main_lascannon"
+        "fire_main_autocannon"
       ],
       "die": [
-        "death_2",
         "die_1",
-        "gunner_die"
-      ]
+        "death_2"
+      ],
+      "melee": [],
+      "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; height estimated"
     },
     "vindicator": {
       "source": "vindicator",
-      "height": 3.2,
+      "height": 3.7,
       "idle": [
-        "gunner_idle_1",
-        "gunner_idle_2",
-        "gunner_idle_3"
+        "idle_1"
       ],
-      "move": [
-        "plume_run"
-      ],
+      "move": [],
       "fire": [
-        "gunner_fire",
-        "havoc_firing"
+        "vindicator_fire"
       ],
       "die": [
         "death_1",
-        "death_2",
-        "gunner_die"
-      ]
+        "death_2"
+      ],
+      "melee": [],
+      "_note": "bare hull, hatch closed; tank: no move clip; height estimated"
     },
     "land_raider": {
       "source": "land_raider",
-      "height": 4.2,
+      "height": 4.4,
       "idle": [
-        "gunner_idle_1",
-        "gunner_idle_2",
-        "gunner_idle_3"
+        "idle_1"
       ],
-      "move": [
-        "plume_run"
-      ],
+      "move": [],
       "fire": [
         "fire_left",
-        "fire_main"
+        "fire_right"
       ],
       "die": [
         "death_1",
-        "death_2",
-        "gunner_die"
-      ]
+        "death_2"
+      ],
+      "melee": [],
+      "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; height estimated"
     },
     "daemon_prince": {
       "source": "daemon_prince",
-      "height": 6.1,
+      "height": 6.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -354,70 +440,64 @@
         "melee_1",
         "melee_2",
         "melee_3"
-      ]
+      ],
+      "fire": [],
+      "die": [],
+      "_note": "every mesh belongs to the one look; the model has no firing or death clip"
     },
     "lord": {
       "source": "lord",
-      "height": 6.48,
+      "height": 3.6,
       "idle": [
-        "assault_cannon_idle_overlay_1",
-        "assault_cannon_idle_overlay_2",
-        "idle_1"
+        "idle_1",
+        "idle_2"
       ],
       "move": [
         "run_1"
       ],
       "melee": [
-        "assault_cannon_melee_overlay",
         "melee_1",
-        "melee_1_chain_axe"
+        "melee_2"
       ],
       "fire": [
-        "assault_cannon_idle_fire_overlay_1",
         "fire_1"
       ],
       "die": [
-        "assault_cannon_die_1",
-        "die_1",
-        "heavy_flamer_die_1"
-      ]
+        "die_1"
+      ],
+      "_note": "guess from names in a 127-mesh kit (undivided set, power sword, combi-bolter); one mesh has a space and a comma in its name and cannot be listed"
     },
     "sorcerer": {
       "source": "sorcerer",
-      "height": 2.97,
+      "height": 3.5,
       "idle": [
-        "idle_1_overlay",
         "idle_2",
         "idle_3"
       ],
       "move": [
-        "run_1",
-        "single_player_talk_walk_icon_1"
+        "run_1"
       ],
       "melee": [
-        "daemon_hammer_melee_2",
-        "daemon_hammer_melee_3",
         "librarian_force_weapon_melee_1"
       ],
       "fire": [
-        "fire",
-        "moving_fire"
+        "fire"
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "_note": "staff and bolt pistol (vis_bolter_staff); height includes the staff"
     },
     "apostle": {
       "source": "apostle",
-      "height": 5.49,
+      "height": 4.6,
       "idle": [
         "idle_1",
         "idle_2",
         "idle_3"
       ],
       "move": [
-        "move_run_1",
-        "plume_run"
+        "move_run_1"
       ],
       "melee": [
         "melee_attack_1",
@@ -425,103 +505,147 @@
         "melee_attack_3"
       ],
       "fire": [
-        "idle_bolter_firing",
         "idle_firing"
       ],
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "_note": "same kit as chaos_marine; chain sword, bolt pistol and the undivided icon on the back (icon top 3.75 in that kit)"
     },
     "champion": {
       "source": "champion",
-      "height": 3.39,
+      "height": 4.1,
       "idle": [
         "idle_1",
         "idle_2",
         "idle_3"
       ],
       "move": [
-        "run_1",
-        "single_player_talking_walk_1"
+        "run_1"
       ],
       "melee": [
-        "daemon_hammer_melee_1",
-        "daemon_hammer_melee_2",
-        "daemon_hammer_melee_3"
+        "power_sword_melee_1",
+        "power_sword_melee_2",
+        "power_sword_melee_3"
       ],
       "fire": [
-        "fire",
-        "moving_fire"
+        "fire"
       ],
       "die": [
-        "die_1",
-        "die_2",
-        "die_3"
-      ]
+        "die_1"
+      ],
+      "_note": "axe and bolt pistol; melee and death clips borrowed from the Space Marine force commander; height includes the trophy rack"
     },
     "bld_hq": {
       "source": "bld_hq",
-      "height": 7.88,
+      "height": 14,
       "idle": [
         "IDLE_1"
-      ]
+      ],
+      "_note": "tier-1 look (no Upgrade01/02); shadow volumes left out; height estimated"
     },
     "bld_temple": {
       "source": "bld_temple",
-      "height": 8.0,
+      "height": 14,
       "idle": [
-        "FACE_IDLE_1"
-      ]
+        "TENTACLE_IDLE_1"
+      ],
+      "_note": "shadow volumes left out; height estimated"
     },
     "bld_machine_pit": {
       "source": "bld_machine_pit",
-      "height": 8.62,
+      "height": 14.5,
       "idle": [
         "IDLE_1"
-      ]
+      ],
+      "_note": "shadow volumes left out; height estimated"
     },
-    "bld_warp_forge": {
-      "source": "bld_warp_forge",
-      "height": 7.77,
+    "bld_daemon_pit": {
+      "source": "bld_daemon_pit",
+      "height": 12,
       "idle": [
-        "idle_01"
-      ]
+        "IDLE_1"
+      ],
+      "_note": "shadow volumes left out; height estimated"
     },
     "bld_circle": {
       "source": "bld_circle",
-      "height": 3.57,
+      "height": 8,
       "idle": [
         "IDLE_1"
-      ]
+      ],
+      "_note": "shadow volumes left out; height estimated"
     },
     "bld_warpgate": {
       "source": "bld_warpgate",
-      "height": 19.61,
+      "height": 16,
       "idle": [
         "idle"
-      ]
+      ],
+      "_note": "every mesh shown; height estimated"
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
-      "height": 4.79,
-      "idle": [
-        "IDLE_1"
-      ]
+      "height": 7.5,
+      "idle": [],
+      "_note": "level 1: base only; static (its clips are all borrowed); height estimated"
+    },
+    "bld_listening_post_2": {
+      "source": "bld_listening_post_2",
+      "height": 8.5,
+      "idle": [],
+      "_note": "level 2: base and Level_2 parts; static; height estimated"
+    },
+    "bld_listening_post_3": {
+      "source": "bld_listening_post_3",
+      "height": 9.5,
+      "idle": [],
+      "_note": "level 3: every part; static; height estimated"
     },
     "bld_generator": {
       "source": "bld_generator",
-      "height": 7.24,
+      "height": 10,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "_note": "shadow volumes left out; height estimated"
+    },
+    "bld_power_node": {
+      "source": "bld_power_node",
+      "height": 11,
+      "idle": [
+        "IDLE_1"
+      ],
+      "_note": "stand-in: the large generator drawn over the captured power node; height estimated"
+    },
+    "bld_turret": {
+      "source": "bld_turret",
+      "height": 4.5,
+      "idle": [],
+      "_note": "gun housing only; static; height estimated"
+    },
+    "bld_turret_missile": {
+      "source": "bld_turret_missile",
+      "height": 4.5,
+      "idle": [],
+      "_note": "upgraded turret: with the missile tubes; static; height estimated"
     },
     "bld_tower": {
       "source": "bld_tower",
-      "height": 15.9,
+      "height": 12,
       "idle": [
         "idle_01"
-      ]
+      ],
+      "_note": "every mesh shown (finished look); height estimated"
+    },
+    "bld_dreadclaw": {
+      "source": "bld_dreadclaw",
+      "height": 8,
+      "idle": [
+        "idle"
+      ],
+      "_note": "exhaust meshes left out; height estimated"
     }
   },
   "units": {
@@ -531,18 +655,24 @@
     "spm_intercessor*": "chaos_marine",
     "mod_spm_intercessor*": "chaos_marine",
     "csm_intercessor*": "chaos_marine",
-    "spm_eradic*": "chaos_marine",
-    "mod_spm_eradic*": "chaos_marine",
-    "csm_eradic*": "chaos_marine",
+    "spm_eradic*": "havoc",
+    "mod_spm_eradic*": "havoc",
+    "csm_eradic*": "havoc",
     "spm_infernus*": "plague_marine",
     "mod_spm_infernus*": "plague_marine",
     "csm_infernus*": "plague_marine",
+    "spm_intercessor_pyreblaster*": "plague_marine",
+    "mod_spm_intercessor_pyreblaster*": "plague_marine",
+    "csm_intercessor_pyreblaster*": "plague_marine",
     "spm_asintercessor*": "berzerker",
     "mod_spm_asintercessor*": "berzerker",
     "csm_asintercessor*": "berzerker",
     "spm_asintjumppack*": "raptor",
     "mod_spm_asintjumppack*": "raptor",
     "csm_asintjumppack*": "raptor",
+    "spm_asint_jumppack*": "raptor",
+    "mod_spm_asint_jumppack*": "raptor",
+    "csm_asint_jumppack*": "raptor",
     "spm_bladeguard*": "possessed",
     "mod_spm_bladeguard*": "possessed",
     "csm_bladeguard*": "possessed",
@@ -555,6 +685,24 @@
     "spm_outrider*": "biker",
     "mod_spm_outrider*": "biker",
     "csm_outrider*": "biker",
+    "spm_intercessorsgt*": "aspiring_champion",
+    "mod_spm_intercessorsgt*": "aspiring_champion",
+    "csm_intercessorsgt*": "aspiring_champion",
+    "spm_eradicsgt*": "aspiring_champion",
+    "mod_spm_eradicsgt*": "aspiring_champion",
+    "csm_eradicsgt*": "aspiring_champion",
+    "spm_infiltratsgt*": "aspiring_champion",
+    "mod_spm_infiltratsgt*": "aspiring_champion",
+    "csm_infiltratsgt*": "aspiring_champion",
+    "spm_asintercessorsgt*": "berzerker_champion",
+    "mod_spm_asintercessorsgt*": "berzerker_champion",
+    "csm_asintercessorsgt*": "berzerker_champion",
+    "spm_asintjumppacksgt*": "raptor_champion",
+    "mod_spm_asintjumppacksgt*": "raptor_champion",
+    "csm_asintjumppacksgt*": "raptor_champion",
+    "spm_eliminatorsgt*": "noise_champion",
+    "mod_spm_eliminatorsgt*": "noise_champion",
+    "csm_eliminatorsgt*": "noise_champion",
     "spm_dreadnoughtrdm*": "dreadnought",
     "mod_spm_dreadnoughtrdm*": "dreadnought",
     "csm_dreadnoughtrdm*": "dreadnought",
@@ -564,6 +712,9 @@
     "spm_gladiator_reaper*": "predator",
     "mod_spm_gladiator_reaper*": "predator",
     "csm_gladiator_reaper*": "predator",
+    "spm_gladiator_base*": "predator",
+    "mod_spm_gladiator_base*": "predator",
+    "csm_gladiator_base*": "predator",
     "spm_gladiator_valiant*": "vindicator",
     "mod_spm_gladiator_valiant*": "vindicator",
     "csm_gladiator_valiant*": "vindicator",
@@ -588,11 +739,17 @@
     "bdg_csm_hq*": "bld_hq",
     "bdg_csm_production1*": "bld_temple",
     "bdg_csm_production2*": "bld_machine_pit",
-    "bdg_csm_production3*": "bld_warp_forge",
+    "bdg_csm_production3*": "bld_daemon_pit",
     "bdg_csm_researchcenter*": "bld_circle",
     "bdg_csm_redeployment*": "bld_warpgate",
     "bdg_csm_listeningpost*": "bld_listening_post",
+    "bdg_csm_listeningpost_s2*": "bld_listening_post_2",
+    "bdg_csm_listeningpost_s3*": "bld_listening_post_3",
     "bdg_csm_powergenerator*": "bld_generator",
-    "bdg_csm_turretlarge*": "bld_tower"
+    "bdg_csm_powernode*": "bld_power_node",
+    "bdg_csm_turretsmall*": "bld_turret",
+    "bdg_csm_turretsmall_twinlastalon*": "bld_turret_missile",
+    "bdg_csm_turretlarge*": "bld_tower",
+    "bdg_csm_droppod*": "bld_dreadclaw"
   }
 }

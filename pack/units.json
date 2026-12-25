@@ -18,14 +18,16 @@
     }
   ],
   "stats": {
-    "unit_spm_infiltrat": { "squad": 2.0, "hp": 0.4, "damage": 0.6, "cost": 0.6 },
-    "unit_spm_infernus": { "hp": 1.25, "speed": 0.9, "cost": 1.1 },
-    "unit_spm_asintercessor": { "hp": 1.05, "speed": 1.05, "damage": 1.2, "cost": 1.1 },
-    "unit_spm_asintjumppack": { "speed": 1.1, "damage": 1.1 },
-    "unit_spm_bladeguard": { "damage": 1.1, "cost": 1.1 },
+    "unit_spm_infiltrat": { "squad": 2.0, "hp": 0.5, "damage": 0.5, "cost": 0.75 },
+    "unit_spm_infernus": { "hp": 1.4, "speed": 0.9, "cost": 1.25 },
+    "unit_spm_asintercessor": { "hp": 1.2, "speed": 1.1, "damage": 1.2, "cost": 1.25 },
+    "unit_spm_asintjumppack": { "hp": 0.85, "speed": 1.1, "damage": 1.1 },
+    "unit_spm_bladeguard": { "hp": 1.1, "speed": 1.15, "damage": 1.1, "cost": 1.2 },
     "unit_spm_eliminator": { "hp": 1.1, "damage": 0.95 },
     "unit_spm_outrider": { "damage": 1.1 },
     "unit_spm_dreadnoughtrdm": { "hp": 1.05, "damage": 1.1, "speed": 0.95 },
-    "unit_spm_invictor": { "hp": 1.3, "damage": 1.2, "speed": 0.9, "cost": 1.3 }
+    "unit_spm_invictor": { "hp": 1.4, "damage": 1.2, "speed": 0.9, "cost": 1.4 },
+    "unit_spm_gladiator_valiant": { "hp": 0.9, "damage": 1.15 },
+    "unit_spm_repulsorexec": { "hp": 1.1, "speed": 0.9, "cost": 1.1 }
   }
 }
