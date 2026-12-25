@@ -21,9 +21,9 @@
     {
       "id": "unit_csm_apostle",
       "donor": "unit_spm_chaplainuniq_default",
-      "name": "Dark Apostle",
+      "name": "Icon Bearer",
       "card": "apostle",
-      "blurb": "Preacher of the ruinous powers (Chaplain rules)."
+      "blurb": "Carries the warband's icon into battle (Chaplain rules)."
     },
     {
       "id": "unit_csm_champion",

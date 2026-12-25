@@ -2,7 +2,7 @@
   "names": {
     "unit_csm_lord_name": "Chaos Lord",
     "unit_csm_sorcerer_name": "Sorcerer",
-    "unit_csm_apostle_name": "Dark Apostle",
+    "unit_csm_apostle_name": "Icon Bearer",
     "unit_csm_champion_name": "Aspiring Champion"
   },
   "prefixes": {
@@ -11,12 +11,12 @@
     "unit_csm_infernus": "Plague Marines",
     "unit_csm_asintercessor": "Khorne Berzerkers",
     "unit_csm_asintjumppack": "Raptors",
-    "unit_csm_bladeguard": "Chosen",
+    "unit_csm_bladeguard": "Possessed Marines",
     "unit_csm_eliminator": "Noise Marines",
     "unit_csm_eradic": "Havocs",
     "unit_csm_terminator": "Chaos Terminators",
     "unit_csm_outrider": "Chaos Bikers",
-    "unit_csm_dreadnoughtrdm": "Hellbrute",
+    "unit_csm_dreadnoughtrdm": "Chaos Dreadnought",
     "unit_csm_invictor": "Defiler",
     "unit_csm_gladiator_reaper": "Chaos Predator",
     "unit_csm_gladiator_valiant": "Chaos Vindicator",
@@ -24,7 +24,7 @@
     "unit_csm_primarch": "Daemon Prince",
     "unit_csm_termcptuniq": "Chaos Lord",
     "unit_csm_chflibruniq": "Sorcerer",
-    "unit_csm_chaplainuniq": "Dark Apostle",
+    "unit_csm_chaplainuniq": "Icon Bearer",
     "unit_csm_phoboscptuniq": "Aspiring Champion",
     "bdg_csm_hq": "Desecrated Stronghold",
     "bdg_csm_production1": "Chaos Temple",
@@ -37,7 +37,7 @@
     "bdg_csm_powergenerator": "Plasma Generator",
     "bdg_csm_powernode": "Power Node",
     "bdg_csm_turretsmall": "Heavy Bolter Turret",
-    "bdg_csm_turretlarge": "Hellfire Turret",
+    "bdg_csm_turretlarge": "Hellfire Tower",
     "strat_csm_attack_bombingrun": "Heldrake Strike",
     "strat_csm_attack_orbitalbeam": "Warp Storm",
     "strat_csm_buff_veterancy": "Dark Favour",
@@ -133,7 +133,7 @@
     "upg_csm_chaplainuniq_boost_delaydeath": "Litany of Defiance",
     "upg_csm_chaplainuniq_lowhpbonus": "Bloodied Fervour",
     "upg_csm_chaplainuniq_weapon_default": "Accursed Crozius",
-    "upg_csm_chaplainuniq_attach_buff": "Apostle's Congregation",
+    "upg_csm_chaplainuniq_attach_buff": "Bearer's Congregation",
     "upg_csm_chaplainuniq_attackers_debuff": "Aura of Dread",
     "upg_csm_phoboscptuniq_snipershot_ability": "Killing Shot",
     "upg_csm_phoboscptuniq_bettersniper": "Killing Shot: Honed",
@@ -192,9 +192,9 @@
     "res_csm_tank_invulsave_1": "Daemonic Wards",
     "res_csm_veterancy_common_1": "Blooded Warband",
     "res_csm_veterancy_production2_1": "Blooded Engines",
-    "res_csm_walker_toughness_1": "Hellbrute Hide",
-    "res_csm_walkers_health_1": "Hellbrute Frame I",
-    "res_csm_walkers_health_2": "Hellbrute Frame II",
+    "res_csm_walker_toughness_1": "Dreadnought Hide",
+    "res_csm_walkers_health_1": "Dreadnought Frame I",
+    "res_csm_walkers_health_2": "Dreadnought Frame II",
     "res_csm_weaponbuff_flamethrowers_1": "Warpflame"
   },
   "words": [
@@ -204,7 +204,7 @@
     ],
     [
       "Redemptor Dreadnought Squad",
-      "Hellbrute"
+      "Chaos Dreadnought"
     ],
     [
       "Assault Intercessor Squad",
@@ -216,11 +216,11 @@
     ],
     [
       "Bladeguard Veteran Squad",
-      "Chosen"
+      "Possessed Marines"
     ],
     [
       "Redemptor Dreadnought",
-      "Hellbrute"
+      "Chaos Dreadnought"
     ],
     [
       "Assault Intercessor",
@@ -228,7 +228,7 @@
     ],
     [
       "Bladeguard Veteran",
-      "Chosen"
+      "Possessed Marines"
     ],
     [
       "Infiltrator Squad",
@@ -244,7 +244,7 @@
     ],
     [
       "Hammerfall Bunker",
-      "Hellfire Turret"
+      "Hellfire Tower"
     ],
     [
       "Eliminator Squad",

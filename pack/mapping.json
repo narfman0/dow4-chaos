@@ -2,7 +2,6 @@
   "models": {
     "cultist": {
       "source": "cultist",
-      "height": 2.1,
       "idle": [
         "idle_1",
         "idle_2",
@@ -21,11 +20,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "pistol and sword (vis_laspistol_sword); height estimated"
+      "height": 2.3,
+      "_note": "pistol and sword (vis_laspistol_sword); built box 2.40 with the trophy rack, head top about 1.7 m"
     },
     "chaos_marine": {
       "source": "chaos_marine",
-      "height": 3.15,
       "idle": [
         "idle_1",
         "idle_2",
@@ -48,11 +47,11 @@
         "die_2",
         "die_3"
       ],
+      "height": 3.15,
       "_note": "bolter loadout from the model's own vis table; bind height 2.60 (horns), helmet top 2.05"
     },
     "havoc": {
       "source": "havoc",
-      "height": 3.0,
       "idle": [
         "marine_lascannon_idle_1"
       ],
@@ -68,11 +67,11 @@
       "die": [
         "marine_heavy_bolter_die_1"
       ],
-      "_note": "same source as chaos_marine, lascannon loadout; bind height 2.46 (horns)"
+      "height": 3.0,
+      "_note": "same source as chaos_marine, lascannon loadout; backpack_1 because backpack_2 has a part that bakes black; built box 2.46 (horns)"
     },
     "plague_marine": {
       "source": "plague_marine",
-      "height": 2.75,
       "idle": [
         "idle_1",
         "idle_2",
@@ -92,11 +91,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "flamer loadout; the Infernus squad's puppet is spm_intercessor_pyreblaster; height estimated"
+      "height": 2.7,
+      "_note": "flamer loadout, the model's own vis_body_set_1 (right pad is shoulder_pad_r_1 alone); the Infernus squad's puppet is spm_intercessor_pyreblaster; built box 2.22"
     },
     "berzerker": {
       "source": "berzerker",
-      "height": 2.75,
       "idle": [
         "idle_1",
         "idle_2",
@@ -117,11 +116,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "axe and bolt pistol, no banner; height estimated"
+      "height": 3.05,
+      "_note": "axe and bolt pistol, no banner; built box 2.53 (helmet crest)"
     },
     "raptor": {
       "source": "raptor",
-      "height": 3.0,
       "idle": [
         "idle_pistol_1",
         "idle_pistol_2",
@@ -143,11 +142,11 @@
         "die_2",
         "die_3"
       ],
-      "_note": "chainsword and bolt pistol; height estimated"
+      "height": 3.0,
+      "_note": "chainsword and bolt pistol; built box 2.47"
     },
     "possessed": {
       "source": "possessed",
-      "height": 2.8,
       "idle": [
         "idle_1"
       ],
@@ -162,11 +161,11 @@
       "die": [
         "die_1"
       ],
-      "_note": "one mutation set (claw right, tentacle left); no gun, so shooting plays the melee clips; height estimated"
+      "height": 2.6,
+      "_note": "one mutation set (claw right, tentacle left); no gun, so shooting plays the melee clips; built box 2.14"
     },
     "noise_marine": {
       "source": "noise_marine",
-      "height": 2.9,
       "idle": [
         "sb_idle_1",
         "sb_idle_2",
@@ -185,11 +184,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "sonic blaster loadout (sb_ clips); height estimated"
+      "height": 3.0,
+      "_note": "sonic blaster loadout (sb_ clips), the model's own vis_shoulder_pad_1 (right pad is shoulder_pad_r_1 alone); built box 2.47 (plume)"
     },
     "terminator": {
       "source": "terminator",
-      "height": 3.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -209,11 +208,11 @@
       "die": [
         "die_1"
       ],
-      "_note": "combi-bolter and power fist; every unnamed body part kept; height estimated"
+      "height": 3.0,
+      "_note": "combi-bolter and power fist; every unnamed body part kept; built box 2.24, drawn a tenth larger than the marines"
     },
     "biker": {
       "source": "biker",
-      "height": 2.6,
       "idle": [
         "idle_1",
         "idle_2"
@@ -233,11 +232,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "twin bolters; the box/cylinder/gengon meshes (bike parts, maybe sidecar guns) cannot be told apart by name and stay on"
+      "height": 2.55,
+      "_note": "twin bolters; rider wears space_marine_helmet_3 (the model has four alternative heads, vis_head_1..4, and all were hidden); the model's .whe plays idle_1..7, its 'copy of idle_1' clip is used by no motion; built box 2.09"
     },
     "aspiring_champion": {
       "source": "aspiring_champion",
-      "height": 2.75,
       "idle": [
         "idle_1",
         "idle_2",
@@ -258,11 +257,11 @@
         "die_2",
         "die_3"
       ],
-      "_note": "squad leader; every clip is borrowed from the Space Marine sergeant and marine models; height estimated"
+      "height": 2.6,
+      "_note": "squad leader; every clip is borrowed from the Space Marine sergeant and marine models; the two stalks at shoulder height are its backpack exhausts; built box 2.14"
     },
     "berzerker_champion": {
       "source": "berzerker_champion",
-      "height": 2.75,
       "idle": [
         "idle_1",
         "idle_2"
@@ -282,11 +281,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "squad leader, power axe and bolt pistol; height estimated"
+      "height": 2.85,
+      "_note": "squad leader, power axe and bolt pistol; its texture has no team colour, so it stays red beside black squad members; built box 2.34"
     },
     "raptor_champion": {
       "source": "raptor_champion",
-      "height": 2.9,
       "idle": [
         "idle_1",
         "idle_2"
@@ -302,11 +301,11 @@
         "IDLE_FIRE"
       ],
       "die": [],
-      "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; height estimated"
+      "height": 3.0,
+      "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; built box 2.47"
     },
     "noise_champion": {
       "source": "noise_champion",
-      "height": 2.8,
       "idle": [
         "idle_1",
         "idle_2",
@@ -326,11 +325,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "squad leader, power sword and bolt pistol; height estimated"
+      "height": 3.2,
+      "_note": "squad leader, power sword and bolt pistol; built box 2.64 (backpack horns)"
     },
     "dreadnought": {
       "source": "dreadnought",
-      "height": 6.5,
       "idle": [
         "idle_1"
       ],
@@ -348,11 +347,11 @@
       "die": [
         "die_1"
       ],
-      "_note": "plain hull (vis_master), left claw, right autocannon; scaled up towards the donor walker's size"
+      "height": 5.8,
+      "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
     },
     "defiler": {
       "source": "defiler",
-      "height": 5.2,
       "idle": [
         "idle_1",
         "idle_2"
@@ -371,11 +370,11 @@
       "die": [
         "die"
       ],
+      "height": 5.2,
       "_note": "autocannon and heavy flamer from the model's own vis table; body clips borrowed from the base-game Defiler; bind height 5.16"
     },
     "predator": {
       "source": "predator",
-      "height": 4.0,
       "idle": [
         "idle_1"
       ],
@@ -387,12 +386,12 @@
         "die_1",
         "death_2"
       ],
+      "height": 4.0,
       "melee": [],
-      "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; height estimated"
+      "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; built box 2.89"
     },
     "vindicator": {
       "source": "vindicator",
-      "height": 3.7,
       "idle": [
         "idle_1"
       ],
@@ -404,12 +403,12 @@
         "death_1",
         "death_2"
       ],
+      "height": 3.3,
       "melee": [],
-      "_note": "bare hull, hatch closed; tank: no move clip; height estimated"
+      "_note": "bare hull, hatch closed; tank: no move clip; built box 2.39, same hull scale as the predator"
     },
     "land_raider": {
       "source": "land_raider",
-      "height": 4.4,
       "idle": [
         "idle_1"
       ],
@@ -422,12 +421,12 @@
         "death_1",
         "death_2"
       ],
+      "height": 4.65,
       "melee": [],
-      "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; height estimated"
+      "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; built box 3.38, same hull scale as the predator"
     },
     "daemon_prince": {
       "source": "daemon_prince",
-      "height": 6.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -441,13 +440,13 @@
         "melee_2",
         "melee_3"
       ],
+      "height": 6.0,
       "fire": [],
       "die": [],
       "_note": "every mesh belongs to the one look; the model has no firing or death clip"
     },
     "lord": {
       "source": "lord",
-      "height": 3.6,
       "idle": [
         "idle_1",
         "idle_2"
@@ -465,11 +464,11 @@
       "die": [
         "die_1"
       ],
-      "_note": "guess from names in a 127-mesh kit (undivided set, power sword, combi-bolter); one mesh has a space and a comma in its name and cannot be listed"
+      "height": 3.6,
+      "_note": "undivided set, power sword, combi-bolter out of a 127-mesh kit; built box 2.47, drawn a fifth larger than the marines"
     },
     "sorcerer": {
       "source": "sorcerer",
-      "height": 3.5,
       "idle": [
         "idle_2",
         "idle_3"
@@ -486,11 +485,11 @@
       "die": [
         "die_1"
       ],
-      "_note": "staff and bolt pistol (vis_bolter_staff); height includes the staff"
+      "height": 3.5,
+      "_note": "staff and bolt pistol (vis_bolter_staff); built box 2.92 with the staff, whose tip reaches 0.22 below the feet; the staff bakes black"
     },
     "apostle": {
       "source": "apostle",
-      "height": 4.6,
       "idle": [
         "idle_1",
         "idle_2",
@@ -511,11 +510,11 @@
         "die_1",
         "die_2"
       ],
-      "_note": "same kit as chaos_marine; chain sword, bolt pistol and the undivided icon on the back (icon top 3.75 in that kit)"
+      "height": 6.65,
+      "_note": "chain sword, bolt pistol and the undivided icon in the left hand; the icon makes the built box 5.48 high (helmet top 2.05), so the height is the icon top; backpack_1 because backpack_2 has a part that bakes black"
     },
     "champion": {
       "source": "champion",
-      "height": 4.1,
       "idle": [
         "idle_1",
         "idle_2",
@@ -535,117 +534,118 @@
       "die": [
         "die_1"
       ],
+      "height": 4.1,
       "_note": "axe and bolt pistol; melee and death clips borrowed from the Space Marine force commander; height includes the trophy rack"
     },
     "bld_hq": {
       "source": "bld_hq",
-      "height": 14,
       "idle": [
         "IDLE_1"
       ],
-      "_note": "tier-1 look (no Upgrade01/02); shadow volumes left out; height estimated"
+      "height": 16.5,
+      "_note": "tier-1 look, the model's own VIS_DEFAULT without Object01 (a small plate that bakes black); Chaos_Tower01 and Chaos_Pool are hidden in that look; built box 7.88 high, 10.5 x 16.1 on the ground; the donor HQ measures 27 x 16 x 34 m"
     },
     "bld_temple": {
       "source": "bld_temple",
-      "height": 14,
       "idle": [
         "TENTACLE_IDLE_1"
       ],
-      "_note": "shadow volumes left out; height estimated"
+      "height": 15,
+      "_note": "shadow volumes left out; built box 8.0 high with the spire, 7.8 x 12.3 on the ground; the donor measures 18 x 11 x 24 m"
     },
     "bld_machine_pit": {
       "source": "bld_machine_pit",
-      "height": 14.5,
       "idle": [
         "IDLE_1"
       ],
+      "height": 14.5,
       "_note": "shadow volumes left out; height estimated"
     },
     "bld_daemon_pit": {
       "source": "bld_daemon_pit",
-      "height": 12,
       "idle": [
         "IDLE_1"
       ],
+      "height": 12,
       "_note": "shadow volumes left out; height estimated"
     },
     "bld_circle": {
       "source": "bld_circle",
-      "height": 8,
       "idle": [
         "IDLE_1"
       ],
+      "height": 8,
       "_note": "shadow volumes left out; height estimated"
     },
     "bld_warpgate": {
       "source": "bld_warpgate",
-      "height": 16,
       "idle": [
         "idle"
       ],
+      "height": 16,
       "_note": "every mesh shown; height estimated"
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
-      "height": 7.5,
       "idle": [],
-      "_note": "level 1: base only; static (its clips are all borrowed); height estimated"
+      "height": 3.9,
+      "_note": "level 1, the model's own VIS_LEVEL_1: the box alone, which the source game stands on a strategic point (its underside is 1.45 above the model's origin); lowered to the ground with lift; built box 1.94; static",
+      "lift": -2.9
     },
     "bld_listening_post_2": {
       "source": "bld_listening_post_2",
-      "height": 8.5,
       "idle": [],
-      "_note": "level 2: base and Level_2 parts; static; height estimated"
+      "height": 8.6,
+      "_note": "level 2, the model's own VIS_LEVEL_2; its post ends 0.45 above the model's origin, lowered to the ground with lift; built box 4.31; static",
+      "lift": -0.9
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
-      "height": 9.5,
       "idle": [],
-      "_note": "level 3: every part; static; height estimated"
+      "height": 9.1,
+      "_note": "level 3, the model's own VIS_LEVEL_3 (the level 2 gun and belt give way to the cannon); stands on its own skirt; static"
     },
     "bld_generator": {
       "source": "bld_generator",
-      "height": 10,
       "idle": [
         "idle_1"
       ],
-      "_note": "shadow volumes left out; height estimated"
+      "height": 10,
+      "_note": "without plasma_soul (the glow inside, which bakes black); shadow volumes left out; built box 7.24"
     },
     "bld_power_node": {
       "source": "bld_power_node",
-      "height": 11,
       "idle": [
         "IDLE_1"
       ],
-      "_note": "stand-in: the large generator drawn over the captured power node; height estimated"
+      "height": 11,
+      "_note": "stand-in: the large generator drawn over the captured power node; without Plasma_Big_Soul (the glow inside, which bakes black); built box 7.6"
     },
     "bld_turret": {
       "source": "bld_turret",
-      "height": 4.5,
       "idle": [],
-      "_note": "gun housing only; static; height estimated"
+      "height": 2.6,
+      "_note": "the model's own VIS_NORMAL_STATE: base, turret and gun housing; static; built box 2.0 high, 4.0 x 4.6 on the ground; the donor turret measures 3.8 x 2.0 x 3.8 m"
     },
     "bld_turret_missile": {
       "source": "bld_turret_missile",
-      "height": 4.5,
       "idle": [],
-      "_note": "upgraded turret: with the missile tubes; static; height estimated"
+      "height": 2.6,
+      "_note": "upgraded turret: the gun housing kept and the missile tubes added (the model's own VIS_MISSLES swaps one for the other); static; same size as bld_turret"
     },
     "bld_tower": {
       "source": "bld_tower",
-      "height": 12,
       "idle": [
         "idle_01"
       ],
-      "_note": "every mesh shown (finished look); height estimated"
+      "height": 12,
+      "_note": "stand-in: a fortress tower as the bunker; finished look without flamepads (four bowls that hang in the air 8 units out); built box 15.9; three parts with a tiled brick texture bake black"
     },
     "bld_dreadclaw": {
       "source": "bld_dreadclaw",
+      "idle": [],
       "height": 8,
-      "idle": [
-        "idle"
-      ],
-      "_note": "exhaust meshes left out; height estimated"
+      "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
     }
   },
   "units": {
@@ -658,9 +658,6 @@
     "spm_eradic*": "havoc",
     "mod_spm_eradic*": "havoc",
     "csm_eradic*": "havoc",
-    "spm_infernus*": "plague_marine",
-    "mod_spm_infernus*": "plague_marine",
-    "csm_infernus*": "plague_marine",
     "spm_intercessor_pyreblaster*": "plague_marine",
     "mod_spm_intercessor_pyreblaster*": "plague_marine",
     "csm_intercessor_pyreblaster*": "plague_marine",
@@ -670,9 +667,6 @@
     "spm_asintjumppack*": "raptor",
     "mod_spm_asintjumppack*": "raptor",
     "csm_asintjumppack*": "raptor",
-    "spm_asint_jumppack*": "raptor",
-    "mod_spm_asint_jumppack*": "raptor",
-    "csm_asint_jumppack*": "raptor",
     "spm_bladeguard*": "possessed",
     "mod_spm_bladeguard*": "possessed",
     "csm_bladeguard*": "possessed",
@@ -712,9 +706,6 @@
     "spm_gladiator_reaper*": "predator",
     "mod_spm_gladiator_reaper*": "predator",
     "csm_gladiator_reaper*": "predator",
-    "spm_gladiator_base*": "predator",
-    "mod_spm_gladiator_base*": "predator",
-    "csm_gladiator_base*": "predator",
     "spm_gladiator_valiant*": "vindicator",
     "mod_spm_gladiator_valiant*": "vindicator",
     "csm_gladiator_valiant*": "vindicator",

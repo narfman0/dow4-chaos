@@ -10,7 +10,7 @@
       ],
       "args": "--show chaos_cultist_unit_torso,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r,cultist_sword,chaos_bolt_pistol --clips idle_1,idle_2,idle_3,run_1,melee_1,fire,die_1,die_2",
       "mapping": {
-        "height": 2.1,
+        "height": 2.3,
         "idle": [
           "idle_1",
           "idle_2",
@@ -29,7 +29,7 @@
           "die_1",
           "die_2"
         ],
-        "_note": "pistol and sword (vis_laspistol_sword); height estimated"
+        "_note": "pistol and sword (vis_laspistol_sword); built box 2.40 with the trophy rack, head top about 1.7 m"
       }
     },
     "chaos_marine": {
@@ -70,7 +70,23 @@
       "donor": [
         "eradic"
       ],
-      "args": "--show chaos_marine_body_1,chaos_marine_torso,feet,chaos_marine_arms_1,chaos_marine_neck,backpack_2,torso_2,helmet_4,horns_1,legs_undivided_2,pauldron_left_undivided_04,shoulder_pad_r_2,chaos_marine_left_hand,chaos_marine_right_hand,weapon_lascannon --clips marine_lascannon_idle_1,marine_heavy_bolter_run_1,marine_heavy_bolter_melee_1,marine_lascannon_fire,marine_heavy_bolter_die_1",
+      "show": [
+        "chaos_marine_body_1",
+        "chaos_marine_torso",
+        "feet",
+        "chaos_marine_arms_1",
+        "chaos_marine_neck",
+        "backpack_1",
+        "torso_2",
+        "helmet_4",
+        "horns_1",
+        "legs_undivided_2",
+        "pauldron_left_undivided_04",
+        "shoulder_pad_r_2",
+        "chaos_marine_left_hand",
+        "chaos_marine_right_hand",
+        "weapon_lascannon"
+      ],
       "mapping": {
         "height": 3.0,
         "idle": [
@@ -88,18 +104,26 @@
         "die": [
           "marine_heavy_bolter_die_1"
         ],
-        "_note": "same source as chaos_marine, lascannon loadout; bind height 2.46 (horns)"
+        "_note": "same source as chaos_marine, lascannon loadout; backpack_1 because backpack_2 has a part that bakes black; built box 2.46 (horns)"
       }
     },
     "plague_marine": {
       "source": "plague_marine",
       "donor": [
-        "infernus",
         "intercessor_pyreblaster"
       ],
-      "args": "--show chaos_marine_torso,rotten_body_1,head_1,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r,shoulder_pad_r_1,backpack_1,calf_set_1,chaos_flamer --clips idle_1,idle_2,idle_3,move_run_1,melee_1,melee_2,idle_firing_flamer,die_1,die_2",
+      "show": [
+        "chaos_marine_torso",
+        "rotten_body_1",
+        "head_1",
+        "space_marine_shoulder_pad_l",
+        "shoulder_pad_r_1",
+        "backpack_1",
+        "calf_set_1",
+        "chaos_flamer"
+      ],
       "mapping": {
-        "height": 2.75,
+        "height": 2.7,
         "idle": [
           "idle_1",
           "idle_2",
@@ -119,7 +143,7 @@
           "die_1",
           "die_2"
         ],
-        "_note": "flamer loadout; the Infernus squad's puppet is spm_intercessor_pyreblaster; height estimated"
+        "_note": "flamer loadout, the model's own vis_body_set_1 (right pad is shoulder_pad_r_1 alone); the Infernus squad's puppet is spm_intercessor_pyreblaster; built box 2.22"
       }
     },
     "berzerker": {
@@ -129,7 +153,7 @@
       ],
       "args": "--hide chaos_banner,marine_sergeant_banner_rod --clips idle_1,idle_2,idle_3,move_run_1,melee_1,melee_2,melee_3,idle_firing_1,die_1,die_2",
       "mapping": {
-        "height": 2.75,
+        "height": 3.05,
         "idle": [
           "idle_1",
           "idle_2",
@@ -150,14 +174,13 @@
           "die_1",
           "die_2"
         ],
-        "_note": "axe and bolt pistol, no banner; height estimated"
+        "_note": "axe and bolt pistol, no banner; built box 2.53 (helmet crest)"
       }
     },
     "raptor": {
       "source": "raptor_codex",
       "donor": [
-        "asintjumppack",
-        "asint_jumppack"
+        "asintjumppack"
       ],
       "args": "--hide chaos_banner,marine_sergeant_banner_rod,champion_head,champion_torso,horns,calfs02,chaos_raptor_chest_2,right_hand_claw,left_hand_claw,weapon_power_fist,chainsword_2,chainsword_2_blade,weapon_power_sword_02,weapon_power_mace_01,weapon_power_sword_01,chaos_power_weapon_01,weapon_power_axe_01,lightning_claw,lightning_claw_dual,weapon_plasma_pistol,weapon_melta_gun,weapon_flamer,chaos_plasma_rifle --clips idle_pistol_1,idle_pistol_2,idle_pistol_3,run_pistol,melee_1,melee_2,melee_3,idle_firing_pistol,die,die_2,die_3",
       "mapping": {
@@ -183,7 +206,7 @@
           "die_2",
           "die_3"
         ],
-        "_note": "chainsword and bolt pistol; height estimated"
+        "_note": "chainsword and bolt pistol; built box 2.47"
       }
     },
     "possessed": {
@@ -193,7 +216,7 @@
       ],
       "args": "--show possessed_marine_torso,chaos_possessed_head,mutant_tongue,chaos_possessed_claw_r,chaos_possessed_tentacle_l,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r --clips idle_1,run_1,melee_1,melee_2,die_1",
       "mapping": {
-        "height": 2.8,
+        "height": 2.6,
         "idle": [
           "idle_1"
         ],
@@ -208,7 +231,7 @@
         "die": [
           "die_1"
         ],
-        "_note": "one mutation set (claw right, tentacle left); no gun, so shooting plays the melee clips; height estimated"
+        "_note": "one mutation set (claw right, tentacle left); no gun, so shooting plays the melee clips; built box 2.14"
       }
     },
     "noise_marine": {
@@ -216,9 +239,21 @@
       "donor": [
         "eliminator"
       ],
-      "args": "--show chaos_marine_torso,helmet_1,plume,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r,shoulder_pad_r_1,backpack_1,torso_1,chest_skull,calf_set_1,sonic_blaster,left_hand_sb --clips sb_idle_1,sb_idle_2,sb_idle_3,sb_move_run,sb_melee_1,sb_idle_firing_aslt,die_1,die_2",
+      "show": [
+        "chaos_marine_torso",
+        "helmet_1",
+        "plume",
+        "space_marine_shoulder_pad_l",
+        "shoulder_pad_r_1",
+        "backpack_1",
+        "torso_1",
+        "chest_skull",
+        "calf_set_1",
+        "sonic_blaster",
+        "left_hand_sb"
+      ],
       "mapping": {
-        "height": 2.9,
+        "height": 3.0,
         "idle": [
           "sb_idle_1",
           "sb_idle_2",
@@ -237,7 +272,7 @@
           "die_1",
           "die_2"
         ],
-        "_note": "sonic blaster loadout (sb_ clips); height estimated"
+        "_note": "sonic blaster loadout (sb_ clips), the model's own vis_shoulder_pad_1 (right pad is shoulder_pad_r_1 alone); built box 2.47 (plume)"
       }
     },
     "terminator": {
@@ -267,7 +302,7 @@
         "die": [
           "die_1"
         ],
-        "_note": "combi-bolter and power fist; every unnamed body part kept; height estimated"
+        "_note": "combi-bolter and power fist; every unnamed body part kept; built box 2.24, drawn a tenth larger than the marines"
       }
     },
     "biker": {
@@ -275,9 +310,44 @@
       "donor": [
         "outrider"
       ],
-      "args": "--hide trophy_01,trophy_02,trophy_04,champ_head,head_5,space_marine_helmet_1,space_marine_helmet_2,space_marine_helmet_3,marine_plasma_rifle,marine_boltpistol01,marine_power_fist,marine_chainsword,marine_power_sword,shield,chaos_flamer01,chaos_flamer,chaos_plasma_rifle01,chaos_plasma_rifle,daemonprince_sword,marine_grenade,marine_missile,daemonprince_skull_l,daemonprince_skull_r,bloodthirster_shlder_plate_l,bloodthirster_shlder_plate_r,spike_1,spike_2,spike_02,spike_03,spike_04,spike_05,spike_06,spike_07,spike_08,spike_09 --clips idle_1,idle_2,run_1,run_2,melee_1,melee_2,fire,die_1,die_2",
+      "hide": [
+        "trophy_01",
+        "trophy_02",
+        "trophy_04",
+        "champ_head",
+        "head_5",
+        "space_marine_helmet_1",
+        "space_marine_helmet_2",
+        "marine_plasma_rifle",
+        "marine_boltpistol01",
+        "marine_power_fist",
+        "marine_chainsword",
+        "marine_power_sword",
+        "shield",
+        "chaos_flamer01",
+        "chaos_flamer",
+        "chaos_plasma_rifle01",
+        "chaos_plasma_rifle",
+        "daemonprince_sword",
+        "marine_grenade",
+        "marine_missile",
+        "daemonprince_skull_l",
+        "daemonprince_skull_r",
+        "bloodthirster_shlder_plate_l",
+        "bloodthirster_shlder_plate_r",
+        "spike_1",
+        "spike_2",
+        "spike_02",
+        "spike_03",
+        "spike_04",
+        "spike_05",
+        "spike_06",
+        "spike_07",
+        "spike_08",
+        "spike_09"
+      ],
       "mapping": {
-        "height": 2.6,
+        "height": 2.55,
         "idle": [
           "idle_1",
           "idle_2"
@@ -297,7 +367,7 @@
           "die_1",
           "die_2"
         ],
-        "_note": "twin bolters; the box/cylinder/gengon meshes (bike parts, maybe sidecar guns) cannot be told apart by name and stay on"
+        "_note": "twin bolters; rider wears space_marine_helmet_3 (the model has four alternative heads, vis_head_1..4, and all were hidden); the model's .whe plays idle_1..7, its 'copy of idle_1' clip is used by no motion; built box 2.09"
       }
     },
     "aspiring_champion": {
@@ -309,7 +379,7 @@
       ],
       "args": "--show aspiring_champion_torso,aspiring_champion_head,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r,marine_power_sword,chaos_bolt_pistol --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,melee_3,fire,die_2,die_3",
       "mapping": {
-        "height": 2.75,
+        "height": 2.6,
         "idle": [
           "idle_1",
           "idle_2",
@@ -330,7 +400,7 @@
           "die_2",
           "die_3"
         ],
-        "_note": "squad leader; every clip is borrowed from the Space Marine sergeant and marine models; height estimated"
+        "_note": "squad leader; every clip is borrowed from the Space Marine sergeant and marine models; the two stalks at shoulder height are its backpack exhausts; built box 2.14"
       }
     },
     "berzerker_champion": {
@@ -340,7 +410,7 @@
       ],
       "args": "--hide chaos_banner,marine_sergeant_banner_rod,chaos_plasma_pistol,chainfist,chainfist_blade,chaos_chainsword,chainsword_blade,trophy_rack_1,trophy_rack_2,marine_grenade,knee_pad_2 --clips idle_1,idle_2,move_run_1,melee_1,melee_2,melee_3,idle_firing_1,die_1,die_2",
       "mapping": {
-        "height": 2.75,
+        "height": 2.85,
         "idle": [
           "idle_1",
           "idle_2"
@@ -360,7 +430,7 @@
           "die_1",
           "die_2"
         ],
-        "_note": "squad leader, power axe and bolt pistol; height estimated"
+        "_note": "squad leader, power axe and bolt pistol; its texture has no team colour, so it stays red beside black squad members; built box 2.34"
       }
     },
     "raptor_champion": {
@@ -370,7 +440,7 @@
       ],
       "args": "--hide chaos_banner,marine_sergeant_banner_rod,chaos_plasma_pistol,marine_power_sword,aspiring_champion_powerclaw --clips idle_1,idle_2,run_1,melee_1,melee_2,IDLE_FIRE",
       "mapping": {
-        "height": 2.9,
+        "height": 3.0,
         "idle": [
           "idle_1",
           "idle_2"
@@ -386,7 +456,7 @@
           "IDLE_FIRE"
         ],
         "die": [],
-        "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; height estimated"
+        "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; built box 2.47"
       }
     },
     "noise_champion": {
@@ -396,7 +466,7 @@
       ],
       "args": "--hide helmet_2,siren_mask,chainsword,chainsword_blade,marine_sergeant_banner_rod,chaos_banner_rod,powerclaw_1,powerclaw_2,chaos_plasma_pistol,choas_aspiring_champion_banner,chaos_banner,front_cloth_2 --clips idle_1,idle_2,idle_3,move_run_1,melee_1,melee_2,idle_firing,die_1,die_2",
       "mapping": {
-        "height": 2.8,
+        "height": 3.2,
         "idle": [
           "idle_1",
           "idle_2",
@@ -416,7 +486,7 @@
           "die_1",
           "die_2"
         ],
-        "_note": "squad leader, power sword and bolt pistol; height estimated"
+        "_note": "squad leader, power sword and bolt pistol; built box 2.64 (backpack horns)"
       }
     },
     "dreadnought": {
@@ -426,7 +496,7 @@
       ],
       "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_autocannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_autocannon,die_1",
       "mapping": {
-        "height": 6.5,
+        "height": 5.8,
         "idle": [
           "idle_1"
         ],
@@ -444,7 +514,7 @@
         "die": [
           "die_1"
         ],
-        "_note": "plain hull (vis_master), left claw, right autocannon; scaled up towards the donor walker's size"
+        "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
       }
     },
     "defiler": {
@@ -479,8 +549,7 @@
     "predator": {
       "source": "chaos_predator_codex",
       "donor": [
-        "gladiator_reaper",
-        "gladiator_base"
+        "gladiator_reaper"
       ],
       "args": "--show predator_chassis,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,exaust_chassis,predator_turretbase,predator_autocannon,autocannon_barel_1,predator_autocannon_shield_1,autocannon_ammo_box,predator_lsidegunmount,predator_heavybolter_lside,hb_barrel_l_1,predator_rsidegunmount,predator_heavybolter_rside,hb_barrel_r_1,hatch,hatch_closed --clips idle_1,fire_main_autocannon,die_1,death_2",
       "mapping": {
@@ -497,7 +566,7 @@
           "die_1",
           "death_2"
         ],
-        "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; height estimated"
+        "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; built box 2.89"
       }
     },
     "vindicator": {
@@ -507,7 +576,7 @@
       ],
       "args": "--show vindicator_hull,predator_chassis,vindicator_gun,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,exaust_chassis,hatch,hatch_closed --clips idle_1,vindicator_fire,death_1,death_2",
       "mapping": {
-        "height": 3.7,
+        "height": 3.3,
         "idle": [
           "idle_1"
         ],
@@ -520,7 +589,7 @@
           "death_1",
           "death_2"
         ],
-        "_note": "bare hull, hatch closed; tank: no move clip; height estimated"
+        "_note": "bare hull, hatch closed; tank: no move clip; built box 2.39, same hull scale as the predator"
       }
     },
     "land_raider": {
@@ -530,7 +599,7 @@
       ],
       "args": "--show predator_chassis,predator_track_l,predator_track_r,land_raider_heavybolters,hb_barrels_1,land_raider_lascannons_l,land_raider_lascannons_r,land_raider_periscope_l,land_raider_periscope_r,exaust,hatch,hatch_closed --clips idle_1,fire_left,fire_right,death_1,death_2",
       "mapping": {
-        "height": 4.4,
+        "height": 4.65,
         "idle": [
           "idle_1"
         ],
@@ -544,7 +613,7 @@
           "death_1",
           "death_2"
         ],
-        "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; height estimated"
+        "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; built box 3.38, same hull scale as the predator"
       }
     },
     "daemon_prince": {
@@ -598,7 +667,7 @@
         "die": [
           "die_1"
         ],
-        "_note": "guess from names in a 127-mesh kit (undivided set, power sword, combi-bolter); one mesh has a space and a comma in its name and cannot be listed"
+        "_note": "undivided set, power sword, combi-bolter out of a 127-mesh kit; built box 2.47, drawn a fifth larger than the marines"
       }
     },
     "sorcerer": {
@@ -625,7 +694,7 @@
         "die": [
           "die_1"
         ],
-        "_note": "staff and bolt pistol (vis_bolter_staff); height includes the staff"
+        "_note": "staff and bolt pistol (vis_bolter_staff); built box 2.92 with the staff, whose tip reaches 0.22 below the feet; the staff bakes black"
       }
     },
     "apostle": {
@@ -633,9 +702,30 @@
       "donor": [
         "chaplainuniq"
       ],
-      "args": "--show chaos_marine_body_1,chaos_marine_torso,feet,chaos_marine_arms_1,chaos_marine_neck,backpack_2,torso_2,helmet_5,horns_4,legs_undivided_1,knee_pad_undivided,pauldron_left_undivided_01,shoulder_pad_r_2,front_cloth_03,chaos_marine_left_hand,chaos_marine_right_hand,weapon_bolt_pistol,chaos_chain_sword,chaos_chain_sword_blade,icon_undivided --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_1,die_2",
+      "show": [
+        "chaos_marine_body_1",
+        "chaos_marine_torso",
+        "feet",
+        "chaos_marine_arms_1",
+        "chaos_marine_neck",
+        "backpack_1",
+        "torso_2",
+        "helmet_5",
+        "horns_4",
+        "legs_undivided_1",
+        "knee_pad_undivided",
+        "pauldron_left_undivided_01",
+        "shoulder_pad_r_2",
+        "front_cloth_03",
+        "chaos_marine_left_hand",
+        "chaos_marine_right_hand",
+        "weapon_bolt_pistol",
+        "chaos_chain_sword",
+        "chaos_chain_sword_blade",
+        "icon_undivided"
+      ],
       "mapping": {
-        "height": 4.6,
+        "height": 6.65,
         "idle": [
           "idle_1",
           "idle_2",
@@ -656,7 +746,7 @@
           "die_1",
           "die_2"
         ],
-        "_note": "same kit as chaos_marine; chain sword, bolt pistol and the undivided icon on the back (icon top 3.75 in that kit)"
+        "_note": "chain sword, bolt pistol and the undivided icon in the left hand; the icon makes the built box 5.48 high (helmet top 2.05), so the height is the icon top; backpack_1 because backpack_2 has a part that bakes black"
       }
     },
     "champion": {
@@ -695,13 +785,20 @@
         "hq"
       ],
       "building": true,
-      "args": "--show object01,chaos_tower,chaos_hq,satellite_1,temple_door_1,temple_door_2,chaos_pool,chaos_tower01 --clips IDLE_1 --allparts 0",
+      "show": [
+        "Chaos_Tower",
+        "Chaos_HQ",
+        "Satellite_1",
+        "Temple_Door_1",
+        "Temple_Door_2"
+      ],
+      "args": "--allparts 0",
       "mapping": {
-        "height": 14,
+        "height": 16.5,
         "idle": [
           "IDLE_1"
         ],
-        "_note": "tier-1 look (no Upgrade01/02); shadow volumes left out; height estimated"
+        "_note": "tier-1 look, the model's own VIS_DEFAULT without Object01 (a small plate that bakes black); Chaos_Tower01 and Chaos_Pool are hidden in that look; built box 7.88 high, 10.5 x 16.1 on the ground; the donor HQ measures 27 x 16 x 34 m"
       }
     },
     "bld_temple": {
@@ -712,11 +809,11 @@
       "building": true,
       "args": "--show tentacle_bases,chaos_temple,chaos_temple_swirl_pit,chaos_temple_pad_ring,chaos_temple_pad_door02,chaos_temple_pad_door01,tent_b,tent_a,tent_c,tower,skinned_roof --clips TENTACLE_IDLE_1 --allparts 0",
       "mapping": {
-        "height": 14,
+        "height": 15,
         "idle": [
           "TENTACLE_IDLE_1"
         ],
-        "_note": "shadow volumes left out; height estimated"
+        "_note": "shadow volumes left out; built box 8.0 high with the spire, 7.8 x 12.3 on the ground; the donor measures 18 x 11 x 24 m"
       }
     },
     "bld_machine_pit": {
@@ -785,11 +882,32 @@
         "listeningpost"
       ],
       "building": true,
-      "args": "--show listening_post,listening_post_arm_l,listening_post_forarm_l,listening_post_balljoint_l,listening_post_nub_l,listening_post_fan_1_l,listening_post_fan_2_l,listening_post_fan_3_l,listening_post_fan_4_l,listening_post_arm_r,listening_post_forarm_r,listening_post_balljoint_r,listening_post_nub_r,listening_post_fan_4_r,listening_post_fan_3_r,listening_post_fan_2_r,listening_post_fan_1_r --clips none --allparts 0",
+      "show": [
+        "Listening_Post",
+        "Listening_Post_Arm_L",
+        "Listening_Post_Forarm_L",
+        "Listening_Post_Balljoint_L",
+        "Listening_Post_Nub_L",
+        "Listening_Post_Fan_1_L",
+        "Listening_Post_Fan_2_L",
+        "Listening_Post_Fan_3_L",
+        "Listening_Post_Fan_4_L",
+        "Listening_Post_Arm_R",
+        "Listening_Post_Forarm_R",
+        "Listening_Post_Balljoint_R",
+        "Listening_Post_Nub_R",
+        "Listening_Post_Fan_4_R",
+        "Listening_Post_Fan_3_R",
+        "Listening_Post_Fan_2_R",
+        "Listening_Post_Fan_1_R"
+      ],
+      "clips": [],
+      "args": "--allparts 0",
       "mapping": {
-        "height": 7.5,
+        "height": 3.9,
         "idle": [],
-        "_note": "level 1: base only; static (its clips are all borrowed); height estimated"
+        "_note": "level 1, the model's own VIS_LEVEL_1: the box alone, which the source game stands on a strategic point (its underside is 1.45 above the model's origin); lowered to the ground with lift; built box 1.94; static",
+        "lift": -2.9
       }
     },
     "bld_listening_post_2": {
@@ -798,11 +916,37 @@
         "listeningpost_s2"
       ],
       "building": true,
-      "args": "--show listening_post,listening_post_arm_l,listening_post_forarm_l,listening_post_balljoint_l,listening_post_nub_l,listening_post_fan_1_l,listening_post_fan_2_l,listening_post_fan_3_l,listening_post_fan_4_l,listening_post_arm_r,listening_post_forarm_r,listening_post_balljoint_r,listening_post_nub_r,listening_post_fan_4_r,listening_post_fan_3_r,listening_post_fan_2_r,listening_post_fan_1_r,level_2_post,level_2_ring,level_2_gun,level_2_ammo,level_2_belt --clips none --allparts 0",
+      "show": [
+        "Listening_Post",
+        "Listening_Post_Arm_L",
+        "Listening_Post_Forarm_L",
+        "Listening_Post_Balljoint_L",
+        "Listening_Post_Nub_L",
+        "Listening_Post_Fan_1_L",
+        "Listening_Post_Fan_2_L",
+        "Listening_Post_Fan_3_L",
+        "Listening_Post_Fan_4_L",
+        "Listening_Post_Arm_R",
+        "Listening_Post_Forarm_R",
+        "Listening_Post_Balljoint_R",
+        "Listening_Post_Nub_R",
+        "Listening_Post_Fan_4_R",
+        "Listening_Post_Fan_3_R",
+        "Listening_Post_Fan_2_R",
+        "Listening_Post_Fan_1_R",
+        "Level_2_Post",
+        "Level_2_Ring",
+        "Level_2_Gun",
+        "Level_2_Ammo",
+        "Level_2_Belt"
+      ],
+      "clips": [],
+      "args": "--allparts 0",
       "mapping": {
-        "height": 8.5,
+        "height": 8.6,
         "idle": [],
-        "_note": "level 2: base and Level_2 parts; static; height estimated"
+        "_note": "level 2, the model's own VIS_LEVEL_2; its post ends 0.45 above the model's origin, lowered to the ground with lift; built box 4.31; static",
+        "lift": -0.9
       }
     },
     "bld_listening_post_3": {
@@ -811,11 +955,38 @@
         "listeningpost_s3"
       ],
       "building": true,
-      "args": "--show listening_post,level_2_post,level_3_post,level_2_ring,level_3_cannon,level_2_gun,level_2_ammo,level_3_ammo,level_3_belt,level_2_belt,listening_post_arm_l,listening_post_forarm_l,listening_post_balljoint_l,listening_post_nub_l,listening_post_fan_1_l,listening_post_fan_2_l,listening_post_fan_3_l,listening_post_fan_4_l,listening_post_arm_r,listening_post_forarm_r,listening_post_balljoint_r,listening_post_nub_r,listening_post_fan_4_r,listening_post_fan_3_r,listening_post_fan_2_r,listening_post_fan_1_r --clips none --allparts 0",
+      "show": [
+        "Listening_Post",
+        "Listening_Post_Arm_L",
+        "Listening_Post_Forarm_L",
+        "Listening_Post_Balljoint_L",
+        "Listening_Post_Nub_L",
+        "Listening_Post_Fan_1_L",
+        "Listening_Post_Fan_2_L",
+        "Listening_Post_Fan_3_L",
+        "Listening_Post_Fan_4_L",
+        "Listening_Post_Arm_R",
+        "Listening_Post_Forarm_R",
+        "Listening_Post_Balljoint_R",
+        "Listening_Post_Nub_R",
+        "Listening_Post_Fan_4_R",
+        "Listening_Post_Fan_3_R",
+        "Listening_Post_Fan_2_R",
+        "Listening_Post_Fan_1_R",
+        "Level_2_Post",
+        "Level_3_Post",
+        "Level_2_Ring",
+        "Level_3_Cannon",
+        "Level_2_Ammo",
+        "Level_3_Ammo",
+        "Level_3_Belt"
+      ],
+      "clips": [],
+      "args": "--allparts 0",
       "mapping": {
-        "height": 9.5,
+        "height": 9.1,
         "idle": [],
-        "_note": "level 3: every part; static; height estimated"
+        "_note": "level 3, the model's own VIS_LEVEL_3 (the level 2 gun and belt give way to the cannon); stands on its own skirt; static"
       }
     },
     "bld_generator": {
@@ -824,13 +995,17 @@
         "powergenerator"
       ],
       "building": true,
-      "args": "--show chaos_plasma_generator,plasma_soul,pipes --clips idle_1 --allparts 0",
+      "show": [
+        "chaos_plasma_generator",
+        "pipes"
+      ],
+      "args": "--allparts 0",
       "mapping": {
         "height": 10,
         "idle": [
           "idle_1"
         ],
-        "_note": "shadow volumes left out; height estimated"
+        "_note": "without plasma_soul (the glow inside, which bakes black); shadow volumes left out; built box 7.24"
       }
     },
     "bld_power_node": {
@@ -839,13 +1014,17 @@
         "powernode"
       ],
       "building": true,
-      "args": "--show thermoplasma,plasma_big_soul,pipes --clips IDLE_1 --allparts 0",
+      "show": [
+        "ThermoPlasma",
+        "Pipes"
+      ],
+      "args": "--allparts 0",
       "mapping": {
         "height": 11,
         "idle": [
           "IDLE_1"
         ],
-        "_note": "stand-in: the large generator drawn over the captured power node; height estimated"
+        "_note": "stand-in: the large generator drawn over the captured power node; without Plasma_Big_Soul (the glow inside, which bakes black); built box 7.6"
       }
     },
     "bld_turret": {
@@ -854,11 +1033,17 @@
         "turretsmall"
       ],
       "building": true,
-      "args": "--show emplacement_base,emplacement_turret,emplacement_gun_housing,rad --clips none --allparts 0",
+      "show": [
+        "Emplacement_Base",
+        "Emplacement_Turret",
+        "Emplacement_Gun_Housing"
+      ],
+      "clips": [],
+      "args": "--allparts 0",
       "mapping": {
-        "height": 4.5,
+        "height": 2.6,
         "idle": [],
-        "_note": "gun housing only; static; height estimated"
+        "_note": "the model's own VIS_NORMAL_STATE: base, turret and gun housing; static; built box 2.0 high, 4.0 x 4.6 on the ground; the donor turret measures 3.8 x 2.0 x 3.8 m"
       }
     },
     "bld_turret_missile": {
@@ -867,11 +1052,19 @@
         "turretsmall_twinlastalon"
       ],
       "building": true,
-      "args": "--show emplacement_base,emplacement_turret,emplacement_gun_housing,missletubes,rad --clips none --allparts 0",
+      "show": [
+        "Emplacement_Base",
+        "Emplacement_Turret",
+        "Emplacement_Gun_Housing",
+        "MissleTubes",
+        "Rad"
+      ],
+      "clips": [],
+      "args": "--allparts 0",
       "mapping": {
-        "height": 4.5,
+        "height": 2.6,
         "idle": [],
-        "_note": "upgraded turret: with the missile tubes; static; height estimated"
+        "_note": "upgraded turret: the gun housing kept and the missile tubes added (the model's own VIS_MISSLES swaps one for the other); static; same size as bld_turret"
       }
     },
     "bld_tower": {
@@ -880,13 +1073,19 @@
         "turretlarge"
       ],
       "building": true,
-      "args": "--show object01,object1,flamepads,statues,statues2,spire --clips idle_01",
+      "show": [
+        "object01",
+        "object1",
+        "statues",
+        "statues2",
+        "spire"
+      ],
       "mapping": {
         "height": 12,
         "idle": [
           "idle_01"
         ],
-        "_note": "every mesh shown (finished look); height estimated"
+        "_note": "stand-in: a fortress tower as the bunker; finished look without flamepads (four bowls that hang in the air 8 units out); built box 15.9; three parts with a tiled brick texture bake black"
       }
     },
     "bld_dreadclaw": {
@@ -895,13 +1094,19 @@
         "droppod"
       ],
       "building": true,
-      "args": "--show drop_pod,drop_pod_door,drop_pod_door01,drop_pod_door02,drop_pod_door03,drop_pod_door04 --clips idle",
+      "show": [
+        "drop_pod",
+        "drop_pod_door",
+        "drop_pod_door01",
+        "drop_pod_door02",
+        "drop_pod_door03",
+        "drop_pod_door04"
+      ],
+      "clips": [],
       "mapping": {
         "height": 8,
-        "idle": [
-          "idle"
-        ],
-        "_note": "exhaust meshes left out; height estimated"
+        "idle": [],
+        "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
       }
     }
   }
