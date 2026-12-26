@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Chaos Space Marines** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. See [State on 2026-12-25](#state-on-2026-12-25).
+**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
 
 <!-- base -->
 ![Chaos Space Marines: units and buildings in the game](docs/base.jpg)
@@ -63,9 +63,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 ## Screenshots
 
 <!-- shots -->
-![Chaos Space Marines in a match between AI players](docs/match.jpg)
+![Chaos Space Marines fighting Orks in a test run](docs/match.jpg)
 
-*A match between AI players. The picture at the top is a test run that places the faction's units and buildings on the map at once; the ones below are from the same kind of run.*
+*All pictures are from test runs that place the faction's units and buildings on the map at once; in the one above Orks were put next to them.*
 
 ### Unit pictures
 
@@ -77,7 +77,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | ![Berzerker champion](docs/units/berzerker_champion.jpg)<br>Berzerker champion | ![Noise Marines](docs/units/noise_marine.jpg)<br>Noise Marines | ![Havocs](docs/units/havoc.jpg)<br>Havocs |
 | ![Possessed Marines](docs/units/possessed.jpg)<br>Possessed Marines | ![Raptors](docs/units/raptor.jpg)<br>Raptors | ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators |
 | ![Chaos Bikers](docs/units/biker.jpg)<br>Chaos Bikers | ![Chaos Dreadnought](docs/units/dreadnought.jpg)<br>Chaos Dreadnought | ![Defiler](docs/units/defiler.jpg)<br>Defiler |
-| ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |  |
+| ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator |
 
 ### Building pictures
 
@@ -89,7 +89,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | ![Plasma Generator](docs/buildings/bld_generator.jpg)<br>Plasma Generator | ![Power Node](docs/buildings/bld_power_node.jpg)<br>Power Node | ![Heavy Bolter Turret](docs/buildings/bld_turret.jpg)<br>Heavy Bolter Turret |
 | ![Hellfire Tower](docs/buildings/bld_tower.jpg)<br>Hellfire Tower |  |  |
 
-No usable picture yet: Icon Bearer, Chaos Vindicator.
+No usable picture yet: Icon Bearer.
 <!-- /shots -->
 
 ## State on 2026-12-25
@@ -109,9 +109,15 @@ Open:
 
 ## Install
 
-1. Install the DoW4 Factions plugin (see its README).
-2. Copy this repository's `pack/` folder to `BepInEx/plugins/DoW4Factions/packs/csm/`.
+1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
+2. Download `DoW4Chaos-<version>.zip` from this repository's Releases page and unpack it into the game folder, next to
+   `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/csm/`). The zips of
+   several factions go over each other.
 3. Pick **Chaos Space Marines** in the skirmish lobby's faction list.
+
+The download is code and tables only: it brings no models, unit pictures or voices, so the faction looks and sounds like
+the one whose rules it uses. The look in the pictures here comes from files you build yourself from your own copy of
+the source mod ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#art)).
 
 ## Better models, if you own Battlesector
 
