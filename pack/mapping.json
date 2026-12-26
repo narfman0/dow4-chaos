@@ -388,7 +388,29 @@
       ],
       "height": 4.0,
       "melee": [],
-      "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; built box 2.89"
+      "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; built box 2.89",
+      "aim": [
+        {
+          "yaw": "aim_horizontal_left",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_left"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_main",
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_right",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_right"
+          ]
+        }
+      ]
     },
     "vindicator": {
       "source": "vindicator",
@@ -405,7 +427,20 @@
       ],
       "height": 3.3,
       "melee": [],
-      "_note": "bare hull, hatch closed; tank: no move clip; built box 2.39, same hull scale as the predator"
+      "_note": "bare hull, hatch closed; tank: no move clip; built box 2.39, same hull scale as the predator",
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "arc": 15,
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_hull",
+          "arc": 50
+        }
+      ]
     },
     "land_raider": {
       "source": "land_raider",
@@ -423,7 +458,34 @@
       ],
       "height": 4.65,
       "melee": [],
-      "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; built box 3.38, same hull scale as the predator"
+      "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; built box 3.38, same hull scale as the predator",
+      "aim": [
+        {
+          "yaw": "aim_horizontal_left",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_left"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_main",
+          "arc": 60,
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_right",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_right"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_hull",
+          "arc": 50
+        }
+      ]
     },
     "daemon_prince": {
       "source": "daemon_prince",
@@ -597,13 +659,35 @@
       "idle": [],
       "height": 8.6,
       "_note": "level 2, the model's own VIS_LEVEL_2; its post ends 0.45 above the model's origin, lowered to the ground with lift; built box 4.31; static",
-      "lift": -0.9
+      "lift": -0.9,
+      "aim": [
+        {
+          "yaw": "bone_turret_horiz",
+          "pitch": [
+            "bone_turret_vert"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE_LEVEL_2"
+      ]
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
       "idle": [],
       "height": 9.1,
-      "_note": "level 3, the model's own VIS_LEVEL_3 (the level 2 gun and belt give way to the cannon); stands on its own skirt; static"
+      "_note": "level 3, the model's own VIS_LEVEL_3 (the level 2 gun and belt give way to the cannon); stands on its own skirt; static",
+      "aim": [
+        {
+          "yaw": "bone_turret_horiz",
+          "pitch": [
+            "bone_turret_vert"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE_LEVEL_3"
+      ]
     },
     "bld_generator": {
       "source": "bld_generator",
@@ -625,13 +709,36 @@
       "source": "bld_turret",
       "idle": [],
       "height": 2.6,
-      "_note": "the model's own VIS_NORMAL_STATE: base, turret and gun housing; static; built box 2.0 high, 4.0 x 4.6 on the ground; the donor turret measures 3.8 x 2.0 x 3.8 m"
+      "_note": "the model's own VIS_NORMAL_STATE: base, turret and gun housing; static; built box 2.0 high, 4.0 x 4.6 on the ground; the donor turret measures 3.8 x 2.0 x 3.8 m",
+      "aim": [
+        {
+          "yaw": "emplacement_turret",
+          "pitch": [
+            "aim_vert_main"
+          ]
+        }
+      ],
+      "fire": [
+        "fire"
+      ]
     },
     "bld_turret_missile": {
       "source": "bld_turret_missile",
       "idle": [],
       "height": 2.6,
-      "_note": "upgraded turret: the gun housing kept and the missile tubes added (the model's own VIS_MISSLES swaps one for the other); static; same size as bld_turret"
+      "_note": "upgraded turret: the gun housing kept and the missile tubes added (the model's own VIS_MISSLES swaps one for the other); static; same size as bld_turret",
+      "aim": [
+        {
+          "yaw": "emplacement_turret",
+          "pitch": [
+            "aim_vert_main",
+            "aim_vert_missle"
+          ]
+        }
+      ],
+      "fire": [
+        "FIRE_MISSLES"
+      ]
     },
     "bld_tower": {
       "source": "bld_tower",
