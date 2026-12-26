@@ -78,6 +78,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | ![Possessed Marines](docs/units/possessed.jpg)<br>Possessed Marines | ![Raptors](docs/units/raptor.jpg)<br>Raptors | ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators |
 | ![Chaos Bikers](docs/units/biker.jpg)<br>Chaos Bikers | ![Chaos Dreadnought](docs/units/dreadnought.jpg)<br>Chaos Dreadnought | ![Defiler](docs/units/defiler.jpg)<br>Defiler |
 | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator |
+| ![Icon Bearer](docs/units/apostle.jpg)<br>Icon Bearer |  |  |
 
 ### Building pictures
 
@@ -88,13 +89,11 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | ![Dreadclaw](docs/buildings/bld_dreadclaw.jpg)<br>Dreadclaw | ![Listening Post](docs/buildings/bld_listening_post.jpg)<br>Listening Post | ![Listening Post (fully upgraded)](docs/buildings/bld_listening_post_3.jpg)<br>Listening Post (fully upgraded) |
 | ![Plasma Generator](docs/buildings/bld_generator.jpg)<br>Plasma Generator | ![Power Node](docs/buildings/bld_power_node.jpg)<br>Power Node | ![Heavy Bolter Turret](docs/buildings/bld_turret.jpg)<br>Heavy Bolter Turret |
 | ![Hellfire Tower](docs/buildings/bld_tower.jpg)<br>Hellfire Tower |  |  |
-
-No usable picture yet: Icon Bearer.
 <!-- /shots -->
 
 ## State on 2026-12-25
 
-- **Models:** 36 of 39 shown in the last showcase run (never drawn: `berzerker_champion`, `noise_champion`, `raptor_champion`).
+- **Models:** 39 of 39 shown in the last showcase run.
 - **Skirmish AI:** last test match **won** (the pack on VeryHard with two stock allies against three VeryEasy opponents, one map, about ten minutes): 16 structures, 3 production buildings, 2 upgrade stages, 9 units of 5 kinds.
 - **Resource:** **Dark Glory** (in the command point slot; pays for stratagems). Earned from kills and ground taken: per kill 0.03 a model, 0.2 a vehicle, 0.15 a building, 0.05 a manned building, 0.4 a hero; 0.4 for each point captured. The donor's own income is off for this faction. The numbers live in `pack/pack.json` (`resource`) and nowhere else. They were scaled so the faction lands where its donor does after ten minutes; the last check match ended at 5.3 command points. One match is a range check, not proof of balance.
 - **Lobby number:** `value` in `pack/pack.json` is a wish. The plugin hands the numbers out when the game starts and moves the faction to a free one if another mod holds it.

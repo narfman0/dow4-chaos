@@ -24,7 +24,8 @@
     ["defiler", "Defiler"],
     ["predator", "Chaos Predator"],
     ["land_raider", "Chaos Land Raider", "rt4-csm"],
-    ["vindicator", "Chaos Vindicator"]
+    ["vindicator", "Chaos Vindicator"],
+    ["apostle", "Icon Bearer", "rt4-csm"]
   ],
   "buildings": [
     ["bld_hq", "Desecrated Stronghold"],
@@ -41,5 +42,5 @@
     ["bld_turret", "Heavy Bolter Turret"],
     ["bld_tower", "Hellfire Tower"]
   ],
-  "missing": ["Icon Bearer"]
+  "missing": []
 }
