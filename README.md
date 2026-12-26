@@ -62,9 +62,20 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 2. Copy this repository's `pack/` folder to `BepInEx/plugins/DoW4Factions/packs/csm/`.
 3. Pick **Chaos Space Marines** in the skirmish lobby's faction list.
 
+## Better models, if you own Battlesector
+
+`python better_models.py` replaces the Daemon Prince only
+with models made from your own copy of Warhammer 40,000: Battlesector and its Daemons of Khorne DLC. It finds both games through
+Steam (and offers to open Steam's install window if Battlesector is missing), asks before it does anything, and puts the
+models into this pack's `models/override/` folder in the game. `--check` only looks, `--remove` brings the pack's own models
+back. It needs Python 3 and [dow4-factions](https://github.com/narfman0/dow4-factions) cloned next to this repository.
+
+Nothing of Battlesector is in this repository. Its licence (section 3.4 of the End Users Agreement in its folder) does not
+allow copying or reusing its content, so using this is your decision; do not pass the converted models on.
+
 ## What is in this repository
 
-Data tables only: identifiers, donor links, names and numbers (`pack/*.json`), MIT licence. No models,
+Data tables (identifiers, donor links, names and numbers, `pack/*.json`) and one script, MIT licence. No models,
 pictures or audio are included or distributed. `mapping.json` and `voices.json` describe which model and
 voice set go with which unit; the files themselves are built locally with the DoW4 Factions tools from art
 you already have and stay on your machine.
