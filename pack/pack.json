@@ -33,5 +33,20 @@
       "card": "champion",
       "blurb": "Raider captain (Phobos Captain rules)."
     }
-  ]
+  ],
+  "resource": {
+    "name": "Dark Glory",
+    "blurb": "Won by killing and by taking ground in the sight of the gods.",
+    "donorIncome": false,
+    "income": {
+      "kill": {
+        "model": 0.03,
+        "vehicle": 0.2,
+        "structure": 0.15,
+        "manable": 0.05,
+        "hero": 0.4
+      },
+      "capture": 0.4
+    }
+  }
 }
