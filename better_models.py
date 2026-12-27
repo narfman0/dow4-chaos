@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Better Chaos Space Marines models, made from your own copy of Warhammer 40,000: Battlesector and its Daemons of Khorne DLC.
+"""Better Chaos Space Marines models, made from your own copy of Warhammer 40,000: Battlesector (with its Daemons of
+Khorne DLC) or Space Marine 2.
 
     python better_models.py             find the games through Steam, convert, put the models into Dawn of War IV
     python better_models.py --check     say what was found, change nothing
