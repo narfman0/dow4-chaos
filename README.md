@@ -128,7 +128,7 @@ the source mod ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#a
 | Warhammer 40,000: Battlesector with its Daemons of Khorne DLC | 1: Daemon Prince |
 
 They are painted in this pack's black and gold. The Terminator, Dreadnought and Sorcerer are Thousand Sons there, so
-their shapes stay Egyptian. Squad leaders and all other units keep the pack's models. The conversion takes about five
+their shapes stay Egyptian. Squad leaders and all other units keep the pack's models. The conversion takes about seven
 minutes.
 
 The script finds the games through Steam, asks before it does anything, and puts the models into this pack's
