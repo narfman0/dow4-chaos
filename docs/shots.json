@@ -4,6 +4,7 @@
   "base": {"run": "bs4-csm", "shot": "base_02", "crop": [330, 60, 1365, 780]},
   "match": {"run": "bs4-csm", "shot": "base_19", "crop": [330, 60, 1365, 780], "staged": true},
   "units": [
+    ["abaddon", "Abaddon the Despoiler", "sf5-csm"],
     ["lord", "Chaos Lord"],
     ["sorcerer", "Sorcerer", "rt4-csm"],
     ["champion", "Aspiring Champion"],

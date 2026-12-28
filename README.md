@@ -73,14 +73,14 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 | | | |
 |---|---|---|
-| ![Chaos Lord](docs/units/lord.jpg)<br>Chaos Lord | ![Sorcerer](docs/units/sorcerer.jpg)<br>Sorcerer | ![Aspiring Champion](docs/units/champion.jpg)<br>Aspiring Champion |
-| ![Daemon Prince](docs/units/daemon_prince.jpg)<br>Daemon Prince | ![Cultists](docs/units/cultist.jpg)<br>Cultists | ![Chaos Space Marines](docs/units/chaos_marine.jpg)<br>Chaos Space Marines |
-| ![Squad champion](docs/units/aspiring_champion.jpg)<br>Squad champion | ![Plague Marines](docs/units/plague_marine.jpg)<br>Plague Marines | ![Khorne Berzerkers](docs/units/berzerker.jpg)<br>Khorne Berzerkers |
-| ![Berzerker champion](docs/units/berzerker_champion.jpg)<br>Berzerker champion | ![Noise Marines](docs/units/noise_marine.jpg)<br>Noise Marines | ![Havocs](docs/units/havoc.jpg)<br>Havocs |
-| ![Possessed Marines](docs/units/possessed.jpg)<br>Possessed Marines | ![Raptors](docs/units/raptor.jpg)<br>Raptors | ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators |
-| ![Chaos Bikers](docs/units/biker.jpg)<br>Chaos Bikers | ![Chaos Dreadnought](docs/units/dreadnought.jpg)<br>Chaos Dreadnought | ![Defiler](docs/units/defiler.jpg)<br>Defiler |
-| ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator |
-| ![Icon Bearer](docs/units/apostle.jpg)<br>Icon Bearer |  |  |
+| ![Abaddon the Despoiler](docs/units/abaddon.jpg)<br>Abaddon the Despoiler | ![Chaos Lord](docs/units/lord.jpg)<br>Chaos Lord | ![Sorcerer](docs/units/sorcerer.jpg)<br>Sorcerer |
+| ![Aspiring Champion](docs/units/champion.jpg)<br>Aspiring Champion | ![Daemon Prince](docs/units/daemon_prince.jpg)<br>Daemon Prince | ![Cultists](docs/units/cultist.jpg)<br>Cultists |
+| ![Chaos Space Marines](docs/units/chaos_marine.jpg)<br>Chaos Space Marines | ![Squad champion](docs/units/aspiring_champion.jpg)<br>Squad champion | ![Plague Marines](docs/units/plague_marine.jpg)<br>Plague Marines |
+| ![Khorne Berzerkers](docs/units/berzerker.jpg)<br>Khorne Berzerkers | ![Berzerker champion](docs/units/berzerker_champion.jpg)<br>Berzerker champion | ![Noise Marines](docs/units/noise_marine.jpg)<br>Noise Marines |
+| ![Havocs](docs/units/havoc.jpg)<br>Havocs | ![Possessed Marines](docs/units/possessed.jpg)<br>Possessed Marines | ![Raptors](docs/units/raptor.jpg)<br>Raptors |
+| ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators | ![Chaos Bikers](docs/units/biker.jpg)<br>Chaos Bikers | ![Chaos Dreadnought](docs/units/dreadnought.jpg)<br>Chaos Dreadnought |
+| ![Defiler](docs/units/defiler.jpg)<br>Defiler | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |
+| ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator | ![Icon Bearer](docs/units/apostle.jpg)<br>Icon Bearer |  |
 
 ### Building pictures
 
@@ -95,7 +95,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## State on 2026-12-25
 
-- **Models:** 39 of 39 shown in the last showcase run.
+- **Models:** 40; all 24 unit models photographed on 2026-12-28, the 15 buildings and the rest on 2026-12-26.
 - **Abaddon** (since 2026-12-28): the AI fields him, one match won with him. In this pack his model is a stand-in, Ultimate Apocalypse's
   Chaos Lord with a trophy rack and a daemon sword; a model of your own goes over it as `models/override/abaddon.tyrm`.
 - **Skirmish AI:** last test match **won** (the pack on VeryHard with two stock allies against three VeryEasy opponents, one map, about ten minutes): 16 structures, 3 production buildings, 2 upgrade stages, 9 units of 5 kinds.
