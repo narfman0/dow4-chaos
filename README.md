@@ -13,6 +13,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 | Commander | Rules of | |
 |---|---|---|
+| Abaddon the Despoiler | `unit_spm_primarch_lion` | Warmaster of Chaos, with the Talon of Horus and Drach'nyen (Primarch rules). |
 | Chaos Lord | `unit_spm_termcptuniq_default` | Warlord of the traitor legions (Terminator Captain rules). |
 | Sorcerer | `unit_spm_chflibruniq_default` | Master of the warp (Chief Librarian rules). |
 | Icon Bearer | `unit_spm_chaplainuniq_default` | Carries the warband's icon into battle (Chaplain rules). |
@@ -38,6 +39,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Chaos Vindicator | `unit_spm_gladiator_valiant*` |
 | Chaos Land Raider | `unit_spm_repulsorexec*` |
 | Daemon Prince | `unit_spm_primarch*` |
+| Abaddon the Despoiler | commander only, `unit_spm_primarch_lion` |
 | Chaos Lord | `unit_spm_termcptuniq*` |
 | Sorcerer | `unit_spm_chflibruniq*` |
 | Icon Bearer | `unit_spm_chaplainuniq*` |
@@ -94,6 +96,8 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 ## State on 2026-12-25
 
 - **Models:** 39 of 39 shown in the last showcase run.
+- **Abaddon** (since 2026-12-28): the AI fields him, one match won with him. In this pack his model is a stand-in, Ultimate Apocalypse's
+  Chaos Lord with a trophy rack and a daemon sword; a model of your own goes over it as `models/override/abaddon.tyrm`.
 - **Skirmish AI:** last test match **won** (the pack on VeryHard with two stock allies against three VeryEasy opponents, one map, about ten minutes): 16 structures, 3 production buildings, 2 upgrade stages, 9 units of 5 kinds.
 - **Resource:** **Dark Glory** (in the command point slot; pays for stratagems). Earned from kills and ground taken: per kill 0.03 a model, 0.2 a vehicle, 0.15 a building, 0.05 a manned building, 0.4 a hero; 0.4 for each point captured. The donor's own income is off for this faction. The numbers live in `pack/pack.json` (`resource`) and nowhere else. They were scaled so the faction lands where its donor does after ten minutes; the last check match ended at 5.3 command points. One match is a range check, not proof of balance.
 - **Lobby number:** `value` in `pack/pack.json` is a wish. The plugin hands the numbers out when the game starts and moves the faction to a free one if another mod holds it.
