@@ -6,6 +6,13 @@
   "hud": { "sprites": ["SM_HUD_", "SPM_", "SM_UnitBar", "SPM_UnitBar"], "from": [25, 65], "to": 34, "sat": 1.5, "val": 0.85, "minSat": 0.12, "wash": { "to": 2, "sat": 0.55, "val": 0.7 } },
   "heroes": [
     {
+      "id": "unit_csm_abaddon",
+      "donor": "unit_spm_primarch_lion",
+      "name": "Abaddon the Despoiler",
+      "card": "abaddon",
+      "blurb": "Warmaster of Chaos, with the Talon of Horus and Drach'nyen (Primarch rules)."
+    },
+    {
       "id": "unit_csm_lord",
       "donor": "unit_spm_termcptuniq_default",
       "name": "Chaos Lord",

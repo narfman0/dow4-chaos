@@ -5,6 +5,7 @@
   {"id": "emperorschildren", "name": "Emperor's Children", "primary": [33, 33, 33], "secondary": [243, 123, 182], "trim": [65, 65, 65]},
   {"id": "ironwarriors", "name": "Iron Warriors", "primary": [141, 141, 141], "secondary": [58, 58, 58], "trim": [202, 160, 55]},
   {"id": "nightlords", "name": "Night Lords", "primary": [24, 26, 68], "secondary": [24, 26, 68], "trim": [183, 135, 47]},
+  {"id": "thousandsons", "name": "Thousand Sons", "primary": [14, 78, 122], "secondary": [20, 104, 140], "trim": [222, 172, 62]},
   {"id": "wordbearers", "name": "Word Bearers", "primary": [122, 26, 28], "secondary": [122, 26, 28], "trim": [208, 208, 208]},
   {"id": "worldeaters", "name": "World Eaters", "primary": [170, 0, 10], "secondary": [170, 0, 10], "trim": [202, 173, 47]}
 ]

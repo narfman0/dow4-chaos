@@ -61,6 +61,7 @@
     "_asint_jumppack": [
       "raptor"
     ],
+    "unit_csm_abaddon": ["lord"],
     "unit_csm_lord": [
       "lord_terminator"
     ],

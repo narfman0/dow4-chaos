@@ -1,5 +1,6 @@
 {
   "units": [
+    { "id": "unit_csm_abaddon", "donor": "unit_spm_primarch_lion", "cost": 2.0, "time": 1.5 },
     {
       "id": "unit_csm_lord",
       "donor": "unit_spm_termcptuniq_default"
