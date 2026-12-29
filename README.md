@@ -115,7 +115,7 @@ Open:
 1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
 2. Download `DoW4Chaos-<version>.zip` from this repository's Releases page and unpack it into the game folder, next to
    `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/csm/`). The zips of
-   several factions go over each other.
+   several factions go over each other; unpack the one with the highest version last, because each brings its own plugin.
 3. Pick **Chaos Space Marines** in the skirmish lobby's faction list.
 
 The download brings the faction's models, unit pictures and voices since 0.3.1 (0.3.0 and older hold code and tables only, so
