@@ -508,10 +508,11 @@
       "_note": "every mesh belongs to the one look; the model has no firing or death clip"
     },
     "abaddon": {
-      "source": "abaddon",
+      "source": "stl_abaddon",
+      "height": 5.6,
+      "moveSpeed": 2.4,
       "idle": [
-        "idle_1",
-        "idle_2"
+        "idle_1"
       ],
       "move": [
         "run_1"
@@ -525,9 +526,7 @@
       ],
       "die": [
         "die_1"
-      ],
-      "height": 4.8,
-      "_note": "a stand-in: a Chaos lord with trophy rack and daemon sword; the owner's own Abaddon goes over it as an override"
+      ]
     },
     "lord": {
       "source": "lord",
