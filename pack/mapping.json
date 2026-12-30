@@ -7,6 +7,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 4.8,
       "move": [
         "run_1"
       ],
@@ -30,6 +31,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.6,
       "move": [
         "run_1",
         "run_2"
@@ -55,6 +57,7 @@
       "idle": [
         "marine_lascannon_idle_1"
       ],
+      "moveSpeed": 9.6,
       "move": [
         "marine_heavy_bolter_run_1"
       ],
@@ -77,6 +80,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 6.4,
       "move": [
         "move_run_1"
       ],
@@ -101,6 +105,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 6.4,
       "move": [
         "move_run_1"
       ],
@@ -126,6 +131,7 @@
         "idle_pistol_2",
         "idle_pistol_3"
       ],
+      "moveSpeed": 9.7,
       "move": [
         "run_pistol"
       ],
@@ -150,6 +156,7 @@
       "idle": [
         "idle_1"
       ],
+      "moveSpeed": 9.8,
       "move": [
         "run_1"
       ],
@@ -171,6 +178,7 @@
         "sb_idle_2",
         "sb_idle_3"
       ],
+      "moveSpeed": 7.5,
       "move": [
         "sb_move_run"
       ],
@@ -194,6 +202,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 5.1,
       "move": [
         "run_1"
       ],
@@ -217,6 +226,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 3,
       "move": [
         "run_1",
         "run_2"
@@ -242,6 +252,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.6,
       "move": [
         "run_1"
       ],
@@ -266,6 +277,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 6.5,
       "move": [
         "move_run_1"
       ],
@@ -290,6 +302,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 9.7,
       "move": [
         "run_1"
       ],
@@ -311,6 +324,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.6,
       "move": [
         "move_run_1"
       ],
@@ -333,6 +347,7 @@
       "idle": [
         "idle_1"
       ],
+      "moveSpeed": 4.8,
       "move": [
         "run_1"
       ],
@@ -356,6 +371,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 4.1,
       "move": [
         "run_1"
       ],
@@ -494,6 +510,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 6.4,
       "move": [
         "run_1"
       ],
@@ -534,6 +551,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 4.2,
       "move": [
         "run_1"
       ],
@@ -556,6 +574,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.5,
       "move": [
         "run_1"
       ],
@@ -578,6 +597,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 5,
       "move": [
         "move_run_1"
       ],
@@ -603,6 +623,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.6,
       "move": [
         "run_1"
       ],
