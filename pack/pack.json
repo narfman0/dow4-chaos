@@ -11,35 +11,35 @@
       "name": "Abaddon the Despoiler",
       "card": "abaddon",
       "primarch": true,
-      "blurb": "Warmaster of Chaos, with the Talon of Horus and Drach'nyen (Primarch rules)."
+      "blurb": "Warmaster of Chaos, with the Talon of Horus and Drach'nyen."
     },
     {
       "id": "unit_csm_lord",
       "donor": "unit_spm_termcptuniq_default",
       "name": "Chaos Lord",
       "card": "lord",
-      "blurb": "Warlord of the traitor legions (Terminator Captain rules)."
+      "blurb": "Warlord of the traitor legions."
     },
     {
       "id": "unit_csm_sorcerer",
       "donor": "unit_spm_chflibruniq_default",
       "name": "Sorcerer",
       "card": "sorcerer",
-      "blurb": "Master of the warp (Chief Librarian rules)."
+      "blurb": "Master of the warp."
     },
     {
       "id": "unit_csm_apostle",
       "donor": "unit_spm_chaplainuniq_default",
       "name": "Icon Bearer",
       "card": "apostle",
-      "blurb": "Carries the warband's icon into battle (Chaplain rules)."
+      "blurb": "Carries the warband's icon into battle."
     },
     {
       "id": "unit_csm_champion",
       "donor": "unit_spm_phoboscptuniq_default",
       "name": "Aspiring Champion",
       "card": "champion",
-      "blurb": "Raider captain (Phobos Captain rules)."
+      "blurb": "Raider captain."
     }
   ],
   "resource": {

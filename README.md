@@ -13,10 +13,10 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 | Commander | Rules of | |
 |---|---|---|
-| Chaos Lord | `unit_spm_termcptuniq_default` | Warlord of the traitor legions (Terminator Captain rules). |
-| Sorcerer | `unit_spm_chflibruniq_default` | Master of the warp (Chief Librarian rules). |
-| Icon Bearer | `unit_spm_chaplainuniq_default` | Carries the warband's icon into battle (Chaplain rules). |
-| Aspiring Champion | `unit_spm_phoboscptuniq_default` | Raider captain (Phobos Captain rules). |
+| Chaos Lord | `unit_spm_termcptuniq_default` | Warlord of the traitor legions. |
+| Sorcerer | `unit_spm_chflibruniq_default` | Master of the warp. |
+| Icon Bearer | `unit_spm_chaplainuniq_default` | Carries the warband's icon into battle. |
+| Aspiring Champion | `unit_spm_phoboscptuniq_default` | Raider captain. |
 
 ### Abaddon the Despoiler: bought during the match
 

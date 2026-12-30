@@ -4,7 +4,13 @@
     "unit_csm_lord_name": "Chaos Lord",
     "unit_csm_sorcerer_name": "Sorcerer",
     "unit_csm_apostle_name": "Icon Bearer",
-    "unit_csm_champion_name": "Aspiring Champion"
+    "unit_csm_champion_name": "Aspiring Champion",
+    "upg_csm_intercessor_grenade_ability_title": "Frag Grenades",
+    "context_menu_tooltip_buff_csm_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+    "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+    "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time",
+    "unit_csm_primarch_lion_role": "Warmaster",
+    "unit_csm_abaddon_role": "Warmaster"
   },
   "prefixes": {
     "unit_csm_infiltrat": "Cultists",
@@ -196,132 +202,140 @@
     "res_csm_walker_toughness_1": "Dreadnought Hide",
     "res_csm_walkers_health_1": "Dreadnought Frame I",
     "res_csm_walkers_health_2": "Dreadnought Frame II",
-    "res_csm_weaponbuff_flamethrowers_1": "Warpflame"
+    "res_csm_weaponbuff_flamethrowers_1": "Warpflame",
+    "abi_csm_asintercessor_rocketjump": "Jump Pack Assault",
+    "res_csm_vanguard_armor_1": "Hardened Raiders",
+    "abi_csm_general_grenade_throw": "Frag Grenades",
+    "upg_csm_phoboscptuniq_strategist": "Raid Planner",
+    "abi_csm_dreadnought_fragstorm_attack": "Frag Launcher",
+    "unit_csm_chflibribase_default": "Sorcerer",
+    "abi_csm_dreadnought_rocketlauncher_attack": "Havoc Launcher",
+    "abi_csm_phoboscptuniq_solo_sniper_buff": "Killing Shot: Honed",
+    "abi_csm_phoboscptuniq_global_offense_cp_buff": "Raid Planner",
+    "abi_csm_invictor_fragstorm_attack": "Frag Launcher",
+    "unit_csm_droppod_stormbolter": "Dreadclaw",
+    "abi_csm_repulsorexec_fragstorm_attack": "Frag Launcher",
+    "abi_csm_repulsorexec_rocketlauncher_attack": "Havoc Launcher",
+    "abi_csm_termcptuniq_attach_buff": "Lord's Retinue",
+    "abi_csm_termcptuniq_attach_character_buff": "Lord's Retinue",
+    "abi_csm_phoboscptuniq_attach_character_buff": "Champion's Warband",
+    "abi_csm_phoboscptuniq_attach_character": "Champion's Warband",
+    "abi_csm_termcptuniq_attach_character": "Lord's Retinue",
+    "abi_csm_chflibruniq_attach_buff": "Sorcerer's Coven",
+    "abi_csm_phoboscptuniq_attach_buff": "Champion's Warband",
+    "upg_csm_phoboscptuniq_weapon_debuff": "Cursed Bolt Pistol",
+    "abi_csm_chflibruniq_attach_character": "Sorcerer's Coven",
+    "abi_csm_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+    "abi_csm_phoboscptuniq_shot_plasma": "Combi-plasma: Overcharge",
+    "abi_csm_termcptuniq_offense_debuff": "Dread Presence",
+    "abi_csm_termcptuniq_emergencyreserve": "Warp Withdrawal",
+    "abi_csm_dreadnoughtrdm_macroplasma_overcharge": "Plasma Destroyer Overcharge",
+    "abi_csm_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+    "abi_csm_phoboscptuniq_shot_plasma_test": "Combi-plasma: Overcharge",
+    "abi_csm_infiltrat_restore_model_buff": "Fresh Converts",
+    "abi_csm_infiltrator_restore_model": "Fresh Converts",
+    "abi_csm_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+    "abi_csm_chaplainuniq_attach_character": "Bearer's Congregation",
+    "upg_csm_termcptuniq_debuff_damage": "Dread Presence",
+    "upg_csm_termcptuniq_emergencyreserve": "Warp Withdrawal",
+    "upg_csm_termcptuniq_aoc": "Thrive on Slaughter",
+    "abi_csm_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+    "upg_csm_termcptuniq_boost_defense": "Fleshmetal Plate",
+    "upg_csm_termcptuniq_boost_offense": "Hatred of Ages",
+    "abi_csm_gladiator_rocketlauncher_attack": "Havoc Launcher",
+    "abi_csm_chaplainuniq_attach_buff": "Bearer's Congregation",
+    "abi_csm_chaplainuniq_attackers_debuff": "Aura of Dread",
+    "abi_csm_chaplainuniq_aura_aoc": "Icon of the Dark Gods",
+    "abi_csm_chaplainuniq_boost_charge": "Litany of Wrath",
+    "abi_csm_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+    "abi_csm_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+    "abi_csm_termcptuniq_aoc_onhit_new": "Thrive on Slaughter",
+    "upg_csm_chaplainuniq_aura_aoc": "Icon of the Dark Gods",
+    "upg_csm_infiltrat_restore_model": "Fresh Converts",
+    "abi_csm_termcptuniq_boost_defense": "Fleshmetal Plate",
+    "abi_csm_termcptuniq_boost_offense": "Hatred of Ages",
+    "abi_csm_lion_passive": "Warmaster's Will",
+    "abi_csm_asintercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+    "abi_csm_asintercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma",
+    "abi_csm_intercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma"
+  },
+  "keep": [
+    "Burning Hatred",
+    "Fire Overwatch",
+    "Lightning Deployment",
+    "Reinforced Bulwarks",
+    "War-Tempered Artifice"
+  ],
+  "weapons": {
+    "listeningpost2": "Heavy Bolter",
+    "listeningpost3": "Reaper Autocannon",
+    "stormbolter": "Combi-bolter"
   },
   "words": [
-    [
-      "Invictor Tactical Warsuit Squad",
-      "Defiler"
-    ],
-    [
-      "Redemptor Dreadnought Squad",
-      "Chaos Dreadnought"
-    ],
-    [
-      "Assault Intercessor Squad",
-      "Khorne Berzerkers"
-    ],
-    [
-      "Invictor Tactical Warsuit",
-      "Defiler"
-    ],
-    [
-      "Bladeguard Veteran Squad",
-      "Possessed Marines"
-    ],
-    [
-      "Redemptor Dreadnought",
-      "Chaos Dreadnought"
-    ],
-    [
-      "Assault Intercessor",
-      "Khorne Berzerkers"
-    ],
-    [
-      "Bladeguard Veteran",
-      "Possessed Marines"
-    ],
-    [
-      "Infiltrator Squad",
-      "Cultists"
-    ],
-    [
-      "Intercessor Squad",
-      "Chaos Space Marines"
-    ],
-    [
-      "Thunderhawk Relay",
-      "Warp Gate"
-    ],
-    [
-      "Hammerfall Bunker",
-      "Hellfire Tower"
-    ],
-    [
-      "Eliminator Squad",
-      "Noise Marines"
-    ],
-    [
-      "Eradicator Squad",
-      "Havocs"
-    ],
-    [
-      "Terminator Squad",
-      "Chaos Terminators"
-    ],
-    [
-      "Tarantula Turret",
-      "Heavy Bolter Turret"
-    ],
-    [
-      "Chapel Barracks",
-      "Chaos Temple"
-    ],
-    [
-      "Space Marines",
-      "Chaos Space Marines"
-    ],
-    [
-      "Auspex Shrine",
-      "Listening Post"
-    ],
-    [
-      "Space Marine",
-      "Chaos Space Marine"
-    ],
-    [
-      "Chapter Keep",
-      "Desecrated Stronghold"
-    ],
-    [
-      "Infiltrator",
-      "Cultists"
-    ],
-    [
-      "Intercessor",
-      "Chaos Space Marines"
-    ],
-    [
-      "Eliminator",
-      "Noise Marines"
-    ],
-    [
-      "Eradicator",
-      "Havocs"
-    ],
-    [
-      "Terminator",
-      "Chaos Terminators"
-    ],
-    [
-      "Strategium",
-      "Sacrificial Circle"
-    ],
-    [
-      "Drop Pod",
-      "Dreadclaw"
-    ],
-    [
-      "Chapter",
-      "Warband"
-    ],
-    [
-      "Armoury",
-      "Machine Pit"
-    ],
-    [
-      "Sanctum",
-      "Daemon Pit"
-    ]
+    ["Supercharge Macro Plasma Incinerator", "Plasma Destroyer Overcharge"],
+    ["Twin Heavy Onslaught Gatling Cannon", "Heavy Bolter"],
+    ["Invictor Tactical Warsuit Squad", "Defiler"],
+    ["Redemptor Dreadnought Squad", "Chaos Dreadnought"],
+    ["Repulsor Executioner Squad", "Chaos Land Raider"],
+    ["Assault Intercessor Squad", "Khorne Berzerkers"],
+    ["Invictor Tactical Warsuit", "Defiler"],
+    ["Supercharge Plasma Pistol", "Champion: Overcharged Plasma"],
+    ["Fragstorm Grenade Barrage", "Frag Launcher"],
+    ["Bladeguard Veteran Squad", "Possessed Marines"],
+    ["Special Issue Ammunition", "Killing Shot"],
+    ["Supercharge Combi-Plasma", "Combi-plasma: Overcharge"],
+    ["Gladiator Valiant Squad", "Chaos Vindicator"],
+    ["Gladiator Reaper Squad", "Chaos Predator"],
+    ["Redemptor Dreadnought", "Chaos Dreadnought"],
+    ["Chief Librarian Squad", "Sorcerer"],
+    ["Storm Bolter Drop Pod", "Dreadclaw"],
+    ["Repulsor Executioner", "Chaos Land Raider"],
+    ["Company Master Squad", "Chaos Lord"],
+    ["Assault Intercessor", "Khorne Berzerkers"],
+    ["Bladeguard Veteran", "Possessed Marines"],
+    ["a Terminator Squad", "Chaos Terminators"],
+    ["Infiltrator Squad", "Cultists"],
+    ["Intercessor Squad", "Chaos Space Marines"],
+    ["Thunderhawk Relay", "Warp Gate"],
+    ["Hammerfall Bunker", "Hellfire Tower"],
+    ["Gladiator Valiant", "Chaos Vindicator"],
+    ["Eliminator Squad", "Noise Marines"],
+    ["Eradicator Squad", "Havocs"],
+    ["Terminator Squad", "Chaos Terminators"],
+    ["Tarantula Turret", "Heavy Bolter Turret"],
+    ["Gladiator Reaper", "Chaos Predator"],
+    ["an Auspex Shrine", "a Listening Post"],
+    ["Chapel Barracks", "Chaos Temple"],
+    ["Emperor's Wrath", "Doombolt: Warp Lightning"],
+    ["Chief Librarian", "Sorcerer"],
+    ["Power Generator", "Plasma Generator"],
+    ["Outrider Squad", "Chaos Bikers"],
+    ["Company Master", "Chaos Lord"],
+    ["Chaplain Squad", "Icon Bearer"],
+    ["Twin Las-Talon", "Reaper Autocannon"],
+    ["Space Marines", "Chaos Space Marines"],
+    ["Auspex Shrine", "Listening Post"],
+    ["A Thunderhawk", "A Heldrake"],
+    ["Captain Squad", "Aspiring Champion"],
+    ["Space Marine", "Chaos Space Marine"],
+    ["Chapter Keep", "Desecrated Stronghold"],
+    ["Storm Bolter", "Combi-bolter"],
+    ["Infiltrator", "Cultists"],
+    ["Intercessor", "Chaos Space Marines"],
+    ["Eliminator", "Noise Marines"],
+    ["Eradicator", "Havocs"],
+    ["Terminator", "Chaos Terminators"],
+    ["Strategium", "Sacrificial Circle"],
+    ["an Armoury", "a Machine Pit"],
+    ["Gladiator", "Chaos Predator and Chaos Vindicator"],
+    ["Armouries", "Machine Pits"],
+    ["Drop Pod", "Dreadclaw"],
+    ["Outrider", "Chaos Bikers"],
+    ["Chaplain", "Icon Bearer"],
+    ["Chapter", "Warband"],
+    ["Armoury", "Machine Pit"],
+    ["Sanctum", "Daemon Pit"],
+    ["Captain", "Aspiring Champion"],
+    ["Smite", "Doombolt"]
   ]
 }
