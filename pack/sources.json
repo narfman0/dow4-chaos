@@ -283,6 +283,74 @@
         "_note": "sonic blaster loadout (sb_ clips), the model's own vis_shoulder_pad_1 (right pad is shoulder_pad_r_1 alone); built box 2.47 (plume)"
       }
     },
+    "terminator_autocannon": {
+      "source": "chaos_terminator_kekoulis",
+      "donor": [],
+      "keys": [
+        "spm_terminator_assaultcannon*",
+        "mod_spm_terminator_assaultcannon*",
+        "csm_terminator_assaultcannon*",
+        "csm_wg_terminator_assaultcannon*"
+      ],
+      "args": "--hide visual_target_finder_01,visual_target_finder_02,visual_target_finder_03,weapon_cyclone_missile_launcher,cyclone_missile,banner_upgrade_1,banner_upgrade_2,banner_upgrade_3,icon_undivided,marine_banner_rod,marine_banner,weapon_heavy_flamer,weapon_lightning_claw_dual,weapon_lightning_claw,weapon_chainfist_r,weapon_chainfist_l,weapon_chainfist_attachment,weapon_plasma_cannon,weapon_storm_bolter,volkite_serpenta,weapon_power_weapon_01,chaos_chain_axe,chain_axe_blade,shoulder_pad_r_01,shoulder_pad_l_01,head_sergeant,head_sergeant2,head_sergeant_2,terminator_shins_02,terminator_shins_03,terminator_shins_04,terminator_legs_2,vis_shin_decoration_01 --clips assault_cannon_idle_1,assault_cannon_idle_2,assault_cannon_idle_3,assault_cannon_run_1,melee_1,melee_2,assault_cannon_idle_fire_1,assault_cannon_die_1",
+      "mapping": {
+        "height": 3.0,
+        "idle": [
+          "assault_cannon_idle_1",
+          "assault_cannon_idle_2",
+          "assault_cannon_idle_3"
+        ],
+        "moveSpeed": 5.1,
+        "move": [
+          "assault_cannon_run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2"
+        ],
+        "fire": [
+          "assault_cannon_idle_fire_1"
+        ],
+        "die": [
+          "assault_cannon_die_1"
+        ],
+        "_note": "the terminator with the autocannon he bought"
+      }
+    },
+    "terminator_flamer": {
+      "source": "chaos_terminator_kekoulis",
+      "donor": [],
+      "keys": [
+        "spm_terminator_hvyflamer*",
+        "mod_spm_terminator_hvyflamer*",
+        "csm_terminator_hvyflamer*",
+        "csm_wg_terminator_hvyflamer*"
+      ],
+      "args": "--hide visual_target_finder_01,visual_target_finder_02,visual_target_finder_03,weapon_cyclone_missile_launcher,cyclone_missile,banner_upgrade_1,banner_upgrade_2,banner_upgrade_3,icon_undivided,marine_banner_rod,marine_banner,weapon_storm_bolter,weapon_lightning_claw_dual,weapon_lightning_claw,weapon_chainfist_r,weapon_chainfist_l,weapon_chainfist_attachment,weapon_plasma_cannon,weapon_assult_cannon,weapon_assault_cannon_chamber,volkite_serpenta,weapon_power_weapon_01,chaos_chain_axe,chain_axe_blade,shoulder_pad_r_01,shoulder_pad_l_01,head_sergeant,head_sergeant2,head_sergeant_2,terminator_shins_02,terminator_shins_03,terminator_shins_04,terminator_legs_2,vis_shin_decoration_01 --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,heavy_flamer_fire_1,die_1",
+      "mapping": {
+        "height": 3.0,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "moveSpeed": 5.1,
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2"
+        ],
+        "fire": [
+          "heavy_flamer_fire_1"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "_note": "the terminator with the heavy flamer he bought"
+      }
+    },
     "terminator": {
       "source": "chaos_terminator_kekoulis",
       "donor": [
@@ -501,6 +569,38 @@
           "die_2"
         ],
         "_note": "squad leader, power sword and bolt pistol; built box 2.64 (backpack horns)"
+      }
+    },
+    "dreadnought_plasma": {
+      "source": "chaos_dreadnought",
+      "donor": [],
+      "keys": [
+        "spm_dreadnoughtrdm_plasmainci*",
+        "mod_spm_dreadnoughtrdm_plasmainci*",
+        "csm_dreadnoughtrdm_plasmainci*"
+      ],
+      "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_plasma_cannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_plasma_cannon,die_1",
+      "mapping": {
+        "height": 5.8,
+        "idle": [
+          "idle_1"
+        ],
+        "moveSpeed": 4.8,
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "weapon_r_fire_plasma_cannon"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "_note": "the dreadnought with the plasma cannon it bought"
       }
     },
     "dreadnought": {
@@ -746,6 +846,70 @@
         "die": [
           "die_1"
         ]
+      }
+    },
+    "lord_maul": {
+      "source": "chaos_lord_terminator",
+      "donor": [],
+      "keys": [
+        "spm_termcptuniq_hammer*",
+        "mod_spm_termcptuniq_hammer*",
+        "csm_termcptuniq_hammer*"
+      ],
+      "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,double_hand_mace_d2,stormbolter_d201 --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_1,die_1",
+      "mapping": {
+        "height": 3.6,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "moveSpeed": 4.2,
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2"
+        ],
+        "fire": [
+          "fire_1"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "_note": "the lord with the maul he bought"
+      }
+    },
+    "lord_autocannon": {
+      "source": "chaos_lord_terminator",
+      "donor": [],
+      "keys": [
+        "spm_termcptuniq_assaultcannon*",
+        "mod_spm_termcptuniq_assaultcannon*",
+        "csm_termcptuniq_assaultcannon*"
+      ],
+      "args": "--show terminator_body_d2,foreleg_d2,standard_chest_armor,terminator_head_d201,horns_d2_02,shoulder_undivided_01_d2,shoulder_undivided_parts_d2,shoulder_undivided_r_01_d2,cape_d2_01,power_sword_d2,reaper_autocannon --clips idle_1,idle_2,run_1,melee_1,melee_2,fire_autocannon,die_1",
+      "mapping": {
+        "height": 5.3,
+        "idle": [
+          "idle_1",
+          "idle_2"
+        ],
+        "moveSpeed": 4.2,
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2"
+        ],
+        "fire": [
+          "fire_autocannon"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "_note": "the lord with the autocannon he bought; the upright barrel makes the built box 3.64 against 2.47, so the height is raised to keep him his size"
       }
     },
     "lord": {

@@ -195,6 +195,54 @@
       "height": 3.0,
       "_note": "sonic blaster loadout (sb_ clips), the model's own vis_shoulder_pad_1 (right pad is shoulder_pad_r_1 alone); built box 2.47 (plume)"
     },
+    "terminator_autocannon": {
+      "source": "terminator_autocannon",
+      "height": 3.0,
+      "idle": [
+        "assault_cannon_idle_1",
+        "assault_cannon_idle_2",
+        "assault_cannon_idle_3"
+      ],
+      "moveSpeed": 5.1,
+      "move": [
+        "assault_cannon_run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "assault_cannon_idle_fire_1"
+      ],
+      "die": [
+        "assault_cannon_die_1"
+      ],
+      "_note": "the terminator with the autocannon he bought"
+    },
+    "terminator_flamer": {
+      "source": "terminator_flamer",
+      "height": 3.0,
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 5.1,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "heavy_flamer_fire_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "_note": "the terminator with the heavy flamer he bought"
+    },
     "terminator": {
       "source": "terminator",
       "idle": [
@@ -341,6 +389,29 @@
       ],
       "height": 3.2,
       "_note": "squad leader, power sword and bolt pistol; built box 2.64 (backpack horns)"
+    },
+    "dreadnought_plasma": {
+      "source": "dreadnought_plasma",
+      "height": 5.8,
+      "idle": [
+        "idle_1"
+      ],
+      "moveSpeed": 4.8,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "weapon_r_fire_plasma_cannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "_note": "the dreadnought with the plasma cannon it bought"
     },
     "dreadnought": {
       "source": "dreadnought",
@@ -544,6 +615,52 @@
       "die": [
         "die_1"
       ]
+    },
+    "lord_maul": {
+      "source": "lord_maul",
+      "height": 3.6,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 4.2,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "_note": "the lord with the maul he bought"
+    },
+    "lord_autocannon": {
+      "source": "lord_autocannon",
+      "height": 5.3,
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 4.2,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_autocannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "_note": "the lord with the autocannon he bought; the upright barrel makes the built box 3.64 against 2.47, so the height is raised to keep him his size"
     },
     "lord": {
       "source": "lord",
@@ -798,6 +915,23 @@
     }
   },
   "units": {
+    "spm_terminator_assaultcannon*": "terminator_autocannon",
+    "mod_spm_terminator_assaultcannon*": "terminator_autocannon",
+    "csm_terminator_assaultcannon*": "terminator_autocannon",
+    "csm_wg_terminator_assaultcannon*": "terminator_autocannon",
+    "spm_terminator_hvyflamer*": "terminator_flamer",
+    "mod_spm_terminator_hvyflamer*": "terminator_flamer",
+    "csm_terminator_hvyflamer*": "terminator_flamer",
+    "csm_wg_terminator_hvyflamer*": "terminator_flamer",
+    "spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "mod_spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "csm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "spm_termcptuniq_hammer*": "lord_maul",
+    "mod_spm_termcptuniq_hammer*": "lord_maul",
+    "csm_termcptuniq_hammer*": "lord_maul",
+    "spm_termcptuniq_assaultcannon*": "lord_autocannon",
+    "mod_spm_termcptuniq_assaultcannon*": "lord_autocannon",
+    "csm_termcptuniq_assaultcannon*": "lord_autocannon",
     "spm_infiltrat*": "cultist",
     "mod_spm_infiltrat*": "cultist",
     "csm_infiltrat*": "cultist",
