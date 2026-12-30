@@ -10,6 +10,7 @@
       "donor": "unit_spm_primarch_lion",
       "name": "Abaddon the Despoiler",
       "card": "abaddon",
+      "primarch": true,
       "blurb": "Warmaster of Chaos, with the Talon of Horus and Drach'nyen (Primarch rules)."
     },
     {
