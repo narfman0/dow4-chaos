@@ -7,3 +7,4 @@ src/
 !docs/*.png
 __pycache__/
 pack/art.tsv
+!pack/icons/*.png

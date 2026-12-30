@@ -18,13 +18,27 @@
       "donor": "unit_spm_phoboscptuniq_default"
     }
   ],
+  "abilities": {
+    "abi_csm_dark_bargain": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 2], ["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]] },
+    "abi_csm_blood_rage": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.25]] },
+    "abi_csm_warp_knit_flesh": { "like": "abi_adm_tchnoarchuniq_selfrepair", "give": ["unit_spm_bladeguard"], "without": ["SetAnimatorParameter"] },
+    "abi_csm_wall_of_noise": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_spm_eliminator"], "radius": 45, "duration": 8, "cooldown": 45, "buff": {"AllDamage": -0.2}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.25]], "auto": "gorkanaut_selfDmgBuff" },
+    "abi_csm_braced_fire": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_eradic"], "without": ["DamageTarget"], "duration": 10, "cooldown": 40, "buff": {"FiringRate": 0.35}, "with": [["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 3], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.6]] },
+    "abi_csm_warp_step": { "like": "abi_nec_deathmark_teleportjump", "give": ["unit_spm_terminator"], "range": 45, "cooldown": 60, "auto": "general_charge" },
+    "abi_csm_run_them_down": { "like": "abi_ork_warbossuniq_retreat_damage_buff", "give": ["unit_spm_outrider"], "buff": {"RetreatDamageModifier": 0.5} },
+    "abi_csm_fire_frenzy": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_dreadnoughtrdm"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0.5}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.2]] },
+    "abi_csm_claw_rush": { "like": "abi_ork_gorkanaut_charge", "give": ["unit_spm_invictor"], "range": 35, "cooldown": 35 },
+    "abi_csm_smoke_launchers": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]] },
+    "abi_csm_warmasters_will": { "like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0.1, "IncomingDamageMultiplier": -0.1} },
+    "abi_spm_chaplainuniq_charge": { "like": "abi_nec_skorpekhlduniq_spawn_skorpekh", "calls": "unit_spm_infiltrat_boltcarbine_default", "cooldown": 120 }
+  },
   "stats": {
     "unit_spm_infiltrat": { "squad": 2.0, "hp": 0.5, "damage": 0.5, "cost": 0.75 },
     "unit_spm_infernus": { "hp": 1.4, "speed": 0.9, "cost": 1.25 },
     "unit_spm_asintercessor": { "hp": 1.2, "speed": 1.1, "damage": 1.2, "cost": 1.25 },
     "unit_spm_asintjumppack": { "hp": 0.85, "speed": 1.1, "damage": 1.1 },
-    "unit_spm_bladeguard": { "hp": 1.1, "speed": 1.15, "damage": 1.1, "cost": 1.2 },
-    "unit_spm_eliminator": { "hp": 1.1, "damage": 0.95 },
+    "unit_spm_bladeguard": { "hp": 1.1, "speed": 1.15, "damage": 1.1, "cost": 1.32 },
+    "unit_spm_eliminator": { "hp": 1.1, "damage": 0.95, "stealth": false },
     "unit_spm_outrider": { "damage": 1.1 },
     "unit_spm_dreadnoughtrdm": { "hp": 1.05, "damage": 1.1, "speed": 0.95 },
     "unit_spm_invictor": { "hp": 1.4, "damage": 1.2, "speed": 0.9, "cost": 1.4 },
