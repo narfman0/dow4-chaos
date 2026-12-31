@@ -1,6 +1,7 @@
 {
   "pack": "chaos",
   "title": "Chaos Space Marines",
+  "setting": "Warhammer 40k",
   "palette": "Colours: (matte black armour plates:1.3) with thin tarnished gold edge trim, dark red eye lenses, bone-coloured horns, dull steel weapons",
   "reference_credit": "Ultimate Apocalypse and Dawn of War models",
   "units": [
