@@ -3,6 +3,7 @@
   "models": {
     "cultist": {
       "source": "cultist",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -101,6 +102,7 @@
     },
     "berzerker": {
       "source": "berzerker",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -127,6 +129,7 @@
     },
     "raptor": {
       "source": "raptor",
+      "leftHanded": true,
       "idle": [
         "idle_pistol_1",
         "idle_pistol_2",
@@ -301,6 +304,7 @@
     },
     "aspiring_champion": {
       "source": "aspiring_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -327,6 +331,7 @@
     },
     "berzerker_champion": {
       "source": "berzerker_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -352,6 +357,7 @@
     },
     "raptor_champion": {
       "source": "raptor_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -373,6 +379,7 @@
     },
     "noise_champion": {
       "source": "noise_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -694,6 +701,7 @@
     },
     "lord_maul": {
       "source": "lord_maul",
+      "leftHanded": true,
       "height": 3.6,
       "idle": [
         "idle_1",
@@ -717,6 +725,7 @@
     },
     "lord_autocannon": {
       "source": "lord_autocannon",
+      "leftHanded": true,
       "height": 5.3,
       "idle": [
         "idle_1",
@@ -740,6 +749,7 @@
     },
     "lord": {
       "source": "lord",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -763,6 +773,7 @@
     },
     "sorcerer": {
       "source": "sorcerer",
+      "leftHanded": true,
       "idle": [
         "idle_2",
         "idle_3"
@@ -785,6 +796,7 @@
     },
     "apostle": {
       "source": "apostle",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -817,6 +829,7 @@
     },
     "champion": {
       "source": "champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
