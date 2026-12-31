@@ -1,6 +1,6 @@
 {
   "units": [
-    { "id": "unit_csm_abaddon", "donor": "unit_spm_primarch_lion", "cost": 2.0, "time": 1.5 },
+    { "id": "unit_csm_abaddon", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90 },
     {
       "id": "unit_csm_lord",
       "donor": "unit_spm_termcptuniq_default"
@@ -17,6 +17,9 @@
       "id": "unit_csm_champion",
       "donor": "unit_spm_phoboscptuniq_default"
     }
+  ],
+  "offers": [
+    {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_csm_abaddon", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"}
   ],
   "abilities": {
     "abi_csm_dark_bargain": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 2], ["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]] },

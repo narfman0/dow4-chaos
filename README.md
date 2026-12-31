@@ -23,11 +23,14 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 Warmaster of Chaos, with the Talon of Horus and Drach'nyen (Primarch rules, `unit_spm_primarch_lion`).
 
 He is not on the lobby's commander list. Pick one of the commanders above; in the match your headquarters, the Desecrated Stronghold,
-sells Abaddon too, so you can have both on the field, one of each. He costs 700 requisition and 60 power and takes 45 seconds. If he
-falls, you can buy him again for the same price (is the headquarters still selected, select something else first, or his button does
-not show). Computer players do not get him yet.
+sells Abaddon too, so you can have both on the field, one of each. His button is there from the start but stays grey until you own an
+**upgraded Daemon Pit**; its text says so. He costs 1200 requisition and 150 power, takes 45 seconds, and while he lives he takes 20
+population and 90 requisition a minute. If he falls, you can buy him again for the same price (is the headquarters still selected, select
+something else first, or his button may stay grey). Computer players save for him and buy him too, from Medium up; Easy and Very Easy
+do not get him.
 
-This comes with the first release after plugin 0.4.7. In the downloads up to then Abaddon is the first commander on the lobby's list.
+This is on `main` and comes with the first release after 0.5.0. In 0.5.0 he costs 700 requisition and 60 power, can be bought from the
+start, and computer players do not get him.
 
 ## Units
 
@@ -142,7 +145,7 @@ and autocannon.
 ## State on 2026-12-25
 
 - **Models:** 40; all 24 unit models photographed on 2026-12-28, the 15 buildings and the rest on 2026-12-26.
-- **Abaddon** (since 2026-12-28): one AI match won with him. From the first release after plugin 0.4.7 only players get him.
+- **Abaddon** (since 2026-12-28): one AI match won with him. In 0.5.0 only players get him, after it computer players from Medium up too.
   He is a 3D-print sculpt by **Alexander Domenech Muñoz**. Changed by this project: reduced for the game, coloured, given a skeleton and
   animations. The sculpt stays Alexander Domenech Muñoz's and is not under this repository's licence: ask the maker before using it for anything else.
   In the Army Painter he keeps his own colours in every scheme.
