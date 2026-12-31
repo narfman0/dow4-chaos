@@ -50,7 +50,7 @@ get him.
 | Defiler | `unit_spm_invictor*` |
 | Chaos Predator | `unit_spm_gladiator_reaper*` |
 | Chaos Vindicator | `unit_spm_gladiator_valiant*` |
-| Chaos Land Raider | `unit_spm_repulsorexec*` |
+| Chaos Land Raider (carries two squads) | `unit_spm_repulsorexec*` |
 | Daemon Prince | `unit_spm_primarch*` |
 | Abaddon the Despoiler | bought in the match, `unit_spm_primarch_lion` |
 | Chaos Lord | `unit_spm_termcptuniq*` |
@@ -60,6 +60,13 @@ get him.
 
 **Not in 0.6.0:** Plague Marines are on sale, in the Chaos Temple beside the Chaos Space Marines: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
 them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
+## Transports
+
+Not in 0.6.0. The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+"Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
+its passengers are thrown out with 40 % less health. Vehicles, walkers, Chaos Bikers stay outside. The computer player
+does not load its transports.
 
 ## Abilities
 
