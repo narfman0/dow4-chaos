@@ -593,6 +593,29 @@
         "eff_R_multi_melta_valiant_02": ["vindicator_gun", -0.4675, 1.491, 3.04]
       }
     },
+    "rhino": {
+      "source": "rhino",
+      "idle": ["idle_1"],
+      "fire": ["gunner_fire"],
+      "die": ["death_1", "death_2"],
+      "height": 4.0,
+      "move": [],
+      "melee": [],
+      "aim": [{"yaw": "aim_horizontal_main", "pitch": ["aim_vertical_main"]}],
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_R_heavy_onslaught_gatling_cannon": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_L_tempest_bolter_reaper_01": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_L_tempest_bolter_reaper_02": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_L_tempest_bolter_reaper_03": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_L_tempest_bolter_reaper_04": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_R_tempest_bolter_reaper_01": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_R_tempest_bolter_reaper_02": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_R_tempest_bolter_reaper_03": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744],
+        "eff_R_tempest_bolter_reaper_04": ["land_speeder_double_heavy_bolter", -0.4843, 2.148, 2.744]
+      }
+    },
     "land_raider": {
       "source": "land_raider",
       "idle": [
@@ -1087,6 +1110,8 @@
     "spm_gladiator_valiant*": "vindicator",
     "mod_spm_gladiator_valiant*": "vindicator",
     "csm_gladiator_valiant*": "vindicator",
+    "csm_rhino": "rhino",
+    "csm_rhino*": "rhino",
     "spm_repulsorexec*": "land_raider",
     "mod_spm_repulsorexec*": "land_raider",
     "csm_repulsorexec*": "land_raider",

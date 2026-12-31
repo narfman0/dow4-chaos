@@ -51,6 +51,7 @@ get him.
 | Chaos Predator | `unit_spm_gladiator_reaper*` |
 | Chaos Vindicator | `unit_spm_gladiator_valiant*` |
 | Chaos Land Raider (carries two squads) | `unit_spm_repulsorexec*` |
+| Chaos Rhino (carries two squads) | extra unit, on sale in the first vehicle building |
 | Daemon Prince | `unit_spm_primarch*` |
 | Abaddon the Despoiler | bought in the match, `unit_spm_primarch_lion` |
 | Chaos Lord | `unit_spm_termcptuniq*` |
@@ -67,6 +68,9 @@ Not in 0.6.0. The Chaos Land Raider carries two squads, commanders on foot inclu
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. Vehicles, walkers, Chaos Bikers stay outside. The computer player
 does not load its transports.
+
+New beside it: the **Chaos Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
+tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs a shared plugin newer than 0.6.0.
 
 ## Abilities
 

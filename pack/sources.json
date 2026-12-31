@@ -750,6 +750,38 @@
         ]
       }
     },
+    "rhino": {
+      "source": "chaos_rhino_codex",
+      "donor": [],
+      "keys": [
+        "csm_rhino",
+        "csm_rhino*"
+      ],
+      "args": "--show predator_chassis,predator_track_l,predator_track_r,predator_l_wheels,predator_r_wheels,space_marine_gunner_torso,space_marine_gunner_shoulder_pad_l,space_marine_gunner_shoulder_pad_r,space_marine_gunner_arm_l,space_marine_gunner_arm_r,connector,combi_bolter,head_1 --clips idle_1,gunner_idle_1,gunner_fire,death_1,death_2 --borrow chaos_vindicator=idle_1,death_1,death_2",
+      "mapping": {
+        "height": 4.0,
+        "idle": [
+          "idle_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "gunner_fire"
+        ],
+        "die": [
+          "death_1",
+          "death_2"
+        ],
+        "aim": [
+          {
+            "yaw": "aim_horizontal_main",
+            "pitch": [
+              "aim_vertical_main"
+            ]
+          }
+        ]
+      }
+    },
     "land_raider": {
       "source": "chaos_land_raider_codex",
       "donor": [

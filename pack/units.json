@@ -20,9 +20,14 @@
   ],
   "offers": [
     {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_csm_abaddon", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"},
-    {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [320, 0], "time": 15, "marks": true, "rating": 6}
+    {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [320, 0], "time": 15, "marks": true, "rating": 6},
+    {"at": "bdg_spm_production2", "like": "unit_spm_outrider_standard_default", "unit": "unit_csm_rhino", "price": [280, 20], "time": 20, "rating": 8}
   ],
+  "extra": {
+    "unit_csm_rhino": {"donor": "unit_spm_gladiator_reaper_default", "card": "rhino", "hp": 0.5, "armor": -2, "speed": 1.3, "silent": ["wpn_spm_gladiator_reaper_heavyonslaught"], "population": 6, "upkeep": 22.4, "equipment": "upg_csm_rhino", "transport": {"squads": 2}}
+  },
   "drop": {
+    "unit_csm_rhino": ["*"],
     "unit_spm_infernus": ["upg_spm_intercessor_stalkerboltrifle", "upg_spm_intercessor_autoboltrifle", "upg_spm_intercessor_auxgrenade", "upg_spm_intercessorsgt_pwrflame", "upg_spm_intercessorsgt_hmrplasma"]
   },
   "abilities": {

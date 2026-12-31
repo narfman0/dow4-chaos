@@ -1,5 +1,10 @@
 {
   "names": {
+    "unit_csm_rhino_name": "Chaos Rhino",
+    "unit_csm_rhino_role": "Transport",
+    "unit_csm_rhino_description": "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>",
+    "upg_csm_rhino_name": "Combi-Bolter",
+    "upg_csm_rhino_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>",
     "tooltip_abi_csm_unfeeling_march_title": "Unfeeling March",
     "tooltip_abi_csm_unfeeling_march_content": "Takes less damage for a duration. Moves slower meanwhile.",
     "upg_csm_unfeeling_march_name": "Unfeeling March",
