@@ -28,7 +28,7 @@
     "abi_csm_run_them_down": { "like": "abi_ork_warbossuniq_retreat_damage_buff", "give": ["unit_spm_outrider"], "buff": {"RetreatDamageModifier": 0.5} },
     "abi_csm_fire_frenzy": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_dreadnoughtrdm"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0.5}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.2]] },
     "abi_csm_claw_rush": { "like": "abi_ork_gorkanaut_charge", "give": ["unit_spm_invictor"], "range": 35, "cooldown": 35 },
-    "abi_csm_smoke_launchers": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]] },
+    "abi_csm_smoke_launchers": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "smoke": true, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]] },
     "abi_csm_warmasters_will": { "like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0.1, "IncomingDamageMultiplier": -0.1} },
     "abi_spm_chaplainuniq_charge": { "like": "abi_nec_skorpekhlduniq_spawn_skorpekh", "calls": "unit_spm_infiltrat_boltcarbine_default", "cooldown": 120 }
   },
