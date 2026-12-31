@@ -1,0 +1,57 @@
+{
+  "_comment": "Chaos Space Marines: a bit of everything. Cultists take the points, Marines and Havocs fight.",
+  "phases": [
+    {"cultists": 1, "marines": 0.6},
+    {"cultists": 0.7, "marines": 1, "berzerkers": 0.6, "plague": 0.5},
+    {"marines": 1, "berzerkers": 0.7, "plague": 0.6, "havocs": 0.5},
+    {"marines": 0.3, "plague": 0.2, "cultists": 0.2, "havocs": 1, "noise": 0.5, "bikers": 0.4, "possessed": 0.7, "terminators": 0.5, "defiler": 0.7},
+    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
+    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
+    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
+  ],
+  "lateFrom": 4,
+  "late": {
+    "iron": {"defiler": 0.8, "predator": 1.5, "dreadnought": 1.7, "havocs": 0.6},
+    "elite": {"possessed": 1.5, "terminators": 1, "raider": 1.2, "dreadnought": 0.5},
+    "horde": {"marines": 1, "berzerkers": 0.8, "plague": 0.6, "defiler": 1.2, "dreadnought": 1}
+  },
+  "army": [[2, 4], [3, 5], [4, 7], [6, 8], [7, 9], [9, 11], [11, 13]],
+  "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
+  "income": [[0, 0], [450, 15], [550, 25], [650, 35], [780, 45], [900, 55], [1050, 60]],
+  "build": [
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1", "bdg_spm_researchcenter_s1"],
+    null,
+    null,
+    null
+  ],
+  "buildingUpgrades": [
+    null,
+    null,
+    null,
+    ["upg_spm_production1_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1", "upg_spm_production2_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1", "upg_spm_production2_upgrade1"]
+  ],
+  "forts": {
+    "bdg_spm_turretsmall_base_s1": [2, 3, 3, 4, 4, 4, 4]
+  },
+  "lists": {
+    "cultists": {"tier": 0, "units": {"unit_spm_infiltrat_boltcarbine_default": 2}},
+    "marines": {"tier": 0, "units": {"unit_spm_intercessor_boltrifle_default": 1, "unit_spm_infiltrat_boltcarbine_default": [1, 2]}},
+    "berzerkers": {"tier": 0, "units": {"unit_spm_asintercessor_chainswd_default": 1}},
+    "plague": {"tier": 0, "units": {"unit_spm_infernus_pyreblaster": 1}},
+    "havocs": {"tier": 1, "units": {"unit_spm_eradic_meltarifle_default": 2}},
+    "noise": {"tier": 1, "units": {"unit_spm_eliminator_boltsniper_default": 1, "unit_spm_intercessor_boltrifle_default": [1, 2]}},
+    "bikers": {"tier": 1, "units": {"unit_spm_outrider_standard_default": 2}},
+    "possessed": {"tier": 1, "units": {"unit_spm_bladeguard_default": 1, "unit_spm_asintercessor_chainswd_default": [1, 2]}},
+    "terminators": {"tier": 1, "units": {"unit_spm_terminator_stormbolter_default": 2}},
+    "defiler": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
+    "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
+    "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1, "unit_spm_intercessor_boltrifle_default": [1, 2]}},
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  }
+}
