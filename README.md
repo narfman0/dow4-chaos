@@ -29,8 +29,8 @@ population and 90 requisition a minute. If he falls, you can buy him again for t
 something else first, or his button may stay grey). Computer players save for him and buy him too, from Medium up; Easy and Very Easy
 do not get him.
 
-This is on `main` and comes with the first release after 0.5.0. In 0.5.0 he costs 700 requisition and 60 power, can be bought from the
-start, and computer players do not get him.
+This is so since 0.6.0. In 0.5.0 he cost 700 requisition and 60 power, could be bought from the start, and computer players did not
+get him.
 
 ## Units
 
@@ -60,7 +60,7 @@ start, and computer players do not get him.
 
 ## Abilities
 
-*On `main`, not in a release yet; it needs a shared plugin newer than 0.4.7.* Every unit has abilities that fit the Traitor Legions, and Chaos buys
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Every unit has abilities that fit the Traitor Legions, and Chaos buys
 power at a price: some of them make the unit easier to hurt. They are built from abilities of the stock game (all factions) with own numbers, names
 and texts; their effects and sounds are stock. **New** ones are in bold.
 
@@ -145,7 +145,7 @@ and autocannon.
 ## State on 2026-12-25
 
 - **Models:** 40; all 24 unit models photographed on 2026-12-28, the 15 buildings and the rest on 2026-12-26.
-- **Abaddon** (since 2026-12-28): one AI match won with him. In 0.5.0 only players get him, after it computer players from Medium up too.
+- **Abaddon** (since 2026-12-28): one AI match won with him. Since 0.6.0 computer players from Medium up buy him too.
   He is a 3D-print sculpt by **Alexander Domenech Muñoz**. Changed by this project: reduced for the game, coloured, given a skeleton and
   animations. The sculpt stays Alexander Domenech Muñoz's and is not under this repository's licence: ask the maker before using it for anything else.
   In the Army Painter he keeps his own colours in every scheme.
