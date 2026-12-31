@@ -291,7 +291,12 @@
         "die_2"
       ],
       "height": 2.55,
-      "_note": "twin bolters; rider wears space_marine_helmet_3 (the model has four alternative heads, vis_head_1..4, and all were hidden); the model's .whe plays idle_1..7, its 'copy of idle_1' clip is used by no motion; built box 2.09"
+      "_note": "twin bolters; rider wears space_marine_helmet_3 (the model has four alternative heads, vis_head_1..4, and all were hidden); the model's .whe plays idle_1..7, its 'copy of idle_1' clip is used by no motion; built box 2.09",
+      "muzzle": {
+        "eff_R_bolterpistol": ["bip01 r hand", 0.5339, 1.29, 0.8126],
+        "eff_R_gun": ["bone_bike_front_end", 0.2878, 1.246, 1.858],
+        "eff_L_gun": ["bone_bike_front_end", -0.2649, 1.21, 1.879]
+      }
     },
     "aspiring_champion": {
       "source": "aspiring_champion",
@@ -411,7 +416,15 @@
       "die": [
         "die_1"
       ],
-      "_note": "the dreadnought with the plasma cannon it bought"
+      "_note": "the dreadnought with the plasma cannon it bought",
+      "muzzle": {
+        "eff_macroplasmaincinerator": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_L1": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_L2": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_R1": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_stormbolter_R2": ["weapon_plasma_cannon", 1.152, 1.828, 1.5],
+        "eff_onslaughtgatlingcannon": ["dreadnaught_melee_wrist_l", -1.283, 0.7351, 1.062]
+      }
     },
     "dreadnought": {
       "source": "dreadnought",
@@ -434,7 +447,19 @@
         "die_1"
       ],
       "height": 5.8,
-      "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
+      "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull",
+      "muzzle": {
+        "eff_fraglauncher_L1": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_L": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_L3": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_L2": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R1": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R3": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_fraglauncher_R2": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_R_heavyonslaughtgatlingcannon": ["weapon_autocannon", 1.117, 1.838, 2.211],
+        "eff_heavyflamer": ["dreadnaught_melee_wrist_l", -1.283, 0.7351, 1.062]
+      }
     },
     "defiler": {
       "source": "defiler",
@@ -458,7 +483,18 @@
         "die"
       ],
       "height": 5.2,
-      "_note": "autocannon and heavy flamer from the model's own vis table; body clips borrowed from the base-game Defiler; bind height 5.16"
+      "_note": "autocannon and heavy flamer from the model's own vis table; body clips borrowed from the base-game Defiler; bind height 5.16",
+      "muzzle": {
+        "eff_twinautocannon_01": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_twinautocannon_02": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_heavybolter": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_fragstormgrenadelauncher_01": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_fragstormgrenadelauncher_02": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_fragstormgrenadelauncher_03": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_ironhailheavystubber_R": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_ironhailheavystubber_L": ["defiler_battlecannon", -0.008233, 2.915, 2.379],
+        "eff_incendium_01": ["defiler_battlecannon", -0.008233, 2.915, 2.379]
+      }
     },
     "predator": {
       "source": "predator",
@@ -497,7 +533,19 @@
             "aim_vertical_right"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["autocannon_barel_1", 0.2178, 2.198, 2.891],
+        "eff_R_heavy_onslaught_gatling_cannon": ["autocannon_barel_1", 0.2178, 2.198, 2.891],
+        "eff_L_tempest_bolter_reaper_01": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_02": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_03": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_04": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_01": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_02": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_03": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_04": ["hb_barrel_r_1", 2.103, 1.196, 0.7864]
+      }
     },
     "vindicator": {
       "source": "vindicator",
@@ -527,7 +575,15 @@
           "yaw": "aim_horizontal_hull",
           "arc": 50
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_twin_las_talon": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_twin_las_talon": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_L_multi_melta_valiant_01": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_L_multi_melta_valiant_02": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_multi_melta_valiant_01": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_multi_melta_valiant_02": ["vindicator_gun", -0.4675, 1.491, 3.04]
+      }
     },
     "land_raider": {
       "source": "land_raider",
@@ -572,7 +628,26 @@
           "yaw": "aim_horizontal_hull",
           "arc": 50
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_weapon_heavyOnslaughtGatlingCannon": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_4": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_5": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_6": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_4": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_5": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_6": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_weapon_heavyLaserDestroyer": ["land_raider_lascannons_r", 2.89, 1.902, 0.7654],
+        "eff_weapon_twinHeavyBolter_R": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_twinHeavyBolter_L": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_L1": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_L2": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_R1": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_stormbolters_R2": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_macroplasmaincinerator": ["land_raider_lascannons_r", 2.89, 1.902, 0.7654]
+      }
     },
     "daemon_prince": {
       "source": "daemon_prince",
@@ -731,7 +806,13 @@
         "die_2"
       ],
       "height": 6.65,
-      "_note": "chain sword, bolt pistol and the undivided icon in the left hand; the icon makes the built box 5.48 high (helmet top 2.05), so the height is the icon top; backpack_1 because backpack_2 has a part that bakes black"
+      "_note": "chain sword, bolt pistol and the undivided icon in the left hand; the icon makes the built box 5.48 high (helmet top 2.05), so the height is the icon top; backpack_1 because backpack_2 has a part that bakes black",
+      "muzzle": {
+        "rider_eff_staff": ["bone_marine_hand_weapon_l", -0.688, 0.9043, 0.8857],
+        "rider_eff_R_hand": ["bone_marine_hand_weapon_l", -0.688, 0.9043, 0.8857],
+        "eff_R_gun": ["bone_marine_hand_weapon_l", -0.688, 0.9043, 0.8857],
+        "eff_L_gun": ["bone_marine_hand_weapon_l", -0.688, 0.9043, 0.8857]
+      }
     },
     "champion": {
       "source": "champion",
