@@ -1,4 +1,5 @@
 {
+  "cards": {"infernus": "plague_marine"},
   "models": {
     "cultist": {
       "source": "cultist",

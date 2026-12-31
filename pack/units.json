@@ -19,9 +19,14 @@
     }
   ],
   "offers": [
-    {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_csm_abaddon", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"}
+    {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_csm_abaddon", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"},
+    {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [320, 0], "time": 15, "marks": true, "rating": 6}
   ],
+  "drop": {
+    "unit_spm_infernus": ["upg_spm_intercessor_stalkerboltrifle", "upg_spm_intercessor_autoboltrifle", "upg_spm_intercessor_auxgrenade", "upg_spm_intercessorsgt_pwrflame", "upg_spm_intercessorsgt_hmrplasma"]
+  },
   "abilities": {
+    "abi_csm_unfeeling_march": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_infernus"], "without": ["DamageTarget"], "duration": 10, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.3], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]] },
     "abi_csm_dark_bargain": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 2], ["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]] },
     "abi_csm_blood_rage": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.25]] },
     "abi_csm_warp_knit_flesh": { "like": "abi_adm_tchnoarchuniq_selfrepair", "give": ["unit_spm_bladeguard"], "fallen": true, "amount": 3.125, "without": ["SetAnimatorParameter"] },
@@ -37,7 +42,7 @@
   },
   "stats": {
     "unit_spm_infiltrat": { "squad": 2.0, "hp": 0.5, "damage": 0.5, "cost": 0.75 },
-    "unit_spm_infernus": { "hp": 1.4, "speed": 0.9, "cost": 1.25 },
+    "unit_spm_infernus": { "hp": 1.4, "speed": 0.9, "damage": 2.0, "upkeep": 25.6 },
     "unit_spm_asintercessor": { "hp": 1.2, "speed": 1.1, "damage": 1.2, "cost": 1.25 },
     "unit_spm_asintjumppack": { "hp": 0.85, "speed": 1.1, "damage": 1.1 },
     "unit_spm_bladeguard": { "hp": 1.1, "speed": 1.15, "damage": 1.1, "cost": 1.32 },

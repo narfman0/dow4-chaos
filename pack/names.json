@@ -1,5 +1,11 @@
 {
   "names": {
+    "tooltip_abi_csm_unfeeling_march_title": "Unfeeling March",
+    "tooltip_abi_csm_unfeeling_march_content": "Takes less damage for a duration. Moves slower meanwhile.",
+    "upg_csm_unfeeling_march_name": "Unfeeling March",
+    "upg_csm_unfeeling_march_description": "Takes less damage for a duration. Moves slower meanwhile.",
+    "unit_csm_infernus_pyreblaster_role": "Flamer Infantry",
+    "unit_csm_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
     "unit_csm_abaddon_name": "Abaddon the Despoiler",
     "unit_csm_lord_name": "Chaos Lord",
     "unit_csm_sorcerer_name": "Sorcerer",
