@@ -235,9 +235,8 @@
     },
     "raptor": {
       "source": "raptor_codex",
-      "donor": [
-        "asintjumppack"
-      ],
+      "donor": [],
+      "keys": ["csm_raptor"],
       "args": "--hide chaos_banner,marine_sergeant_banner_rod,champion_head,champion_torso,horns,calfs02,chaos_raptor_chest_2,right_hand_claw,left_hand_claw,weapon_power_fist,chainsword_2,chainsword_2_blade,weapon_power_sword_02,weapon_power_mace_01,weapon_power_sword_01,chaos_power_weapon_01,weapon_power_axe_01,lightning_claw,lightning_claw_dual,weapon_plasma_pistol,weapon_melta_gun,weapon_flamer,chaos_plasma_rifle --clips idle_pistol_1,idle_pistol_2,idle_pistol_3,run_pistol,melee_1,melee_2,melee_3,idle_firing_pistol,die,die_2,die_3,fly_launch,fly_climb,fly_descend,fly_land",
       "mapping": {
         "leftHanded": true,
@@ -570,9 +569,8 @@
     },
     "raptor_champion": {
       "source": "aspiring_champion_raptor",
-      "donor": [
-        "asintjumppacksgt"
-      ],
+      "donor": [],
+      "keys": ["csm_raptor_1", "csm_raptor_pwrflame", "csm_raptor_hmrplasma"],
       "args": "--borrow ../../space_marines/troops/assault_marine=fly_launch,fly_climb,fly_descend,fly_land --hide chaos_banner,marine_sergeant_banner_rod,chaos_plasma_pistol,marine_power_sword,aspiring_champion_powerclaw --clips idle_1,idle_2,run_1,melee_1,melee_2,IDLE_FIRE,fly_launch,fly_climb,fly_descend,fly_land",
       "mapping": {
         "leftHanded": true,
@@ -596,6 +594,16 @@
         "die": [],
         "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; built box 2.47"
       }
+    },
+    "berzerker_jump": {
+      "graft": {"on": "berzerker", "cut": {"korn_body": -0.3}, "from": "raptor", "parts": ["chaos_jump_pack"], "clips": ["fly_launch", "fly_climb", "fly_descend", "fly_land"]},
+      "donor": ["asintjumppack"],
+      "mapping": {"leftHanded": true, "height": 3.05, "idle": ["idle_1", "idle_2", "idle_3"], "moveSpeed": 6.4, "move": ["move_run_1"], "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_firing_1"], "die": ["die_1", "die_2"], "_note": "the same figure with the jump pack and the jump of the Raptors, in place of its own backpack (tools/pack_graft.py)"}
+    },
+    "berzerker_champion_jump": {
+      "graft": {"on": "berzerker_champion", "drop": ["backpack_1"], "from": "raptor", "parts": ["chaos_jump_pack"], "clips": ["fly_launch", "fly_climb", "fly_descend", "fly_land"]},
+      "donor": ["asintjumppacksgt"],
+      "mapping": {"leftHanded": true, "height": 3.0, "idle": ["idle_1", "idle_2"], "moveSpeed": 6.5, "move": ["move_run_1"], "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"], "melee": ["melee_1", "melee_2", "melee_3"], "fire": ["idle_firing_1"], "die": ["die_1", "die_2"], "_note": "the same figure with the jump pack and the jump of the Raptors, in place of its own backpack (tools/pack_graft.py)"}
     },
     "noise_champion": {
       "source": "noise_marine_champion",

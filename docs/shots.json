@@ -15,6 +15,7 @@
     ["plague_marine", "Plague Marines"],
     ["berzerker", "Khorne Berzerkers"],
     ["berzerker_champion", "Berzerker champion"],
+    ["berzerker_jump", "Khorne Berzerkers (Jump Packs)", "jpk-swap-csm"],
     ["noise_marine", "Noise Marines"],
     ["havoc", "Havocs"],
     ["possessed", "Possessed Marines"],

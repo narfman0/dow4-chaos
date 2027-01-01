@@ -1,5 +1,8 @@
 {
   "ids": {
+    "_raptor": [
+      "raptor"
+    ],
     "_rhino": [
       "rhino"
     ],
@@ -19,7 +22,7 @@
       "aspiring"
     ],
     "_asintjumppack": [
-      "raptor"
+      "aspiring"
     ],
     "_bladeguard": [
       "possessed_alternative"
@@ -62,7 +65,7 @@
       "lord_khorne"
     ],
     "_asint_jumppack": [
-      "raptor"
+      "aspiring"
     ],
     "unit_csm_abaddon": ["lord"],
     "unit_csm_avatar": [

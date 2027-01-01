@@ -31,10 +31,12 @@
   "offers": [
     {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_csm_abaddon", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"},
     {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [320, 0], "time": 15, "marks": true, "rating": 6},
+    {"at": "bdg_spm_production1", "like": "unit_spm_asintercessor_chainswd_default", "unit": "unit_csm_raptor", "price": [430, 10], "time": 20, "rating": 10},
     {"at": "bdg_spm_production2", "like": "unit_spm_outrider_standard_default", "unit": "unit_csm_rhino", "price": [280, 20], "time": 20, "rating": 8}
   ],
   "extra": {
     "unit_csm_rhino": {"donor": "unit_spm_gladiator_reaper_default", "card": "rhino", "hp": 0.5, "armor": -2, "speed": 1.3, "silent": ["wpn_spm_gladiator_reaper_heavyonslaught"], "population": 6, "upkeep": 22.4, "equipment": "upg_csm_rhino", "transport": {"squads": 2}},
+    "unit_csm_raptor": {"donor": "unit_spm_asintjumppack_jump", "card": "raptor", "hp": 0.85, "speed": 1.1, "damage": 1.1, "bought": {"upg_spm_asintjumppacksgt_pwrflame": "upg_csm_raptor_pwrflame", "upg_spm_asintjumppacksgt_hmrplasma": "upg_csm_raptor_hmrplasma"}},
     "unit_csm_avatar": {"donor": "unit_spm_dreadnoughtrdm_onsgatling_default", "card": "avatar", "hp": 4.3, "damage": 0.4, "speed": 0.8, "population": 40, "upkeep": [150, 6], "limit": 1, "style": "melee", "silent": ["wpn_spm_dreadnoughtrdm_onsgatling_hvyonslaughtgatling", "wpn_spm_dreadnoughtrdm_onsgatling_hvyflamer", "wpn_spm_dreadnoughtrdm_onsgatling_fragstormgrenadelauncher", "wpn_spm_dreadnoughtrdm_onsgatling_charge"], "sweep": {"radius": 9, "damage": 600, "every": 1.5, "ap": 6, "buildings": 1.25, "heavy": 0.05}, "fall": {"radius": 20, "seconds": 30, "damage": 10, "ap": 4}}
   },
   "altars": {
@@ -51,7 +53,7 @@
     "abi_spm_lion_charge": {"cooldown": 2, "charges": 3, "refill": 20, "range": 52, "hit": {"damage": 80, "ap": 10, "radius": 18}},
     "abi_csm_unfeeling_march": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_infernus"], "without": ["DamageTarget"], "duration": 10, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.3], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]] },
     "abi_csm_dark_bargain": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 2], ["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]] },
-    "abi_csm_blood_rage": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.25]] },
+    "abi_csm_blood_rage": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor", "unit_spm_asintjumppack"], "take": ["unit_csm_raptor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.25]] },
     "abi_csm_warp_knit_flesh": { "like": "abi_adm_tchnoarchuniq_selfrepair", "give": ["unit_spm_bladeguard"], "fallen": true, "amount": 3.125, "without": ["SetAnimatorParameter"] },
     "abi_csm_wall_of_noise": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_spm_eliminator"], "radius": 45, "duration": 8, "cooldown": 45, "buff": {"AllDamage": -0.2}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.25]], "auto": "gorkanaut_selfDmgBuff" },
     "abi_csm_braced_fire": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_eradic"], "without": ["DamageTarget"], "duration": 10, "cooldown": 40, "buff": {"FiringRate": 0.35}, "with": [["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 3], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.6]] },
@@ -70,7 +72,7 @@
     "unit_spm_infiltrat": { "squad": 2.0, "hp": 0.5, "damage": 0.5, "cost": 0.75 },
     "unit_spm_infernus": { "hp": 1.4, "speed": 0.9, "damage": 2.0, "upkeep": 25.6 },
     "unit_spm_asintercessor": { "hp": 1.2, "speed": 1.1, "damage": 1.2, "cost": 1.25 },
-    "unit_spm_asintjumppack": { "hp": 0.85, "speed": 1.1, "damage": 1.1 },
+    "unit_spm_asintjumppack": { "hp": 1.2, "speed": 1.1, "damage": 1.2 },
     "unit_spm_bladeguard": { "hp": 1.1, "speed": 1.15, "damage": 1.1, "cost": 1.32 },
     "unit_spm_eliminator": { "hp": 1.1, "damage": 0.95, "stealth": false, "icon": {"Sniper": "HeavyRanged"} },
     "unit_spm_outrider": { "damage": 1.1, "boards": false },

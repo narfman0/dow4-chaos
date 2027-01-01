@@ -57,7 +57,8 @@ His armour and the altar's banners and gold follow the army's colours in the Arm
 | Chaos Space Marines | `unit_spm_intercessor*` |
 | Plague Marines | `unit_spm_infernus*` |
 | Khorne Berzerkers | `unit_spm_asintercessor*` |
-| Raptors | `unit_spm_asintjumppack*` |
+| Khorne Berzerkers (Jump Packs): the same squad after the upgrade | `unit_spm_asintjumppack*` |
+| Raptors | a squad of their own, `unit_csm_raptor` in `units.json` |
 | Possessed Marines | `unit_spm_bladeguard*` |
 | Noise Marines | `unit_spm_eliminator*` |
 | Havocs | `unit_spm_eradic*` |
@@ -102,6 +103,7 @@ and texts; their sounds and most of their effects are stock. Since 0.8.0 a unit 
 | Chaos Space Marines | Frag Grenades; **Dark Bargain**: +30 % damage and more armour penetration for 8 s, but 15 % more damage taken |
 | Plague Marines (new in 0.7.0) | Frag Grenades; **Unfeeling March**: 30 % less damage taken for 10 s, but 30 % slower |
 | Khorne Berzerkers | **Blood Rage**: +25 % damage and 25 % faster for 8 s |
+| Khorne Berzerkers with jump packs | Jump Pack Assault, and **Blood Rage** stays |
 | Raptors | Jump Pack Assault |
 | Possessed Marines | **Warp-Knit Flesh** (always on): badly hurt, the squad heals |
 | Noise Marines | **Wall of Noise**: enemies within 45 m are slower and deal less damage for 8 s. They are no longer invisible from a distance |
@@ -160,11 +162,11 @@ and autocannon.
 | ![Abaddon the Despoiler](docs/units/abaddon.jpg)<br>Abaddon the Despoiler | ![Chaos Lord](docs/units/lord.jpg)<br>Chaos Lord | ![Sorcerer](docs/units/sorcerer.jpg)<br>Sorcerer |
 | ![Aspiring Champion](docs/units/champion.jpg)<br>Aspiring Champion | ![Daemon Prince](docs/units/daemon_prince.jpg)<br>Daemon Prince | ![Cultists](docs/units/cultist.jpg)<br>Cultists |
 | ![Chaos Space Marines](docs/units/chaos_marine.jpg)<br>Chaos Space Marines | ![Squad champion](docs/units/aspiring_champion.jpg)<br>Squad champion | ![Plague Marines](docs/units/plague_marine.jpg)<br>Plague Marines |
-| ![Khorne Berzerkers](docs/units/berzerker.jpg)<br>Khorne Berzerkers | ![Berzerker champion](docs/units/berzerker_champion.jpg)<br>Berzerker champion | ![Noise Marines](docs/units/noise_marine.jpg)<br>Noise Marines |
-| ![Havocs](docs/units/havoc.jpg)<br>Havocs | ![Possessed Marines](docs/units/possessed.jpg)<br>Possessed Marines | ![Raptors](docs/units/raptor.jpg)<br>Raptors |
-| ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators | ![Chaos Bikers](docs/units/biker.jpg)<br>Chaos Bikers | ![Chaos Dreadnought](docs/units/dreadnought.jpg)<br>Chaos Dreadnought |
-| ![Defiler](docs/units/defiler.jpg)<br>Defiler | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |
-| ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator | ![Icon Bearer](docs/units/apostle.jpg)<br>Icon Bearer |  |
+| ![Khorne Berzerkers](docs/units/berzerker.jpg)<br>Khorne Berzerkers | ![Berzerker champion](docs/units/berzerker_champion.jpg)<br>Berzerker champion | ![Khorne Berzerkers (Jump Packs)](docs/units/berzerker_jump.jpg)<br>Khorne Berzerkers (Jump Packs) |
+| ![Noise Marines](docs/units/noise_marine.jpg)<br>Noise Marines | ![Havocs](docs/units/havoc.jpg)<br>Havocs | ![Possessed Marines](docs/units/possessed.jpg)<br>Possessed Marines |
+| ![Raptors](docs/units/raptor.jpg)<br>Raptors | ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators | ![Chaos Bikers](docs/units/biker.jpg)<br>Chaos Bikers |
+| ![Chaos Dreadnought](docs/units/dreadnought.jpg)<br>Chaos Dreadnought | ![Defiler](docs/units/defiler.jpg)<br>Defiler | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator |
+| ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator | ![Icon Bearer](docs/units/apostle.jpg)<br>Icon Bearer |
 
 ### Building pictures
 
@@ -220,7 +222,7 @@ and Dawn of War: Soulstorm, and are not ours: see
 
 | Your game | Units |
 |---|---|
-| Warhammer 40,000: Space Marine 2 | 8: Chaos Marine, Havoc, Berzerker, Raptor, Terminator, Dreadnought, Sorcerer, Cultist |
+| Warhammer 40,000: Space Marine 2 | 9: Chaos Marine, Havoc, Berzerker (on foot and with jump packs), Raptor, Terminator, Dreadnought, Sorcerer, Cultist |
 | Warhammer 40,000: Battlesector with its Daemons of Khorne DLC | 1: Daemon Prince |
 
 They are painted in this pack's black and gold. The Terminator, Dreadnought and Sorcerer are Thousand Sons there, so
