@@ -1,0 +1,19 @@
+{
+  // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
+  "bursts": [
+    { "note": "the Terminator Captain's burst, half as large", "effect": "e6abc3bb349836e4c8fd63bd4c79e438", "size": 0.5 }
+  ],
+  "glow": [
+    { "for": ["abi_csm_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#ff4020 light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
+  ],
+  "damage": [
+    { "note": "smoke: a pale cloud that rises and stays behind, and a small dark one beside it: one shows on dark ground, the other on light", "for": ["land_raider", "predator", "vindicator"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.42 speed=1.8 life=1.6 rate=0.6 grey=3 trail", "at": [[-0.2, 0.8, -1.5]] },
+    { "for": ["land_raider", "predator", "vindicator"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.32 speed=1.6 life=1.5 rate=0.4 trail", "at": [[0.3, 0.75, -1.0]] },
+    { "for": ["dreadnought*", "defiler"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.24 speed=1.7 life=1.6 rate=0.55 grey=3 trail", "at": [[0, 0.95, -0.8]] },
+    { "for": ["dreadnought*", "defiler"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.18 speed=1.4 life=1.5 rate=0.4 trail", "at": [[0.2, 0.9, -0.6]] },
+    { "for": ["biker"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.18 speed=1.6 life=1.6 rate=0.5 grey=3 trail", "at": [[0, 0.8, -0.8]] },
+    { "for": ["land_raider", "predator", "vindicator"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.3, 0.7, -1.1]] },
+    { "for": ["dreadnought*", "defiler"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.2, 0.75, -0.3]] },
+    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+  ]
+}
