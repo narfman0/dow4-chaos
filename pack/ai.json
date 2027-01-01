@@ -5,9 +5,9 @@
     {"cultists": 0.7, "marines": 1, "berzerkers": 0.6, "plague": 0.5},
     {"marines": 1, "berzerkers": 0.7, "plague": 0.6, "havocs": 0.5},
     {"marines": 0.3, "plague": 0.25, "cultists": 0.2, "havocs": 1.79, "noise": 0.38, "bikers": 0.4, "possessed": 1.79, "terminators": 0.5, "defiler": 1.12},
-    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
+    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"cultists": 0.15, "marines": 0.15, "berzerkers": 0.15, "plague": 0.15, "havocs": 0.15, "noise": 0.15, "bikers": 0.15, "possessed": 0.15, "terminators": 0.15, "defiler": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4}
   ],
   "lateFrom": 4,
   "late": {
@@ -52,7 +52,8 @@
     "defiler": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
     "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1, "unit_spm_intercessor_boltrifle_default": [1, 2]}},
-    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}},
+    "rhino": {"tier": 1, "units": {"unit_csm_rhino": 1, "unit_spm_intercessor_boltrifle_default": [2, 2]}}
   },
   "wargear": {
     "iron": ["upg_spm_eradic_heavymeltarifle"],
