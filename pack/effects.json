@@ -14,7 +14,11 @@
     { "note": "green", "for": ["bdg_csm_altar*"], "filled": 0.75, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3", "form": "size=2.4 speed=0.8 life=1.6 rate=0.45 alpha=1.7", "at": [[0.7, 0.03, 7.9]] },
     { "note": "violet", "for": ["bdg_csm_altar*"], "filled": 1, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#e050ff greys=1 light=3", "form": "size=2.4 speed=0.8 life=1.6 rate=0.45 alpha=1.7", "at": [[-3.5, 0.03, 7.0]] }
   ],
-  "fall": { "note": "the ground he spoils where he falls; the game's steam is pale grey", "colour": "#9a50d8 greys=1 light=1.8", "form": "rate=0.5 alpha=1.5" },
+  "marks": [
+    { "note": "Curse of the Four: the sign on him and on those he weakens, red in the game", "for": ["abi_csm_curse_of_the_four"], "status": "Debuff", "by": "avatar", "colour": "#c050ff light=0.35" },
+    { "note": "Ruinous Presence: the sign on those near him, red arrows in the game", "for": ["abi_csm_ruinous_presence"], "status": "IngrainedSuperiority", "radius": 30, "seconds": 7, "colour": "#c050ff" }
+  ],
+  "fall": { "note": "the ground he spoils where he falls, in low vapour", "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "rings": [1, 5, 9], "colour": "#a050e8 greys=1 light=2.6", "form": "size=9 speed=2 life=3 rate=0.036 alpha=2.9 gather" },
   "glow": [
     { "for": ["abi_csm_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#ff4020 light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
   ],
