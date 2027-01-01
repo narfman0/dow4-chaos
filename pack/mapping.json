@@ -1,6 +1,50 @@
 {
   "cards": {"infernus": "plague_marine"},
   "models": {
+    "avatar": {
+      "source": "avatar",
+      "idle": [
+        "idle_1",
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "cast": {
+        "abi_csm_curse_of_the_four": "cast_1"
+      },
+      "quiet": true,
+      "height": 12,
+      "moveSpeed": 4.24,
+      "_cardYaw": -50,
+      "_note": "own model: dow4-factions art/leaders/fourfold, packed by tools/avatar_art.py"
+    },
+    "belfry": {
+      "source": "belfry",
+      "idle": [
+        "idle_1"
+      ],
+      "stages": {
+        "build": "build_1",
+        "fill": "fill_1",
+        "full": "idle_toll",
+        "fall": "die_1"
+      },
+      "height": 14,
+      "front": "corner",
+      "_cardYaw": -72,
+      "_cardClip": "idle_toll",
+      "_note": "own model: dow4-factions art/leaders/altar_of_four, packed by tools/avatar_art.py; a corner is its front, there all four streams show"
+    },
     "cultist": {
       "source": "cultist",
       "leftHanded": true,
@@ -1033,6 +1077,8 @@
     }
   },
   "units": {
+    "csm_avatar": "avatar",
+    "bdg_csm_altar*": "belfry",
     "spm_terminator_assaultcannon*": "terminator_autocannon",
     "mod_spm_terminator_assaultcannon*": "terminator_autocannon",
     "csm_terminator_assaultcannon*": "terminator_autocannon",

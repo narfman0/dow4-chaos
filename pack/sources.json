@@ -3,6 +3,55 @@
   "speech": "chaos_marines",
   "teamcolour": "chaos_marine_race/blacklegion.teamcolour",
   "models": {
+    "avatar": {
+      "source": "own_fourfold",
+      "donor": [
+        "csm_avatar"
+      ],
+      "mapping": {
+        "idle": [
+          "idle_1",
+          "idle_1",
+          "idle_2"
+        ],
+        "move": [
+          "run_1"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "cast": {
+          "abi_csm_curse_of_the_four": "cast_1"
+        },
+        "quiet": true,
+        "height": 12,
+        "moveSpeed": 4.24
+      }
+    },
+    "belfry": {
+      "source": "own_altar_of_four",
+      "donor": [
+        "bdg_csm_altar"
+      ],
+      "mapping": {
+        "idle": [
+          "idle_1"
+        ],
+        "stages": {
+          "build": "build_1",
+          "fill": "fill_1",
+          "full": "idle_toll",
+          "fall": "die_1"
+        },
+        "height": 14,
+        "front": "corner"
+      }
+    },
     "cultist": {
       "source": "cultist",
       "donor": [

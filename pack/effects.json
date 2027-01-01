@@ -3,6 +3,18 @@
   "bursts": [
     { "note": "the Terminator Captain's burst, half as large", "effect": "e6abc3bb349836e4c8fd63bd4c79e438", "size": 0.5 }
   ],
+  "aura": [
+    { "note": "The Fourfold: a wisp of vapour in the colour of each god at his feet, under the limb that is his: red under the sword", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#ff4828 greys=1 light=3", "form": "size=3.0 speed=1 life=1.7 rate=0.45 alpha=1.7 trail", "at": [[3.0, 0.02, 2.2]] },
+    { "note": "green under the claw", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3", "form": "size=3.0 speed=1 life=1.7 rate=0.45 alpha=1.7 trail", "at": [[-3.0, 0.02, 2.2]] },
+    { "note": "blue under the feathered wing", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#3c9cff greys=1 light=3", "form": "size=3.0 speed=1 life=1.7 rate=0.45 alpha=1.7 trail", "at": [[3.2, 0.02, -2.4]] },
+    { "note": "violet under the other", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#e050ff greys=1 light=3", "form": "size=3.0 speed=1 life=1.7 rate=0.45 alpha=1.7 trail", "at": [[-3.2, 0.02, -2.4]] },
+    { "note": "Altar of the Four: the fire in the crown", "for": ["bdg_csm_altar*"], "filled": 0, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 1.8, "at": [[0.2, 0.80, 0.35]] },
+    { "note": "each stream that runs leaves vapour at the foot of its stairs", "for": ["bdg_csm_altar*"], "filled": 0.25, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#ff4828 greys=1 light=3", "form": "size=2.4 speed=0.8 life=1.6 rate=0.45 alpha=1.7", "at": [[7.9, 0.03, 0.4]] },
+    { "note": "blue", "for": ["bdg_csm_altar*"], "filled": 0.5, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#3c9cff greys=1 light=3", "form": "size=2.4 speed=0.8 life=1.6 rate=0.45 alpha=1.7", "at": [[6.6, 0.04, -3.8]] },
+    { "note": "green", "for": ["bdg_csm_altar*"], "filled": 0.75, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3", "form": "size=2.4 speed=0.8 life=1.6 rate=0.45 alpha=1.7", "at": [[0.7, 0.03, 7.9]] },
+    { "note": "violet", "for": ["bdg_csm_altar*"], "filled": 1, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#e050ff greys=1 light=3", "form": "size=2.4 speed=0.8 life=1.6 rate=0.45 alpha=1.7", "at": [[-3.5, 0.03, 7.0]] }
+  ],
+  "fall": { "note": "the ground he spoils where he falls; the game's steam is pale grey", "colour": "#9a50d8 greys=1 light=1.8", "form": "rate=0.5 alpha=1.5" },
   "glow": [
     { "for": ["abi_csm_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#ff4020 light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
   ],

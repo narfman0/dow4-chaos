@@ -65,6 +65,9 @@
       "raptor"
     ],
     "unit_csm_abaddon": ["lord"],
+    "unit_csm_avatar": [
+      "fourfold"
+    ],
     "unit_csm_lord": [
       "lord_terminator"
     ],

@@ -32,6 +32,23 @@ do not get him.
 This is so since 0.6.0. In 0.5.0 he cost 700 requisition and 60 power, could be bought from the start, and computer players did not
 get him.
 
+### The Altar of the Four and The Fourfold
+
+New in 0.8.0; needs the shared plugin 0.8.0. The Fourfold is the Chaos Space Marines' avatar: a crowned giant with one part of his body for each god, a feathered wing, a leather wing, a burning arm
+with the sword and a claw, 12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
+
+1. Own an **upgraded Daemon Pit** and build the **Altar of the Four**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
+2. Select infantry and right-click on the altar. The squads go in and are gone for good; each fills it by its price, less for men already lost. It is full at 1500, and one god's stream after another
+   lights up on its stairs: red, blue, green, violet. Commanders, Abaddon, vehicles and Chaos Bikers stay outside.
+3. The bell tolls for 30 seconds, then he comes and the altar is used up. If it is destroyed before that, everything you gave is lost.
+
+One altar at a time, and none while he lives. He takes 40 population, and 150 requisition and 6 power a minute. His blows hit whole groups and hurt buildings even more; **Ruinous Presence** (always on)
+hurts enemies close to him and takes 2 of their armour, and **Curse of the Four** makes enemies within 40 m 30 % slower and 20 % weaker for 10 seconds. He is slow, cannot retreat or be revived, and where he
+falls the ground is spoiled for 30 seconds, for your troops too. His rules and numbers are those of the Death Guard's avatar. Computer players build the altar and use him on Hard and Very Hard.
+
+Both models were generated with Tripo from our own description, then taken apart, rigged and animated by this project; the sounds are this project's own.
+His armour and the altar's banners and gold follow the army's colours in the Army Painter; what belongs to the four gods keeps its own.
+
 ## Units
 
 | Chaos Space Marines | Space Marines unit it is a twin of |
@@ -54,6 +71,7 @@ get him.
 | Chaos Rhino (carries two squads) | extra unit, on sale in the first vehicle building |
 | Daemon Prince | `unit_spm_primarch*` |
 | Abaddon the Despoiler | bought in the match, `unit_spm_primarch_lion` |
+| The Fourfold (new in 0.8.0) | extra unit, comes out of the Altar of the Four |
 | Chaos Lord | `unit_spm_termcptuniq*` |
 | Sorcerer | `unit_spm_chflibruniq*` |
 | Icon Bearer | `unit_spm_chaplainuniq*` |
@@ -95,6 +113,7 @@ and texts; their effects and sounds are stock. **New** ones are in bold.
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
 | Abaddon the Despoiler | Warmaster's Command, Despoiler's Onslaught; **Warmaster's Will** (always on): Chaos units near him deal 10 % more and take 10 % less damage |
+| The Fourfold (new in 0.8.0) | **Ruinous Presence** (always on); **Curse of the Four**: enemies within 40 m are 30 % slower and deal 20 % less damage for 10 s |
 | Chaos Lord | Call to Slaughter; equipment: Dread Presence, Warp Withdrawal, Fire Overwatch with the autocannon |
 | Sorcerer | Doombolt; equipment: Warp Lightning, Chains of Torment, Warp Shield |
 | Icon Bearer | Icon of the Dark Gods (always on); equipment: **Gather the Faithful** (calls a squad of Cultists), Dark Sermon, Litany of Endurance |
@@ -125,6 +144,7 @@ and autocannon.
 | Power Node | `bdg_spm_powernode*` |
 | Heavy Bolter Turret | `bdg_spm_turretsmall*` |
 | Hellfire Tower | `bdg_spm_turretlarge*` |
+| Altar of the Four (new in 0.8.0) | extra building, on the rules of `bdg_spm_production3_s1` |
 
 ## Screenshots
 
@@ -190,7 +210,7 @@ there: of a faction that is there twice the newer one is used. Of zips up to 0.7
 **Uninstall:** delete `BepInEx/plugins/DoW4Chaos/`, and `BepInEx/plugins/DoW4Factions/packs/csm/` if it is there.
 
 The download brings the faction's models, unit pictures and voices since 0.3.1 (0.3.0 and older hold code and tables only, so
-the faction looks and sounds like the one whose rules it uses). They are converted from Ultimate Apocalypse, the mods it carries
+the faction looks and sounds like the one whose rules it uses). The Fourfold and the Altar of the Four were generated with Tripo from our own description. All others are converted from Ultimate Apocalypse, the mods it carries
 and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 
