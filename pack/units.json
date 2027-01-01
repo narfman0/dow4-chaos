@@ -72,7 +72,7 @@
     "unit_spm_asintercessor": { "hp": 1.2, "speed": 1.1, "damage": 1.2, "cost": 1.25 },
     "unit_spm_asintjumppack": { "hp": 0.85, "speed": 1.1, "damage": 1.1 },
     "unit_spm_bladeguard": { "hp": 1.1, "speed": 1.15, "damage": 1.1, "cost": 1.32 },
-    "unit_spm_eliminator": { "hp": 1.1, "damage": 0.95, "stealth": false },
+    "unit_spm_eliminator": { "hp": 1.1, "damage": 0.95, "stealth": false, "icon": {"Sniper": "HeavyRanged"} },
     "unit_spm_outrider": { "damage": 1.1, "boards": false },
     "unit_spm_dreadnoughtrdm": { "hp": 1.05, "damage": 1.1, "speed": 0.95 },
     "unit_spm_invictor": { "hp": 1.4, "damage": 1.2, "speed": 0.9, "cost": 1.4 },

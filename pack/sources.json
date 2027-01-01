@@ -238,7 +238,7 @@
       "donor": [
         "asintjumppack"
       ],
-      "args": "--hide chaos_banner,marine_sergeant_banner_rod,champion_head,champion_torso,horns,calfs02,chaos_raptor_chest_2,right_hand_claw,left_hand_claw,weapon_power_fist,chainsword_2,chainsword_2_blade,weapon_power_sword_02,weapon_power_mace_01,weapon_power_sword_01,chaos_power_weapon_01,weapon_power_axe_01,lightning_claw,lightning_claw_dual,weapon_plasma_pistol,weapon_melta_gun,weapon_flamer,chaos_plasma_rifle --clips idle_pistol_1,idle_pistol_2,idle_pistol_3,run_pistol,melee_1,melee_2,melee_3,idle_firing_pistol,die,die_2,die_3",
+      "args": "--hide chaos_banner,marine_sergeant_banner_rod,champion_head,champion_torso,horns,calfs02,chaos_raptor_chest_2,right_hand_claw,left_hand_claw,weapon_power_fist,chainsword_2,chainsword_2_blade,weapon_power_sword_02,weapon_power_mace_01,weapon_power_sword_01,chaos_power_weapon_01,weapon_power_axe_01,lightning_claw,lightning_claw_dual,weapon_plasma_pistol,weapon_melta_gun,weapon_flamer,chaos_plasma_rifle --clips idle_pistol_1,idle_pistol_2,idle_pistol_3,run_pistol,melee_1,melee_2,melee_3,idle_firing_pistol,die,die_2,die_3,fly_launch,fly_climb,fly_descend,fly_land",
       "mapping": {
         "leftHanded": true,
         "height": 3.0,
@@ -251,6 +251,7 @@
         "move": [
           "run_pistol"
         ],
+        "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"],
         "melee": [
           "melee_1",
           "melee_2",
@@ -572,7 +573,7 @@
       "donor": [
         "asintjumppacksgt"
       ],
-      "args": "--hide chaos_banner,marine_sergeant_banner_rod,chaos_plasma_pistol,marine_power_sword,aspiring_champion_powerclaw --clips idle_1,idle_2,run_1,melee_1,melee_2,IDLE_FIRE",
+      "args": "--borrow ../../space_marines/troops/assault_marine=fly_launch,fly_climb,fly_descend,fly_land --hide chaos_banner,marine_sergeant_banner_rod,chaos_plasma_pistol,marine_power_sword,aspiring_champion_powerclaw --clips idle_1,idle_2,run_1,melee_1,melee_2,IDLE_FIRE,fly_launch,fly_climb,fly_descend,fly_land",
       "mapping": {
         "leftHanded": true,
         "height": 3.0,
@@ -584,6 +585,7 @@
         "move": [
           "run_1"
         ],
+        "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"],
         "melee": [
           "melee_1",
           "melee_2"
