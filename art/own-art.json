@@ -1,0 +1,35 @@
+{
+ "_": "Figures of our own that wait beside the borrowed ones until the whole faction changes over (dow4-factions docs/own-art-plan.md, tools/own_art.py). Nothing reads this while it is off.",
+ "on": false,
+ "models": {
+  "chaos_marine": {
+   "figure": "dow4-factions art/infantry/figures/chaos_marine.json",
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 3.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire",
+     "fire_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ],
+    "height": 2.6,
+    "_note": "our own model, skeleton and clips (art/infantry); rest pose 1.0 high up to the backpack's stacks, helmet top 0.955, so 2.6 m puts the helmet where the old one's was"
+   }
+  }
+ }
+}
