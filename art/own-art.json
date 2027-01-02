@@ -32,7 +32,15 @@
      "chaos_marine_star",
      "chaos_marine_maw"
     ],
-    "_note": "our own model, skeleton and clips (art/infantry); 1.0 high to the helmet's top as the others are, 1.302 with the stakes, so 3.385 m puts the helmet where the old one's was"
+    "_note": "our own model, skeleton and clips (art/infantry); 1.0 high to the helmet's top as the others are, 1.302 with the stakes, so 3.385 m puts the helmet where the old one's was",
+    "muzzle": {
+     "eff_*": [
+      "gun",
+      0.5952,
+      0.1057,
+      0.288
+     ]
+    }
    }
   },
   "chaos_marine_star": {
@@ -61,7 +69,15 @@
      "die_3"
     ],
     "height": 3.757,
-    "_note": "one man of the squad: iron star with banner rags (1.445 high)"
+    "_note": "one man of the squad: iron star with banner rags (1.445 high)",
+    "muzzle": {
+     "eff_*": [
+      "gun",
+      0.5952,
+      0.1057,
+      0.288
+     ]
+    }
    }
   },
   "chaos_marine_maw": {
@@ -90,7 +106,90 @@
      "die_3"
     ],
     "height": 3.385,
-    "_note": "one man of the squad: a fanged maw for a left shoulder"
+    "_note": "one man of the squad: a fanged maw for a left shoulder",
+    "muzzle": {
+     "eff_*": [
+      "gun",
+      0.5952,
+      0.1057,
+      0.288
+     ]
+    }
+   }
+  },
+  "aspiring_champion": {
+   "figure": "dow4-factions art/infantry/figures/aspiring_champion.json",
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 5.5,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "fire",
+     "fire_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ],
+    "height": 3.95,
+    "leftHanded": true,
+    "_note": "our own model, skeleton and clips: the tusk lord. 1.0 high to a helmet's top as his men are, 1.447 with the tusks; 3.95 m makes him 5 % bigger than his men. His blade is in the left hand. He leads the Havocs and the Cultists too",
+    "muzzle": {
+     "eff_*": [
+      "gun",
+      0.4871,
+      0.2781,
+      0.2467
+     ]
+    }
+   }
+  },
+  "havoc": {
+   "figure": "dow4-factions art/infantry/figures/havoc.json",
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 5.5,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire",
+     "fire_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ],
+    "height": 3.741,
+    "_note": "our own model, skeleton and clips: the squad's body at the squad's scale (2.6 m per unit); the box is 1.439 high because the gun hangs below the feet in the rest pose. The gun is at his right hip",
+    "_cardYaw": -63,
+    "muzzle": {
+     "eff_*": [
+      "gun",
+      0.7427,
+      -0.1196,
+      0.4853
+     ]
+    }
    }
   },
   "defiler": {
