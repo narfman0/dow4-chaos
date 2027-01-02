@@ -1,0 +1,804 @@
+{
+ "_comment": "Translation into fr-FR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Space Marines": "Space Marines du Chaos",
+  "Abaddon the Despoiler": "Abaddon le Fléau",
+  "Warmaster of Chaos, with the Talon of Horus and Drach'nyen.": "Maître de Guerre du Chaos, armé de la Serre d'Horus et de Drach'nyen.",
+  "Chaos Lord": "Seigneur du Chaos",
+  "Warlord of the traitor legions.": "Chef de guerre des légions renégates.",
+  "Sorcerer": "Sorcier",
+  "Master of the warp.": "Maître du Warp.",
+  "Icon Bearer": "Porte-icône",
+  "Carries the warband's icon into battle.": "Porte l'icône de la bande de guerre au combat.",
+  "Aspiring Champion": "Aspirant Champion",
+  "Raider captain.": "Capitaine de pillards.",
+  "Dark Glory": "Gloire noire",
+  "Won by killing and by taking ground in the sight of the gods.": "S'obtient en tuant et en prenant du terrain sous le regard des dieux.",
+  "Chaos Rhino": "Rhino du Chaos",
+  "Transport": "Transport",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Transporte deux escouades</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Armement léger</indent>",
+  "Raptors": "Raptors",
+  "Jump Infantry": "Infanterie à réacteurs",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can jump over obstacles</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Peut sauter par-dessus les obstacles</indent>",
+  "Raptor Champion: Power Sword and Hand Flamer": "Champion : Épée énergétique/Lance-flammes léger",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus light armour</indent>\n• <indent=3%>Deals area damage</indent>": "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>",
+  "Raptor Champion: Power Maul and Plasma Pistol": "Champion : Masse énergétique/Pistolet à plasma",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Good versus heavy armour</indent>\n\nGrants ability:\n• <indent=3%><b>Champion: Overcharged Plasma</b></indent>": "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>",
+  "Combi-Bolter": "Combi-bolter",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Cadence de tir élevée</indent>\n• <indent=3%>Peu efficace contre les armures</indent>",
+  "Unfeeling March": "Marche insensible",
+  "Takes less damage for a duration. Moves slower meanwhile.": "Réduit temporairement les dégâts subis, mais aussi la vitesse de déplacement.",
+  "Flamer Infantry": "Infanterie lance-flammes",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>",
+  "The Fourfold": "Le Quadruple",
+  "Avatar": "Avatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Frappe des groupes entiers</indent>\n• <indent=3%>Détruit les structures</indent>\n• <indent=3%>Lent, ne peut pas battre en retraite</indent>",
+  "Altar of the Four": "Autel des Quatre",
+  "Sacrifice": "Sacrifice",
+  "Right-click sends infantry in, for good. When full, The Fourfold comes after 30 s. If it falls before that, all is lost.": "Un clic droit y envoie de l'infanterie, sans retour. Une fois l'autel plein, Le Quadruple arrive après 30 s. Si l'autel tombe avant, tout est perdu.",
+  "Curse of the Four": "Malédiction des Quatre",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "Les ennemis à moins de 40 m sont ralentis de 30 % et infligent 20 % de dégâts en moins pendant 10 secondes.",
+  "Ruinous Presence": "Présence funeste",
+  "Enemies close to him lose armour and take damage.": "Les ennemis proches de lui perdent de l'armure et subissent des dégâts.",
+  "Frag Grenades": "Grenades frag",
+  "Mark for Death": "Marque de mort",
+  "Redeployment Time": "Temps de redéploiement",
+  "Warmaster": "Maître de Guerre",
+  "Dark Bargain": "Sombre pacte",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "Augmente temporairement les dégâts infligés et la pénétration d'armure, mais aussi les dégâts subis.",
+  "Blood Rage": "Rage sanguinaire",
+  "Deals more damage and moves faster for a duration.": "Augmente temporairement les dégâts infligés et la vitesse de déplacement.",
+  "Warp-Knit Flesh": "Chair tissée par le Warp",
+  "Automatically restores HP for a duration when badly hurt.": "Restaure automatiquement des PV pendant un certain temps en cas de blessures graves.",
+  "Wall of Noise": "Mur de bruit",
+  "Enemies in range move slower and deal less damage for a duration.": "Réduit temporairement la vitesse de déplacement des ennemis à portée et les dégâts qu'ils infligent.",
+  "Braced Fire": "Tir stabilisé",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Augmente temporairement la cadence de tir et la pénétration d'armure, mais réduit fortement la vitesse de déplacement.",
+  "Warp Step": "Saut du Warp",
+  "Vanish and appear at target location in range.": "L'unité disparaît et réapparaît à l'emplacement ciblé à portée.",
+  "Run Them Down": "Sus aux fuyards",
+  "Deals more damage to retreating enemies.": "Augmente les dégâts infligés aux ennemis qui battent en retraite.",
+  "Fire Frenzy": "Frénésie de tir",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Augmente temporairement et fortement la vitesse d'attaque, mais aussi les dégâts subis.",
+  "Claw Rush": "Ruée griffue",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Charge vers l'emplacement ciblé, inflige des dégâts aux ennemis touchés et les renverse.",
+  "Smoke Launchers": "Lance-fumigènes",
+  "Takes less damage for a duration.": "Réduit temporairement les dégâts subis.",
+  "Warmaster's Will": "Volonté du Maître de Guerre",
+  "Chaos units nearby deal more damage and take less damage.": "Les unités du Chaos proches infligent davantage de dégâts et en subissent moins.",
+  "Gather the Faithful": "Rassemblement des fidèles",
+  "Call a squad of Cultists to the Commander's side.": "Appelle une escouade de Cultistes aux côtés du commandant.",
+  "Bound Daemon": "Démon lié",
+  "Praise the Dark Gods": "Gloire aux Dieux Sombres",
+  "Increases damage dealt by the Commander.": "Augmente les dégâts infligés par le commandant.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Canon à plasma : Surcharge</b></indent>",
+  "Sonic Infantry": "Infanterie sonique",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Ralentit et affaiblit l'ennemi</indent>\n• <indent=3%>Ne peut pas tirer en se déplaçant</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Excelle au corps-à-corps</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Se soigne en cas de blessures graves</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Redoutable contre les fuyards</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Renforce les unités alliées</indent>\n• <indent=3%>Peut appeler des Cultistes</indent>",
+  "Frag Launcher": "Lanceur frag",
+  "Terminator Muster": "Mobilisation de Terminators",
+  "Plasma Cannon: Overcharge": "Canon à plasma : Surcharge",
+  "Raid Planner": "Planificateur de raids",
+  "Skull Champion: Overcharged Plasma": "Champion : Plasma surchargé",
+  "Champion's Warband": "Bande de guerre du Champion",
+  "Champion: Overcharged Plasma": "Champion : Plasma surchargé",
+  "Plasma Destroyer Overcharge": "Surcharge de destructeur à plasma",
+  "Havoc Launcher": "Lance-missiles Havoc",
+  "Coven: Warp Wards": "Coterie : Protections du Warp",
+  "Warband: Shrouded": "Bande de guerre : Voilée",
+  "Retinue: Hardened": "Escorte : Endurcie",
+  "Lord's Retinue": "Escorte du Seigneur",
+  "Killing Shot": "Tir mortel",
+  "Blight Charge": "Charge pestilentielle",
+  "Reaper Autocannon": "Autocanon Faucheur",
+  "Skull Champion: Chainsword and Plasma Pistol": "Champion : Épée tronçonneuse/Pistolet à plasma",
+  "Noise Champion: Sonic Bolt Pistol": "Champion du bruit : Pistolet bolter sonique",
+  "Killing Shot: Honed": "Tir mortel : Affûté",
+  "Warpfire Pistol: Overcharge": "Pistolet à feu du Warp : Surcharge",
+  "Force Staff": "Bâton de force",
+  "Coven: Warp Fury": "Coterie : Fureur du Warp",
+  "Litany of Defiance": "Litanie de défi",
+  "Aura of Dread": "Aura d'effroi",
+  "Bearer's Congregation": "Congrégation du Porte-icône",
+  "Marksman Bolters": "Bolters de tireur d'élite",
+  "Champion's Bolt Pistol": "Pistolet bolter du Champion",
+  "Sorcerer's Coven": "Coterie du Sorcier",
+  "Warp Withdrawal": "Repli par le Warp",
+  "Fresh Converts": "Nouveaux convertis",
+  "Doombolt: Warp Lightning": "Trait funeste : Éclairs du Warp",
+  "Cursed Chainsword": "Épée tronçonneuse maudite",
+  "Warpfire Pistol": "Pistolet à feu du Warp",
+  "Warp-Forged Plate": "Armure forgée par le Warp",
+  "Cursed Bolt Pistol": "Pistolet bolter maudit",
+  "Litany of Endurance": "Litanie d'endurance",
+  "Dark Sermon": "Sombre sermon",
+  "Mark of Chaos": "Marque du Chaos",
+  "Skull Champion: Power Maul and Plasma Pistol": "Champion : Masse énergétique/Pistolet à plasma",
+  "Skull Champion: Power Sword and Plasma Pistol": "Champion : Épée énergétique/Pistolet à plasma",
+  "Call to Slaughter": "Appel au massacre",
+  "Daemon Blade": "Lame démoniaque",
+  "Warpflame": "Flammes du Warp",
+  "Dread Presence": "Présence terrifiante",
+  "Skull Champion: Power Sword and Hand Flamer": "Champion : Épée énergétique/Lance-flammes léger",
+  "Rapid-Fire Bolters": "Bolters à tir rapide",
+  "Plasma Cannon": "Canon à plasma",
+  "Twin Lascannon": "Canon laser jumelé",
+  "Doombolt": "Trait funeste",
+  "Litany of Wrath": "Litanie de courroux",
+  "Daemon Maul": "Masse démoniaque",
+  "Blade Mastery": "Maîtrise de la lame",
+  "Fleshmetal Plate": "Armure de chair-métal",
+  "Hatred of Ages": "Haine séculaire",
+  "Thrive on Slaughter": "Ivresse du massacre",
+  "Litany of Slaughter": "Litanie de massacre",
+  "Champion: Power Maul and Plasma Pistol": "Champion : Masse énergétique/Pistolet à plasma",
+  "Skull Champion: Power Maul and Bolt Pistol": "Champion : Masse énergétique/Pistolet bolter",
+  "Skull Champion: Power Sword and Bolt Pistol": "Champion : Épée énergétique/Pistolet bolter",
+  "Missile Launcher": "Lance-missiles",
+  "Warp-Hardened Armour": "Armure durcie par le Warp",
+  "Jump Pack Assault": "Assaut par réacteur dorsal",
+  "Champion: Power Sword and Hand Flamer": "Champion : Épée énergétique/Lance-flammes léger",
+  "Flamers": "Lance-flammes",
+  "Plasma Destroyer": "Destructeur à plasma",
+  "Hellfire Flamers": "Lance-flammes infernaux",
+  "Bloodied Fervour": "Ferveur sanglante",
+  "Reinforced Turrets I": "Tourelles renforcées I",
+  "Reinforced Turrets II": "Tourelles renforcées II",
+  "Listening Post Plating I": "Blindage des postes d'écoute I",
+  "Listening Post Plating II": "Blindage des postes d'écoute II",
+  "Listening Post Plating III": "Blindage des postes d'écoute III",
+  "Blooded Engines": "Engins aguerris",
+  "Chains of Torment": "Chaînes de tourment",
+  "Noise Marines Reinforcements": "Renforts de Noise Marines",
+  "Terminators from the Warp": "Terminators du Warp",
+  "Grenade Launchers": "Lance-grenades",
+  "Jump Packs": "Réacteurs dorsaux",
+  "Hexfire Guns": "Fusils à feu occulte",
+  "Fortify Listening Post": "Fortifier le poste d'écoute",
+  "Fortify Listening Post II": "Fortifier le poste d'écoute II",
+  "Doombolt: Daze": "Trait funeste : Hébétement",
+  "Hardened Structures": "Structures endurcies",
+  "Unholy Vigour I": "Vigueur impie I",
+  "Unholy Vigour II": "Vigueur impie II",
+  "Unholy Vigour III": "Vigueur impie III",
+  "Biker Chainblades": "Lames tronçonneuses de motards",
+  "Curse of Chaos": "Malédiction du Chaos",
+  "Shroud of Shadow": "Linceul d'ombre",
+  "Daemonforged Weapons I": "Armes forgées par les démons I",
+  "Daemonforged Weapons II": "Armes forgées par les démons II",
+  "Daemonforged Weapons III": "Armes forgées par les démons III",
+  "Long War Veterans": "Vétérans de la Longue Guerre",
+  "Temple Muster": "Mobilisation du temple",
+  "Scavenged Armour": "Armure de récupération",
+  "Icon of the Dark Gods": "Icône des Dieux Sombres",
+  "Warp Storm": "Tempête Warp",
+  "Warp Rift": "Faille Warp",
+  "Dark Omen": "Sombre présage",
+  "Chaos Bikers Reinforcements": "Renforts de Motards du Chaos",
+  "Heavy Flamer": "Lance-flammes lourd",
+  "Expand Chaos Temple": "Agrandir le Temple du Chaos",
+  "Expand Machine Pit": "Agrandir la Fosse aux machines",
+  "Expand Daemon Pit": "Agrandir la Fosse démoniaque",
+  "Warp Gate Capacity": "Capacité du Portail Warp",
+  "Dreadclaw": "Dreadclaw",
+  "Heldrake Strike": "Frappe de Heldrake",
+  "Warp Sight": "Vision du Warp",
+  "Blastmasters": "Blastmasters",
+  "Chaos Vindicator": "Vindicator du Chaos",
+  "Warp Shield": "Bouclier Warp",
+  "Twin Heavy Flamer": "Lance-flammes lourds jumelés",
+  "Dreadclaw Plating": "Blindage de Dreadclaw",
+  "Shrouding Rites": "Rites de dissimulation",
+  "Blooded Warband": "Bande de guerre aguerrie",
+  "Dreadnought Hide": "Carapace de Dreadnought",
+  "Chaos Predator": "Predator du Chaos",
+  "Warptime": "Distorsion temporelle",
+  "Demolisher Cannon": "Canon Demolisher",
+  "Dreadclaw Weapons": "Armes de Dreadclaw",
+  "Tank Armour I": "Blindage de char I",
+  "Tank Armour II": "Blindage de char II",
+  "Dark Favour": "Sombre faveur",
+  "Autocannon Turret": "Tourelle à autocanon",
+  "Relentless Advance": "Avancée implacable",
+  "Daemonic Wards": "Protections démoniaques",
+  "Dreadnought Frame I": "Châssis de Dreadnought I",
+  "Dreadnought Frame II": "Châssis de Dreadnought II",
+  "Hardened Raiders": "Pillards endurcis",
+  "Chaos Dreadnought": "Dreadnought du Chaos",
+  "Reserve Capacity": "Capacité de la réserve",
+  "Khorne Berzerkers": "Berzerks de Khorne",
+  "Khorne Berzerkers (Jump Packs)": "Berzerks de Khorne (réacteurs)",
+  "Sacrificial Circle": "Cercle sacrificiel",
+  "Plasma Generator": "Générateur à plasma",
+  "Warmaster's Command": "Autorité du Maître de Guerre",
+  "Dark Chirurgery": "Sombre chirurgie",
+  "Swift Conquest I": "Conquête rapide I",
+  "Swift Conquest II": "Conquête rapide II",
+  "Plasma Siphon I": "Siphon à plasma I",
+  "Plasma Siphon II": "Siphon à plasma II",
+  "Plasma Siphon III": "Siphon à plasma III",
+  "Swift Reserves": "Réserves rapides",
+  "Chaos Land Raider": "Land Raider du Chaos",
+  "Listening Post": "Poste d'écoute",
+  "Warp Gate": "Portail Warp",
+  "Possessed Marines": "Possédés",
+  "Noise Marines": "Noise Marines",
+  "Chaos Terminators": "Terminators du Chaos",
+  "Chaos Temple": "Temple du Chaos",
+  "Machine Pit": "Fosse aux machines",
+  "Daemon Pit": "Fosse démoniaque",
+  "Heavy Bolter Turret": "Tourelle à bolter lourd",
+  "Hellfire Tower": "Tour infernale",
+  "Despoiler's Onslaught": "Assaut du Fléau",
+  "Cultists": "Cultistes",
+  "Plague Marines": "Marines de la Peste",
+  "Chaos Bikers": "Motards du Chaos",
+  "Defiler": "Defiler",
+  "Daemon Prince": "Prince Démon",
+  "Power Node": "Nodule d'énergie",
+  "Aspiring Champions": "Aspirants Champions",
+  "Havocs": "Havocs",
+  "Desecrated Stronghold": "Forteresse profanée",
+  "Black Legion": "Black Legion",
+  "Alpha Legion": "Alpha Legion",
+  "Death Guard": "Death Guard",
+  "Emperor's Children": "Emperor's Children",
+  "Iron Warriors": "Iron Warriors",
+  "Night Lords": "Night Lords",
+  "Thousand Sons": "Thousand Sons",
+  "Word Bearers": "Word Bearers",
+  "World Eaters": "World Eaters",
+  "Belfry": "Beffroi",
+  "Cultist": "Cultiste",
+  "Chaos Marine": "Marine du Chaos",
+  "Havoc": "Havoc",
+  "Plague Marine": "Marine de la Peste",
+  "Berzerker": "Berzerk",
+  "Raptor": "Raptor",
+  "Possessed": "Possédé",
+  "Noise Marine": "Noise Marine",
+  "Terminator Autocannon": "Terminator à autocanon",
+  "Terminator Flamer": "Terminator à lance-flammes",
+  "Terminator": "Terminator",
+  "Biker": "Motard",
+  "Berzerker Champion": "Champion Berzerk",
+  "Raptor Champion": "Champion Raptor",
+  "Berzerker Jump": "Berzerk à réacteur",
+  "Berzerker Champion Jump": "Champion Berzerk à réacteur",
+  "Noise Champion": "Champion du bruit",
+  "Dreadnought Plasma": "Dreadnought à plasma",
+  "Dreadnought": "Dreadnought",
+  "Predator": "Predator",
+  "Vindicator": "Vindicator",
+  "Rhino": "Rhino",
+  "Land Raider": "Land Raider",
+  "Abaddon": "Abaddon",
+  "Lord Maul": "Seigneur à masse",
+  "Lord Autocannon": "Seigneur à autocanon",
+  "Lord": "Seigneur",
+  "Apostle": "Apôtre",
+  "Champion": "Champion",
+  "Headquarters": "Quartier général",
+  "Temple": "Temple",
+  "Circle": "Cercle",
+  "Warpgate": "Portail Warp",
+  "Listening Post 2": "Poste d'écoute 2",
+  "Listening Post 3": "Poste d'écoute 3",
+  "Generator": "Générateur",
+  "Turret": "Tourelle",
+  "Turret Missile": "Tourelle à missiles",
+  "Tower": "Tour"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Possède un combi-bolter</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Forteresse profanée"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède un bolter lourd</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède un autocanon Faucheur</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Temple du Chaos"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Temple du Chaos"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Fosse aux machines"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Fosse aux machines"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Fosse démoniaque"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Fosse démoniaque"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Portail Warp"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Cercle sacrificiel"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Tour infernale"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Tour infernale"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Tourelle à bolter lourd"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Tourelle à bolter lourd"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Requiert l'amélioration de structure : Fosse démoniaque"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Construire un Temple du Chaos"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Construire une Fosse aux machines"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Construire une Fosse démoniaque"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Permet de former l'élite de la bande de guerre"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Construire un Portail Warp"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Construire un Cercle sacrificiel"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Recherche disponible : Temple du Chaos"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Recherche disponible : Temple du Chaos"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Recherche disponible : Fosse aux machines"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Recherche disponible : Fosse aux machines"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Recherche disponible : Fosse démoniaque"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Recherche disponible : Fosse démoniaque"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Recherche disponible : Cercle sacrificiel"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Amélioration disponible : Temple du Chaos"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Amélioration disponible : Fosse aux machines"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Amélioration disponible : Fosse démoniaque"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Augmente les dégâts infligés par les unités des Fosses démoniaques."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "1340c58e",
+   "Augmente les dégâts infligés au corps-à-corps par les Motards du Chaos."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "f9f44a25",
+   "Réduit nettement le temps de production et le temps de production en réserve des Terminators du Chaos."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Augmente le gain d'XP des unités des Fosses démoniaques."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Héros de la bande de guerre"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Réduit le temps de production des unités du Temple du Chaos."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Augmente la capacité maximum des Portails Warp."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Réduit le temps de déploiement des unités de la réserve et du Portail Warp.\n\nSupprime le temps de déploiement supplémentaire des structures hors de portée d'une Forteresse profanée."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "97bbcd0c",
+   "Augmente l'armure des unités suivantes :\n• <indent=3%>Cultistes</indent>\n• <indent=3%>Space Marines du Chaos</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "02a66c48",
+   "Améliore la Garde invulnérable pour les unités suivantes :\n• <indent=3%>Dreadnought du Chaos</indent>\n• <indent=3%>Predator du Chaos et Vindicator du Chaos</indent>\n• <indent=3%>Land Raider du Chaos</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "511f306f",
+   "Augmente les PV maximums des unités suivantes :\n• <indent=3%>Cultistes</indent>\n• <indent=3%>Noise Marines</indent>\n• <indent=3%>Defiler</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Augmente les PV maximums des postes d'écoute et des véhicules."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "9aecd401",
+   "Toutes les unités produites par le Temple du Chaos et les Fosses démoniaques débutent au rang de vétéran 1.\n\nNe s'applique pas à :\n• <indent=3%>Dreadnought du Chaos</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Toutes les unités produites par les Fosses aux machines débutent au rang de vétéran 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "6eb25d71",
+   "Augmente les PV maximums des unités suivantes :\n• <indent=3%>Defiler</indent>\n• <indent=3%>Dreadnought du Chaos</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Champion : Plasma surchargé"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "Champion : Plasma surchargé"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "Trait funeste"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Lanceur frag"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Surcharge de destructeur à plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "623db479",
+   "Augmente le gain de Gloire noire."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "Dispositif de communications des Cultistes"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Champion : Plasma surchargé"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Lanceur frag"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "8e7754d1",
+   "Augmente les dégâts infligés et réduit les dégâts subis par toutes les unités des Space Marines du Chaos."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "7b1e7b1e",
+   "Augmente le gain de Gloire noire et tous les dégâts infligés par toutes les unités."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Pistolet à feu du Warp : Surcharge"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Pistolet à feu du Warp : Surcharge"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Tir mortel"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Lanceur frag"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Surcharge de destructeur à plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Un Heldrake bombarde l'emplacement ciblé et inflige des dégâts à toute unité à portée."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "8819b9e4",
+   "Déploie des Terminators du Chaos à l'emplacement ciblé."
+  ],
+  "tooltip_vet_spm_content": [
+   "d7143616",
+   "Les unités gagnent de l'XP au combat. Les rangs de vétéran s'obtiennent à certains seuils d'XP.\n\nChaque rang de vétéran augmente les PV maximums de l'unité.\n\nChaque rang de vétéran augmente aussi les dégâts infligés par les unités des Space Marines du Chaos."
+  ],
+  "tooltip_vet_spm_title": [
+   "c0c9cb6a",
+   "Rang de vétéran des Space Marines du Chaos"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "e2b0d0db",
+   "Berzerks de Khorne"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "e2b0d0db",
+   "Berzerks de Khorne"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "6e927b1e",
+   "Possédés"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "63570445",
+   "Porte-icône"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "d6387318",
+   "Sorcier"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "575b0a89",
+   "Dreadnought du Chaos"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "575b0a89",
+   "Dreadnought du Chaos"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Possède un combi-bolter</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "873169ef",
+   "Noise Marines"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "873169ef",
+   "Noise Marines"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Havocs"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Predator du Chaos"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Vindicator du Chaos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "Cultistes"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "714690d3",
+   "Space Marines du Chaos"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "714690d3",
+   "Space Marines du Chaos"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "9e252d77",
+   "Defiler"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "9e252d77",
+   "Defiler"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "b6009a95",
+   "Motards du Chaos"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "2f9db5c9",
+   "Aspirant Champion"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Land Raider du Chaos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Land Raider du Chaos"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "85ffd5c4",
+   "Seigneur du Chaos"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "85ffd5c4",
+   "Seigneur du Chaos"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "85ffd5c4",
+   "Seigneur du Chaos"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "fe0e1943",
+   "Terminators du Chaos"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "Trait funeste"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "Améliore la capacité <b>Trait funeste</b> en <b>Trait funeste : Éclairs du Warp</b>. Augmente la zone d'effet."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanceur frag"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lanceur frag</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de destructeur à plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "623db479",
+   "Augmente le gain de Gloire noire."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "Dispositif de communications des Cultistes"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanceur frag"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "7b1e7b1e",
+   "Augmente le gain de Gloire noire et tous les dégâts infligés par toutes les unités."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir mortel</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Pistolet à feu du Warp : Surcharge</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "6fa785c8",
+   "Déverrouille les Noise Marines, les Defilers et des recherches supplémentaires."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Déverrouille les Predators du Chaos, les Land Raiders du Chaos et des recherches supplémentaires."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "37611afb",
+   "Déverrouille les Terminators du Chaos, les Dreadnoughts du Chaos et des recherches supplémentaires."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanceur frag"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de destructeur à plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Surcharge de destructeur à plasma"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Combi-bolter/Épée énergétique"
+  ]
+ }
+}

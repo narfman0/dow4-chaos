@@ -1,0 +1,804 @@
+{
+ "_comment": "Translation into pt-BR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Chaos Space Marines": "Space Marines do Caos",
+  "Abaddon the Despoiler": "Abaddon, o Despojador",
+  "Warmaster of Chaos, with the Talon of Horus and Drach'nyen.": "Mestre da Guerra do Caos, com a Garra de Hórus e Drach'nyen.",
+  "Chaos Lord": "Lorde do Caos",
+  "Warlord of the traitor legions.": "Senhor da guerra das legiões traidoras.",
+  "Sorcerer": "Feiticeiro",
+  "Master of the warp.": "Mestre do Warp.",
+  "Icon Bearer": "Porta-ícone",
+  "Carries the warband's icon into battle.": "Leva o ícone do bando de guerra à batalha.",
+  "Aspiring Champion": "Campeão Aspirante",
+  "Raider captain.": "Capitão de incursores.",
+  "Dark Glory": "Glória Sombria",
+  "Won by killing and by taking ground in the sight of the gods.": "Conquistada ao matar e ao tomar terreno sob o olhar dos deuses.",
+  "Chaos Rhino": "Rhino do Caos",
+  "Transport": "Transporte",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Leva dois esquadrões</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Armamento leve</indent>",
+  "Raptors": "Raptores",
+  "Jump Infantry": "Infantaria Saltadora",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can jump over obstacles</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Capaz de saltar sobre obstáculos</indent>",
+  "Raptor Champion: Power Sword and Hand Flamer": "Campeão Raptor: Espada de Energia/Lança-chamas de Mão",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus light armour</indent>\n• <indent=3%>Deals area damage</indent>": "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Muito eficaz contra armadura leve</indent>\n• <indent=3%>Causa dano em área</indent>",
+  "Raptor Champion: Power Maul and Plasma Pistol": "Campeão Raptor: Maça de Energia/Pistola de Plasma",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Good versus heavy armour</indent>\n\nGrants ability:\n• <indent=3%><b>Champion: Overcharged Plasma</b></indent>": "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Campeão: Plasma Sobrecarregado</b></indent>",
+  "Combi-Bolter": "Combi-baloteador",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Alta cadência de disparo</indent>\n• <indent=3%>Ineficaz contra armadura</indent>",
+  "Unfeeling March": "Marcha Insensível",
+  "Takes less damage for a duration. Moves slower meanwhile.": "Sofre menos dano por um tempo. Move-se mais devagar enquanto isso.",
+  "Flamer Infantry": "Infantaria com Lança-chamas",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Queima esquadrões inteiros</indent>\n• <indent=3%>Eficaz contra infantaria</indent>",
+  "The Fourfold": "O Quádruplo",
+  "Avatar": "Avatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Atinge grupos inteiros</indent>\n• <indent=3%>Destrói construções</indent>\n• <indent=3%>Lento, não pode recuar</indent>",
+  "Altar of the Four": "Altar dos Quatro",
+  "Sacrifice": "Sacrifício",
+  "Right-click sends infantry in, for good. When full, The Fourfold comes after 30 s. If it falls before that, all is lost.": "Clique com o botão direito para enviar infantaria, sem volta. Quando estiver cheio, O Quádruplo chega após 30 s. Se cair antes disso, tudo se perde.",
+  "Curse of the Four": "Maldição dos Quatro",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "Inimigos a até 40 m ficam 30% mais lentos e causam 20% menos dano por 10 segundos.",
+  "Ruinous Presence": "Presença Ruinosa",
+  "Enemies close to him lose armour and take damage.": "Inimigos próximos a ele perdem armadura e sofrem dano.",
+  "Frag Grenades": "Granadas Frag",
+  "Mark for Death": "Marcado para Morrer",
+  "Redeployment Time": "Tempo de Remobilização",
+  "Warmaster": "Mestre da Guerra",
+  "Dark Bargain": "Pacto Sombrio",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "Causa mais dano e perfura melhor a armadura por um tempo. Sofre mais dano enquanto isso.",
+  "Blood Rage": "Fúria de Sangue",
+  "Deals more damage and moves faster for a duration.": "Causa mais dano e move-se mais rápido por um tempo.",
+  "Warp-Knit Flesh": "Carne Tecida pelo Warp",
+  "Automatically restores HP for a duration when badly hurt.": "Recupera PV automaticamente por um tempo quando gravemente ferida.",
+  "Wall of Noise": "Muralha de Ruído",
+  "Enemies in range move slower and deal less damage for a duration.": "Inimigos ao alcance ficam mais lentos e causam menos dano por um tempo.",
+  "Braced Fire": "Tiro Apoiado",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Atira mais rápido e perfura melhor a armadura por um tempo. Move-se muito mais devagar enquanto isso.",
+  "Warp Step": "Passo do Warp",
+  "Vanish and appear at target location in range.": "Desaparece e ressurge em um local designado ao alcance.",
+  "Run Them Down": "Caçar os Fugitivos",
+  "Deals more damage to retreating enemies.": "Causa mais dano a inimigos que recuam.",
+  "Fire Frenzy": "Frenesi de Fogo",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Aumenta muito a velocidade de ataque por um tempo. Sofre mais dano enquanto isso.",
+  "Claw Rush": "Investida de Garras",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Investe contra o local designado, causando dano aos inimigos atingidos e derrubando-os.",
+  "Smoke Launchers": "Lança-fumígenos",
+  "Takes less damage for a duration.": "Sofre menos dano por um tempo.",
+  "Warmaster's Will": "Vontade do Mestre da Guerra",
+  "Chaos units nearby deal more damage and take less damage.": "Unidades do Caos próximas causam mais dano e sofrem menos dano.",
+  "Gather the Faithful": "Reunir os Fiéis",
+  "Call a squad of Cultists to the Commander's side.": "Convoca um esquadrão de Cultistas para junto do Comandante.",
+  "Bound Daemon": "Demônio Aprisionado",
+  "Praise the Dark Gods": "Louvor aos Deuses Sombrios",
+  "Increases damage dealt by the Commander.": "Aumenta o dano causado pelo Comandante.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Canhão de Plasma: Sobrecarga</b></indent>",
+  "Sonic Infantry": "Infantaria Sônica",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Eficaz à longa distância</indent>\n• <indent=3%>Retarda e enfraquece inimigos</indent>\n• <indent=3%>Não é possível atirar em movimento</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Muito eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Cura-se quando gravemente ferida</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Mobilidade muito alta</indent>\n• <indent=3%>Letal contra inimigos em fuga</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Empodera unidades aliadas</indent>\n• <indent=3%>Pode convocar Cultistas</indent>",
+  "Frag Launcher": "Lançador Frag",
+  "Terminator Muster": "Convocação de Exterminadores",
+  "Plasma Cannon: Overcharge": "Canhão de Plasma: Sobrecarga",
+  "Raid Planner": "Planejador de Incursões",
+  "Skull Champion: Overcharged Plasma": "Campeão: Plasma Sobrecarregado",
+  "Champion's Warband": "Bando de Guerra do Campeão",
+  "Champion: Overcharged Plasma": "Campeão: Plasma Sobrecarregado",
+  "Plasma Destroyer Overcharge": "Sobrecarga do Destruidor de Plasma",
+  "Havoc Launcher": "Lançador Assolador",
+  "Coven: Warp Wards": "Conciliábulo: Proteções do Warp",
+  "Warband: Shrouded": "Bando de Guerra: Encoberto",
+  "Retinue: Hardened": "Séquito: Calejado",
+  "Lord's Retinue": "Séquito do Lorde",
+  "Killing Shot": "Tiro Letal",
+  "Blight Charge": "Carga de Pestilência",
+  "Reaper Autocannon": "Autocanhão Ceifador",
+  "Skull Champion: Chainsword and Plasma Pistol": "Campeão: Espada-serra/Pistola de Plasma",
+  "Noise Champion: Sonic Bolt Pistol": "Campeão do Ruído: Pistola Baloteadora Sônica",
+  "Killing Shot: Honed": "Tiro Letal: Aprimorado",
+  "Warpfire Pistol: Overcharge": "Pistola de Fogo do Warp: Sobrecarga",
+  "Force Staff": "Cajado de Força",
+  "Coven: Warp Fury": "Conciliábulo: Fúria do Warp",
+  "Litany of Defiance": "Litania do Desafio",
+  "Aura of Dread": "Aura do Temor",
+  "Bearer's Congregation": "Congregação do Porta-ícone",
+  "Marksman Bolters": "Baloteadores de Precisão",
+  "Champion's Bolt Pistol": "Pistola Baloteadora do Campeão",
+  "Sorcerer's Coven": "Conciliábulo do Feiticeiro",
+  "Warp Withdrawal": "Retirada pelo Warp",
+  "Fresh Converts": "Novos Convertidos",
+  "Doombolt: Warp Lightning": "Raio da Perdição: Relâmpago do Warp",
+  "Cursed Chainsword": "Espada-serra Amaldiçoada",
+  "Warpfire Pistol": "Pistola de Fogo do Warp",
+  "Warp-Forged Plate": "Couraça Forjada no Warp",
+  "Cursed Bolt Pistol": "Pistola Baloteadora Amaldiçoada",
+  "Litany of Endurance": "Litania da Resistência",
+  "Dark Sermon": "Sermão Sombrio",
+  "Mark of Chaos": "Marca do Caos",
+  "Skull Champion: Power Maul and Plasma Pistol": "Campeão: Maça de Energia/Pistola de Plasma",
+  "Skull Champion: Power Sword and Plasma Pistol": "Campeão: Espada de Energia/Pistola de Plasma",
+  "Call to Slaughter": "Chamado ao Massacre",
+  "Daemon Blade": "Lâmina Demoníaca",
+  "Warpflame": "Chama do Warp",
+  "Dread Presence": "Presença Aterradora",
+  "Skull Champion: Power Sword and Hand Flamer": "Campeão: Espada de Energia/Lança-chamas de Mão",
+  "Rapid-Fire Bolters": "Baloteadores de Tiro Rápido",
+  "Plasma Cannon": "Canhão de Plasma",
+  "Twin Lascannon": "Lascanhão Duplo",
+  "Doombolt": "Raio da Perdição",
+  "Litany of Wrath": "Litania da Ira",
+  "Daemon Maul": "Maça Demoníaca",
+  "Blade Mastery": "Maestria da Lâmina",
+  "Fleshmetal Plate": "Couraça de Carne-metal",
+  "Hatred of Ages": "Ódio das Eras",
+  "Thrive on Slaughter": "Nutrido pelo Massacre",
+  "Litany of Slaughter": "Litania do Massacre",
+  "Champion: Power Maul and Plasma Pistol": "Campeão: Maça de Energia/Pistola de Plasma",
+  "Skull Champion: Power Maul and Bolt Pistol": "Campeão: Maça de Energia/Pistola Baloteadora",
+  "Skull Champion: Power Sword and Bolt Pistol": "Campeão: Espada de Energia/Pistola Baloteadora",
+  "Missile Launcher": "Lança-mísseis",
+  "Warp-Hardened Armour": "Armadura Endurecida pelo Warp",
+  "Jump Pack Assault": "Propulsor de Salto",
+  "Champion: Power Sword and Hand Flamer": "Campeão: Espada de Energia/Lança-chamas de Mão",
+  "Flamers": "Lança-chamas",
+  "Plasma Destroyer": "Destruidor de Plasma",
+  "Hellfire Flamers": "Lança-chamas de Fogo Infernal",
+  "Bloodied Fervour": "Fervor Sangrento",
+  "Reinforced Turrets I": "Torretas Reforçadas I",
+  "Reinforced Turrets II": "Torretas Reforçadas II",
+  "Listening Post Plating I": "Blindagem dos Postos de Escuta I",
+  "Listening Post Plating II": "Blindagem dos Postos de Escuta II",
+  "Listening Post Plating III": "Blindagem dos Postos de Escuta III",
+  "Blooded Engines": "Máquinas Batizadas em Sangue",
+  "Chains of Torment": "Correntes do Tormento",
+  "Noise Marines Reinforcements": "Reforços de Marines do Ruído",
+  "Terminators from the Warp": "Exterminadores do Warp",
+  "Grenade Launchers": "Lança-granadas",
+  "Jump Packs": "Propulsores de Salto",
+  "Hexfire Guns": "Armas de Hexfogo",
+  "Fortify Listening Post": "Fortificar Posto de Escuta",
+  "Fortify Listening Post II": "Fortificar Posto de Escuta II",
+  "Doombolt: Daze": "Raio da Perdição: Atordoamento",
+  "Hardened Structures": "Estruturas Endurecidas",
+  "Unholy Vigour I": "Vigor Profano I",
+  "Unholy Vigour II": "Vigor Profano II",
+  "Unholy Vigour III": "Vigor Profano III",
+  "Biker Chainblades": "Lâminas-serra dos Motoqueiros",
+  "Curse of Chaos": "Maldição do Caos",
+  "Shroud of Shadow": "Manto de Sombras",
+  "Daemonforged Weapons I": "Armas Forjadas por Demônios I",
+  "Daemonforged Weapons II": "Armas Forjadas por Demônios II",
+  "Daemonforged Weapons III": "Armas Forjadas por Demônios III",
+  "Long War Veterans": "Veteranos da Longa Guerra",
+  "Temple Muster": "Convocação do Templo",
+  "Scavenged Armour": "Armadura Saqueada",
+  "Icon of the Dark Gods": "Ícone dos Deuses Sombrios",
+  "Warp Storm": "Tempestade do Warp",
+  "Warp Rift": "Fenda do Warp",
+  "Dark Omen": "Presságio Sombrio",
+  "Chaos Bikers Reinforcements": "Reforços de Motoqueiros do Caos",
+  "Heavy Flamer": "Lança-chamas Pesado",
+  "Expand Chaos Temple": "Ampliar Templo do Caos",
+  "Expand Machine Pit": "Ampliar Fosso das Máquinas",
+  "Expand Daemon Pit": "Ampliar Fosso dos Demônios",
+  "Warp Gate Capacity": "Capacidade dos Portais do Warp",
+  "Dreadclaw": "Garra do Terror",
+  "Heldrake Strike": "Ataque de Heldrake",
+  "Warp Sight": "Visão do Warp",
+  "Blastmasters": "Arrasadores Sônicos",
+  "Chaos Vindicator": "Vindicador do Caos",
+  "Warp Shield": "Escudo do Warp",
+  "Twin Heavy Flamer": "Lança-chamas Pesado Duplo",
+  "Dreadclaw Plating": "Blindagem das Garras do Terror",
+  "Shrouding Rites": "Ritos de Ocultação",
+  "Blooded Warband": "Bando Batizado em Sangue",
+  "Dreadnought Hide": "Blindagem de Sepulcouraçado",
+  "Chaos Predator": "Predador do Caos",
+  "Warptime": "Tempo do Warp",
+  "Demolisher Cannon": "Canhão Demolidor",
+  "Dreadclaw Weapons": "Armas das Garras do Terror",
+  "Tank Armour I": "Blindagem de Tanques I",
+  "Tank Armour II": "Blindagem de Tanques II",
+  "Dark Favour": "Favor Sombrio",
+  "Autocannon Turret": "Torreta de Autocanhão",
+  "Relentless Advance": "Avanço Inexorável",
+  "Daemonic Wards": "Proteções Demoníacas",
+  "Dreadnought Frame I": "Estrutura de Sepulcouraçado I",
+  "Dreadnought Frame II": "Estrutura de Sepulcouraçado II",
+  "Hardened Raiders": "Incursores Calejados",
+  "Chaos Dreadnought": "Sepulcouraçado do Caos",
+  "Reserve Capacity": "Capacidade da Reserva",
+  "Khorne Berzerkers": "Berserkers de Khorne",
+  "Khorne Berzerkers (Jump Packs)": "Berserkers de Khorne (Propulsores)",
+  "Sacrificial Circle": "Círculo Sacrificial",
+  "Plasma Generator": "Gerador de Plasma",
+  "Warmaster's Command": "Comando do Mestre da Guerra",
+  "Dark Chirurgery": "Cirurgia Sombria",
+  "Swift Conquest I": "Conquista Veloz I",
+  "Swift Conquest II": "Conquista Veloz II",
+  "Plasma Siphon I": "Sifão de Plasma I",
+  "Plasma Siphon II": "Sifão de Plasma II",
+  "Plasma Siphon III": "Sifão de Plasma III",
+  "Swift Reserves": "Reservas Velozes",
+  "Chaos Land Raider": "Land Raider do Caos",
+  "Listening Post": "Posto de Escuta",
+  "Warp Gate": "Portal do Warp",
+  "Possessed Marines": "Marines Possuídos",
+  "Noise Marines": "Marines do Ruído",
+  "Chaos Terminators": "Exterminadores do Caos",
+  "Chaos Temple": "Templo do Caos",
+  "Machine Pit": "Fosso das Máquinas",
+  "Daemon Pit": "Fosso dos Demônios",
+  "Heavy Bolter Turret": "Torreta de Baloteador Pesado",
+  "Hellfire Tower": "Torre de Fogo Infernal",
+  "Despoiler's Onslaught": "Ofensiva do Despojador",
+  "Cultists": "Cultistas",
+  "Plague Marines": "Marines da Praga",
+  "Chaos Bikers": "Motoqueiros do Caos",
+  "Defiler": "Profanador",
+  "Daemon Prince": "Príncipe Demônio",
+  "Power Node": "Nodo Elétrico",
+  "Aspiring Champions": "Campeões Aspirantes",
+  "Havocs": "Assoladores",
+  "Desecrated Stronghold": "Fortaleza Profanada",
+  "Black Legion": "Legião Negra",
+  "Alpha Legion": "Legião Alfa",
+  "Death Guard": "Guarda da Morte",
+  "Emperor's Children": "Filhos do Imperador",
+  "Iron Warriors": "Guerreiros de Ferro",
+  "Night Lords": "Senhores da Noite",
+  "Thousand Sons": "Mil Filhos",
+  "Word Bearers": "Portadores da Palavra",
+  "World Eaters": "Devoradores de Mundos",
+  "Belfry": "Campanário",
+  "Cultist": "Cultista",
+  "Chaos Marine": "Marine do Caos",
+  "Havoc": "Assolador",
+  "Plague Marine": "Marine da Praga",
+  "Berzerker": "Berserker",
+  "Raptor": "Raptor",
+  "Possessed": "Possuído",
+  "Noise Marine": "Marine do Ruído",
+  "Terminator Autocannon": "Exterminador com Autocanhão",
+  "Terminator Flamer": "Exterminador com Lança-chamas",
+  "Terminator": "Exterminador",
+  "Biker": "Motoqueiro",
+  "Berzerker Champion": "Campeão Berserker",
+  "Raptor Champion": "Campeão Raptor",
+  "Berzerker Jump": "Berserker Saltador",
+  "Berzerker Champion Jump": "Campeão Berserker Saltador",
+  "Noise Champion": "Campeão do Ruído",
+  "Dreadnought Plasma": "Sepulcouraçado com Plasma",
+  "Dreadnought": "Sepulcouraçado",
+  "Predator": "Predador",
+  "Vindicator": "Vindicador",
+  "Rhino": "Rhino",
+  "Land Raider": "Land Raider",
+  "Abaddon": "Abaddon",
+  "Lord Maul": "Lorde com Maça",
+  "Lord Autocannon": "Lorde com Autocanhão",
+  "Lord": "Lorde",
+  "Apostle": "Apóstolo",
+  "Champion": "Campeão",
+  "Headquarters": "Quartel-general",
+  "Temple": "Templo",
+  "Circle": "Círculo",
+  "Warpgate": "Portal do Warp",
+  "Listening Post 2": "Posto de Escuta 2",
+  "Listening Post 3": "Posto de Escuta 3",
+  "Generator": "Gerador",
+  "Turret": "Torreta",
+  "Turret Missile": "Torreta de Mísseis",
+  "Tower": "Torre"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Armada com um Combi-baloteador</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Garra do Terror"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Fortaleza Profanada"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posto de Escuta I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Baloteador Pesado</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posto de Escuta II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Provê Requisições</indent>\n• <indent=3%>Impede a captura por inimigos</indent>\n• <indent=3%>Armada com um Autocanhão Ceifador</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posto de Escuta III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Templo do Caos"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Templo do Caos"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Fosso das Máquinas"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Fosso das Máquinas"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Fosso dos Demônios"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Fosso dos Demônios"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Portal do Warp"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Círculo Sacrificial"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Torre de Fogo Infernal"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Torre de Fogo Infernal"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Torreta de Baloteador Pesado"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Torreta de Baloteador Pesado"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Requer estrutura melhorada: Fosso dos Demônios"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Construa um Templo do Caos"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Construa um Fosso das Máquinas"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Construa um Fosso dos Demônios"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Construa para produzir a elite do Bando de Guerra"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Construa um Portal do Warp"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Construa um Círculo Sacrificial"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Pesquisa disponível: Templo do Caos"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Pesquisa disponível: Templo do Caos"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Pesquisa disponível: Fosso das Máquinas"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Pesquisa disponível: Fosso das Máquinas"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Pesquisa disponível: Fosso dos Demônios"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Pesquisa disponível: Fosso dos Demônios"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Pesquisa disponível: Círculo Sacrificial"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Melhoria disponível: Templo do Caos"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Melhoria disponível: Fosso das Máquinas"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Melhoria disponível: Fosso dos Demônios"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Aumenta o dano causado por unidades dos Fossos dos Demônios."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "1340c58e",
+   "Aumenta o dano corpo a corpo causado por Motoqueiros do Caos."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "f9f44a25",
+   "Reduz consideravelmente o tempo de produção e de produção na Reserva dos Exterminadores do Caos."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Aumenta o ganho de EXP de unidades dos Fossos dos Demônios."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Heróis do Bando de Guerra"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Reduz o tempo de produção das unidades dos Templos do Caos."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Aumenta a capacidade máxima dos Portais do Warp."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Reduz o tempo de mobilização de unidades da Reserva e dos Portais do Warp.\n\nRemove o tempo de mobilização adicional de estruturas fora do alcance de uma Fortaleza Profanada."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "97bbcd0c",
+   "Aumenta a Armadura das seguintes unidades:\n• <indent=3%>Cultistas</indent>\n• <indent=3%>Space Marines do Caos</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "02a66c48",
+   "Aumenta a Guarda Invulnerável das seguintes unidades:\n• <indent=3%>Sepulcouraçado do Caos</indent>\n• <indent=3%>Predador do Caos e Vindicador do Caos</indent>\n• <indent=3%>Land Raider do Caos</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "511f306f",
+   "Aumenta os PV máximos das seguintes unidades:\n• <indent=3%>Cultistas</indent>\n• <indent=3%>Marines do Ruído</indent>\n• <indent=3%>Profanador</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Aumenta os PV máximos de Postos de Escuta e veículos."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "9aecd401",
+   "Todas as unidades produzidas em Templos do Caos e Fossos dos Demônios começam com Nível de Veteranice 1.\n\nNão se aplica a:\n• <indent=3%>Sepulcouraçado do Caos</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Todas as unidades produzidas em Fossos das Máquinas começam com Nível de Veteranice 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "6eb25d71",
+   "Aumenta os PV máximos das seguintes unidades:\n• <indent=3%>Profanador</indent>\n• <indent=3%>Sepulcouraçado do Caos</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Campeão: Plasma Sobrecarregado"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "Campeão: Plasma Sobrecarregado"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "Raio da Perdição"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Lançador Frag"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Sobrecarga do Destruidor de Plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "623db479",
+   "Aumenta o ganho de Glória Sombria."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "Sistema de Comunicação de Cultistas"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Campeão: Plasma Sobrecarregado"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Lançador Frag"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "8e7754d1",
+   "Aumenta o dano causado e reduz o dano sofrido por todas as unidades dos Space Marines do Caos."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "7b1e7b1e",
+   "Aumenta o ganho de Glória Sombria e todo o dano causado por todas as unidades."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "c05d86a4",
+   "Pistola de Fogo do Warp: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "c05d86a4",
+   "Pistola de Fogo do Warp: Sobrecarga"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "cb6716d5",
+   "Tiro Letal"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Lançador Frag"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Sobrecarga do Destruidor de Plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Um Heldrake bombardeia o local designado, causando dano a tudo dentro do alcance."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "8819b9e4",
+   "Teletransporta Exterminadores do Caos para o local designado."
+  ],
+  "tooltip_vet_spm_content": [
+   "d7143616",
+   "Unidades ganham EXP em combate. A Veteranice é obtida ao atingir certos limites de EXP.\n\nCada Nível de Veteranice aumenta os PV máximos da unidade.\n\nUnidades dos Space Marines do Caos também causam mais dano a cada Nível de Veteranice."
+  ],
+  "tooltip_vet_spm_title": [
+   "c0c9cb6a",
+   "Veteranice - Space Marines do Caos"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "e2b0d0db",
+   "Berserkers de Khorne"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "e2b0d0db",
+   "Berserkers de Khorne"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "6e927b1e",
+   "Marines Possuídos"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "63570445",
+   "Porta-ícone"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "d6387318",
+   "Feiticeiro"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "575b0a89",
+   "Sepulcouraçado do Caos"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "575b0a89",
+   "Sepulcouraçado do Caos"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Armada com um Combi-baloteador</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Garra do Terror"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "873169ef",
+   "Marines do Ruído"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "873169ef",
+   "Marines do Ruído"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "632a0879",
+   "Assoladores"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Predador do Caos"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Vindicador do Caos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "Cultistas"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "714690d3",
+   "Space Marines do Caos"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "714690d3",
+   "Space Marines do Caos"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "9e252d77",
+   "Profanador"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "9e252d77",
+   "Profanador"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "b6009a95",
+   "Motoqueiros do Caos"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "2f9db5c9",
+   "Campeão Aspirante"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Land Raider do Caos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Land Raider do Caos"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "85ffd5c4",
+   "Lorde do Caos"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "85ffd5c4",
+   "Lorde do Caos"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "85ffd5c4",
+   "Lorde do Caos"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "fe0e1943",
+   "Exterminadores do Caos"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Campeão: Plasma Sobrecarregado</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Campeão: Plasma Sobrecarregado</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "Raio da Perdição"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "Melhora a habilidade <b>Raio da Perdição</b> para <b>Raio da Perdição: Relâmpago do Warp</b>. Aumenta a área de efeito."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lançador Frag"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Ignora cobertura e guarnições</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Lançador Frag</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga do Destruidor de Plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "623db479",
+   "Aumenta o ganho de Glória Sombria."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "Sistema de Comunicação de Cultistas"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Campeão: Plasma Sobrecarregado</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lançador Frag"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Posto de Escuta I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posto de Escuta II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posto de Escuta III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "7b1e7b1e",
+   "Aumenta o ganho de Glória Sombria e todo o dano causado por todas as unidades."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "ae4620df",
+   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Longo alcance</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Letal</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "d941d583",
+   "• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Aumenta a velocidade de movimento</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Pistola de Fogo do Warp: Sobrecarga</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Gerador de Plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "6fa785c8",
+   "Desbloqueia Marines do Ruído, Profanadores e mais pesquisas."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Desbloqueia Predadores do Caos, Land Raiders do Caos e mais pesquisas."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "37611afb",
+   "Desbloqueia Exterminadores do Caos, Sepulcouraçados do Caos e mais pesquisas."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lançador Frag"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Eficaz contra armadura</indent>\n• <indent=3%>Causa dano em área</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga do Destruidor de Plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Sobrecarga do Destruidor de Plasma"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Combi-baloteador/Espada de Energia"
+  ]
+ }
+}
