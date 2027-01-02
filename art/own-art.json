@@ -10,7 +10,7 @@
      "idle_2",
      "idle_3"
     ],
-    "moveSpeed": 3.8,
+    "moveSpeed": 5.5,
     "move": [
      "run_1"
     ],
@@ -27,8 +27,70 @@
      "die_2",
      "die_3"
     ],
-    "height": 2.6,
-    "_note": "our own model, skeleton and clips (art/infantry); rest pose 1.0 high up to the backpack's stacks, helmet top 0.955, so 2.6 m puts the helmet where the old one's was"
+    "height": 3.385,
+    "oneEach": [
+     "chaos_marine_star",
+     "chaos_marine_maw"
+    ],
+    "_note": "our own model, skeleton and clips (art/infantry); 1.0 high to the helmet's top as the others are, 1.302 with the stakes, so 3.385 m puts the helmet where the old one's was"
+   }
+  },
+  "chaos_marine_star": {
+   "figure": "dow4-factions art/infantry/figures/chaos_marine_star.json",
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 5.5,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire",
+     "fire_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ],
+    "height": 3.757,
+    "_note": "one man of the squad: iron star with banner rags (1.445 high)"
+   }
+  },
+  "chaos_marine_maw": {
+   "figure": "dow4-factions art/infantry/figures/chaos_marine_maw.json",
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 5.5,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire",
+     "fire_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ],
+    "height": 3.385,
+    "_note": "one man of the squad: a fanged maw for a left shoulder"
    }
   }
  }
