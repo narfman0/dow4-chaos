@@ -954,6 +954,7 @@
         "IDLE_1"
       ],
       "height": 16.5,
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [3, 0.5]},
       "_note": "tier-1 look, the model's own VIS_DEFAULT without Object01 (a small plate that bakes black); Chaos_Tower01 and Chaos_Pool are hidden in that look; built box 7.88 high, 10.5 x 16.1 on the ground; the donor HQ measures 27 x 16 x 34 m"
     },
     "bld_temple": {
@@ -962,6 +963,7 @@
         "TENTACLE_IDLE_1"
       ],
       "height": 15,
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [3, 1]},
       "_note": "shadow volumes left out; built box 8.0 high with the spire, 7.8 x 12.3 on the ground; the donor measures 18 x 11 x 24 m"
     },
     "bld_machine_pit": {
@@ -970,6 +972,7 @@
         "IDLE_1"
       ],
       "height": 14.5,
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [3, 0.5]},
       "_note": "shadow volumes left out; height estimated"
     },
     "bld_daemon_pit": {
@@ -978,6 +981,7 @@
         "IDLE_1"
       ],
       "height": 12,
+      "stages": {"build": "build", "make": "make", "work": "work", "study": "study", "door": "door", "pace": [6, 0.5]},
       "_note": "shadow volumes left out; height estimated"
     },
     "bld_circle": {
@@ -986,6 +990,7 @@
         "IDLE_1"
       ],
       "height": 8,
+      "stages": {"build": "build", "study": "study"},
       "_note": "shadow volumes left out; height estimated"
     },
     "bld_warpgate": {
@@ -994,12 +999,14 @@
         "idle"
       ],
       "height": 16,
+      "stages": {"build": "build", "work": "work", "study": "study"},
       "_note": "every mesh shown; height estimated"
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
       "idle": [],
       "height": 3.9,
+      "stages": {"build": "build", "study": "study"},
       "_note": "level 1, the model's own VIS_LEVEL_1: the box alone, which the source game stands on a strategic point (its underside is 1.45 above the model's origin); lowered to the ground with lift; built box 1.94; static",
       "lift": -2.9
     },
@@ -1007,6 +1014,7 @@
       "source": "bld_listening_post_2",
       "idle": [],
       "height": 8.6,
+      "stages": {"build": "build", "study": "study"},
       "_note": "level 2, the model's own VIS_LEVEL_2; its post ends 0.45 above the model's origin, lowered to the ground with lift; built box 4.31; static",
       "lift": -0.9,
       "aim": [
@@ -1025,6 +1033,7 @@
       "source": "bld_listening_post_3",
       "idle": [],
       "height": 9.1,
+      "stages": {"build": "build", "study": "study"},
       "_note": "level 3, the model's own VIS_LEVEL_3 (the level 2 gun and belt give way to the cannon); stands on its own skirt; static",
       "aim": [
         {
@@ -1044,6 +1053,7 @@
         "idle_1"
       ],
       "height": 10,
+      "stages": {"build": "build", "study": "study"},
       "_note": "without plasma_soul (the glow inside, which bakes black); shadow volumes left out; built box 7.24"
     },
     "bld_power_node": {
@@ -1052,12 +1062,14 @@
         "IDLE_1"
       ],
       "height": 11,
+      "stages": {"build": "build", "study": "study"},
       "_note": "stand-in: the large generator drawn over the captured power node; without Plasma_Big_Soul (the glow inside, which bakes black); built box 7.6"
     },
     "bld_turret": {
       "source": "bld_turret",
       "idle": [],
       "height": 2.6,
+      "stages": {"build": "build", "study": "study"},
       "_note": "the model's own VIS_NORMAL_STATE: base, turret and gun housing; static; built box 2.0 high, 4.0 x 4.6 on the ground; the donor turret measures 3.8 x 2.0 x 3.8 m",
       "aim": [
         {
@@ -1075,6 +1087,7 @@
       "source": "bld_turret_missile",
       "idle": [],
       "height": 2.6,
+      "stages": {"build": "build", "study": "study"},
       "_note": "upgraded turret: the gun housing kept and the missile tubes added (the model's own VIS_MISSLES swaps one for the other); static; same size as bld_turret",
       "aim": [
         {
@@ -1095,12 +1108,14 @@
         "idle_01"
       ],
       "height": 12,
+      "stages": {"build": "build", "study": "study"},
       "_note": "stand-in: a fortress tower as the bunker; finished look without flamepads (four bowls that hang in the air 8 units out); built box 15.9; three parts with a tiled brick texture bake black"
     },
     "bld_dreadclaw": {
       "source": "bld_dreadclaw",
       "idle": [],
       "height": 8,
+      "stages": {"build": "build", "study": "study"},
       "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
     }
   },

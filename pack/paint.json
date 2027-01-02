@@ -1,4 +1,5 @@
 {
   "buildings": {"iron": 0, "slate": 0, "gore": 0, "stone": 0, "block": 0, "sooty": 0, "court": 0, "chip": 0, "hide": 1, "gold": 2, "oldgold": 2},
-  "only": {"bld_warpgate": {"stone": null}}
+  "only": {"bld_warpgate": {"stone": null}},
+  "work": {"fire": "#ff6a28"}
 }
