@@ -19,7 +19,7 @@
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>二個分隊を輸送できる</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>武装が貧弱</indent>",
   "Raptors": "ラプター",
   "Jump Infantry": "跳躍歩兵",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can jump over obstacles</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>障害物を飛び越えられる</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>障害物を飛び越えられる</indent>",
   "Raptor Champion: Power Sword and Hand Flamer": "チャンピオン：パワーソード/ハンドフレイマー",
   "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus light armour</indent>\n• <indent=3%>Deals area damage</indent>": "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ライトアーマーにきわめて有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>",
   "Raptor Champion: Power Maul and Plasma Pistol": "チャンピオン：パワーモール/プラズマピストル",
@@ -73,10 +73,16 @@
   "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマキャノン：オーバーチャージ</b></indent>",
   "Sonic Infantry": "音響歩兵",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵を鈍らせ、弱体化</indent>\n• <indent=3%>移動中は射撃できない</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵を鈍らせ、弱体化</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>逃げる敵に強い</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>\n• <indent=3%>カルティストを呼び寄せられる</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>",
+  "Anti-Tank Infantry": "対アーマー歩兵",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>機動力が高い</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>機動力が低い</indent>",
   "Frag Launcher": "フラグランチャー",
   "Terminator Muster": "ターミネイター召集",
   "Plasma Cannon: Overcharge": "プラズマキャノン：オーバーチャージ",
@@ -624,10 +630,6 @@
    "575b0a89",
    "ケイオス・ドレッドノート"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "575b0a89",
    "ケイオス・ドレッドノート"
@@ -700,17 +702,9 @@
    "22bb0c54",
    "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",

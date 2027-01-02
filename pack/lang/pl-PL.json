@@ -19,7 +19,7 @@
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Przewozi dwa oddziały</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Lekkie uzbrojenie</indent>",
   "Raptors": "Raptorzy",
   "Jump Infantry": "Piechota Skoczna",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can jump over obstacles</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Jumps over obstacles</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>",
   "Raptor Champion: Power Sword and Hand Flamer": "Czempion: Miecz Wspomagany/Ręczny Miotacz Ognia",
   "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus light armour</indent>\n• <indent=3%>Deals area damage</indent>": "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Wyjątkowa skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Obrażenia obszarowe</indent>",
   "Raptor Champion: Power Maul and Plasma Pistol": "Czempion: Buława Wspomagana/Pistolet Plazmowy",
@@ -73,10 +73,16 @@
   "Increases damage dealt by the Commander.": "Zwiększa obrażenia zadawane przez Dowódcę.",
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Działo Plazmowe: Przeciążenie</b></indent>",
   "Sonic Infantry": "Piechota Dźwiękowa",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Spowalnia, osłabia</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Leczy ciężkie rany</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Spowalnia, osłabia</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Leczy ciężkie rany</indent>",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Zabija uciekających</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wzmacnia swoich</indent>\n• <indent=3%>Może przywoływać Kultystów</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>",
+  "Anti-Tank Infantry": "Piechota na pancerz",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Nie do powstrzymania</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Can launch grenades</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
+  "• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Low mobility</indent>": "• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>",
   "Frag Launcher": "Wyrzutnia Odłamkowa",
   "Terminator Muster": "Zaciąg Terminatorów",
   "Plasma Cannon: Overcharge": "Działo Plazmowe: Przeciążenie",
@@ -596,10 +602,6 @@
    "f7486c99",
    "Piechota do zwarcia"
   ],
-  "unit_spm_asintjumppack_jump_description": [
-   "497dbcdd",
-   "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Pokonuje przeszkody</indent>"
-  ],
   "unit_spm_asintjumppack_jump_name": [
    "e2b0d0db",
    "Berserkerzy Khorne'a"
@@ -636,10 +638,6 @@
    "838bc293",
    "Maszyna Krocząca"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "575b0a89",
    "Drednot Chaosu"
@@ -671,10 +669,6 @@
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Spustoszyciele"
-  ],
-  "unit_spm_eradic_meltarifle_default_role": [
-   "f7c288c1",
-   "Piechota na pancerz"
   ],
   "unit_spm_gladiator_reaper_default_description": [
    "8bca0371",
@@ -728,10 +722,6 @@
    "b41da2c0",
    "Kroczący na piechotę"
   ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>"
-  ],
   "unit_spm_invictor_twinautocannon_name": [
    "9e252d77",
    "Plugawiciel"
@@ -760,17 +750,9 @@
    "22bb0c54",
    "• <indent=3%>Nie do powstrzymania</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
-  "unit_spm_repulsorexec_lasdestroyer_description": [
-   "ceaf2784",
-   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
-  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider Chaosu"
-  ],
-  "unit_spm_repulsorexec_plasmainci_default_description": [
-   "ceaf2784",
-   "• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wystrzeliwuje granaty</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -799,10 +781,6 @@
   "unit_spm_termcptuniq_hammer_name": [
    "85ffd5c4",
    "Lord Chaosu"
-  ],
-  "unit_spm_terminator_stormbolter_default_description": [
-   "8f5c7abb",
-   "• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Niska mobilność</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "fe0e1943",
