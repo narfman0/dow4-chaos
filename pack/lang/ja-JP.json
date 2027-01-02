@@ -32,7 +32,7 @@
   "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>歩兵に有効</indent>",
   "The Fourfold": "四重なるもの",
   "Avatar": "アヴァター",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>敵集団をまとめて攻撃する</indent>\n• <indent=3%>建造物を打ち壊す</indent>\n• <indent=3%>動きが遅く、退却できない</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>敵集団をまとめて攻撃</indent>\n• <indent=3%>建造物を打ち壊す</indent>\n• <indent=3%>動きが遅く退却不可</indent>",
   "Altar of the Four": "四大神の祭壇",
   "Sacrifice": "生贄",
   "Right-click sends infantry in, for good. When full, The Fourfold comes after 30 s. If it falls before that, all is lost.": "右クリックで歩兵を送り込む。歩兵は二度と戻らない。満員になると30秒後に四重なるものが現れる。その前に破壊されると、すべてが失われる",
@@ -73,10 +73,10 @@
   "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマキャノン：オーバーチャージ</b></indent>",
   "Sonic Infantry": "音響歩兵",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵の動きを鈍らせ、弱体化させる</indent>\n• <indent=3%>移動中は射撃できない</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵を鈍らせ、弱体化</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>深手を負うと回復する</indent>",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>逃げる敵に強い</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方ユニットを強化する</indent>\n• <indent=3%>カルティストを呼び寄せられる</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>\n• <indent=3%>カルティストを呼び寄せられる</indent>",
   "Frag Launcher": "フラグランチャー",
   "Terminator Muster": "ターミネイター召集",
   "Plasma Cannon: Overcharge": "プラズマキャノン：オーバーチャージ",
@@ -478,7 +478,7 @@
   ],
   "res_spm_startingunits_armor_1_description": [
    "97bbcd0c",
-   "以下のユニットのアーマーが強化される\n• <indent=3%>カルティスト</indent>\n• <indent=3%>ケイオス・スペースマリーン</indent>"
+   "以下のユニットのアーマーが強化される\n• <indent=3%>カルティスト</indent>\n• <indent=3%>ケイオスマリーン</indent>"
   ],
   "res_spm_tank_invulsave_1_description": [
    "02a66c48",
@@ -584,6 +584,10 @@
    "c0c9cb6a",
    "ケイオス・スペースマリーンのベテラン度"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>ジャンプパック装備可</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "e2b0d0db",
    "コーン・バーザーカー"
@@ -596,17 +600,33 @@
    "6e927b1e",
    "ポゼッスドマリーン"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近接歩兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "63570445",
    "イコンベアラー"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>強力な異能者</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "d6387318",
    "ソーサラー"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "575b0a89",
    "ケイオス・ドレッドノート"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "575b0a89",
@@ -628,6 +648,10 @@
    "873169ef",
    "ノイズマリーン"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "ハヴォック"
@@ -635,6 +659,10 @@
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "ケイオス・プレデター"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が高い</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
@@ -646,11 +674,11 @@
   ],
   "unit_spm_intercessor_auxgrenade_name": [
    "714690d3",
-   "ケイオス・スペースマリーン"
+   "ケイオスマリーン"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "714690d3",
-   "ケイオス・スペースマリーン"
+   "ケイオスマリーン"
   ],
   "unit_spm_invictor_incendium_default_name": [
    "9e252d77",
@@ -668,21 +696,45 @@
    "2f9db5c9",
    "アスパイアリング・チャンピオン"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
    "ケイオス・ランドレイダー"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "85ffd5c4",
    "ケイオス・ロード"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "85ffd5c4",
    "ケイオス・ロード"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
   ],
   "unit_spm_termcptuniq_hammer_name": [
    "85ffd5c4",

@@ -584,6 +584,10 @@
    "c0c9cb6a",
    "混沌星际战士老兵等级"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>近战效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可装备跳跃背包</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "e2b0d0db",
    "恐虐狂战士"
@@ -595,6 +599,10 @@
   "unit_spm_bladeguard_default_name": [
    "6e927b1e",
    "附魔战士"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近战步兵"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "63570445",

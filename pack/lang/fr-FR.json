@@ -16,23 +16,23 @@
   "Won by killing and by taking ground in the sight of the gods.": "S'obtient en tuant et en prenant du terrain sous le regard des dieux.",
   "Chaos Rhino": "Rhino du Chaos",
   "Transport": "Transport",
-  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Transporte deux escouades</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Armement léger</indent>",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Porte deux escouades</indent>\n• <indent=3%>Grande mobilité</indent>\n• <indent=3%>Armement léger</indent>",
   "Raptors": "Raptors",
   "Jump Infantry": "Infanterie à réacteurs",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can jump over obstacles</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Peut sauter par-dessus les obstacles</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can jump over obstacles</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Saute les obstacles</indent>",
   "Raptor Champion: Power Sword and Hand Flamer": "Champion : Épée énergétique/Lance-flammes léger",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus light armour</indent>\n• <indent=3%>Deals area damage</indent>": "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Excels versus light armour</indent>\n• <indent=3%>Deals area damage</indent>": "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Excelle contre les armures légères</indent>\n• <indent=3%>Dégâts de zone</indent>",
   "Raptor Champion: Power Maul and Plasma Pistol": "Champion : Masse énergétique/Pistolet à plasma",
-  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Good versus heavy armour</indent>\n\nGrants ability:\n• <indent=3%><b>Champion: Overcharged Plasma</b></indent>": "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>",
+  "• <indent=3%>Swaps weaponry for a member</indent>\n• <indent=3%>Good versus heavy armour</indent>\n\nGrants ability:\n• <indent=3%><b>Champion: Overcharged Plasma</b></indent>": "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>",
   "Combi-Bolter": "Combi-bolter",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Cadence de tir élevée</indent>\n• <indent=3%>Peu efficace contre les armures</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Cadence de tir élevée</indent>\n• <indent=3%>Peu efficace contre les armures</indent>",
   "Unfeeling March": "Marche insensible",
   "Takes less damage for a duration. Moves slower meanwhile.": "Réduit temporairement les dégâts subis, mais aussi la vitesse de déplacement.",
   "Flamer Infantry": "Infanterie lance-flammes",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Bon à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Bon contre l'infanterie</indent>",
   "The Fourfold": "Le Quadruple",
   "Avatar": "Avatar",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Frappe des groupes entiers</indent>\n• <indent=3%>Détruit les structures</indent>\n• <indent=3%>Lent, ne peut pas battre en retraite</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Frappe des groupes</indent>\n• <indent=3%>Détruit les structures</indent>\n• <indent=3%>Lent, sans retraite</indent>",
   "Altar of the Four": "Autel des Quatre",
   "Sacrifice": "Sacrifice",
   "Right-click sends infantry in, for good. When full, The Fourfold comes after 30 s. If it falls before that, all is lost.": "Un clic droit y envoie de l'infanterie, sans retour. Une fois l'autel plein, Le Quadruple arrive après 30 s. Si l'autel tombe avant, tout est perdu.",
@@ -71,12 +71,12 @@
   "Bound Daemon": "Démon lié",
   "Praise the Dark Gods": "Gloire aux Dieux Sombres",
   "Increases damage dealt by the Commander.": "Augmente les dégâts infligés par le commandant.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Canon à plasma : Surcharge</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Plasma Cannon: Overcharge</b></indent>": "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Canon à plasma : Surcharge</b></indent>",
   "Sonic Infantry": "Infanterie sonique",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Ralentit et affaiblit l'ennemi</indent>\n• <indent=3%>Ne peut pas tirer en se déplaçant</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Excelle au corps-à-corps</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Se soigne en cas de blessures graves</indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Redoutable contre les fuyards</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Renforce les unités alliées</indent>\n• <indent=3%>Peut appeler des Cultistes</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Ralentit et affaiblit</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Heals when badly hurt</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Guérit si très blessée</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to fleeing foes</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Mortel aux fuyards</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Cultists</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Renforce les alliés</indent>\n• <indent=3%>Peut appeler des Cultistes</indent>",
   "Frag Launcher": "Lanceur frag",
   "Terminator Muster": "Mobilisation de Terminators",
   "Plasma Cannon: Overcharge": "Canon à plasma : Surcharge",
@@ -294,7 +294,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "5d7ea720",
-   "• <indent=3%>Possède un combi-bolter</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
+   "• <indent=3%>Possède un combi-bolter</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "edaedb61",
@@ -584,9 +584,21 @@
    "c0c9cb6a",
    "Rang de vétéran des Space Marines du Chaos"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Réacteurs dorsaux</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "e2b0d0db",
    "Berzerks de Khorne"
+  ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Saute les obstacles</indent>"
   ],
   "unit_spm_asintjumppack_jump_name": [
    "e2b0d0db",
@@ -596,17 +608,33 @@
    "6e927b1e",
    "Possédés"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "63570445",
    "Porte-icône"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Puissant psyker</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Renforce les alliés</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "d6387318",
    "Sorcier"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Lance des grenades</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "575b0a89",
    "Dreadnought du Chaos"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Surcharge son arme</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "575b0a89",
@@ -614,7 +642,7 @@
   ],
   "unit_spm_droppod_stormbolter_description": [
    "5d7ea720",
-   "• <indent=3%>Possède un combi-bolter</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
+   "• <indent=3%>Possède un combi-bolter</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "edaedb61",
@@ -628,13 +656,29 @@
    "873169ef",
    "Noise Marines"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle contre blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "632a0879",
    "Havocs"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Infanterie anti-char"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Durabilité élevée</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "Predator du Chaos"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Durabilité élevée</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
@@ -644,17 +688,37 @@
    "49d7e7fc",
    "Cultistes"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut lancer des grenades</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "714690d3",
    "Space Marines du Chaos"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut lancer des grenades</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "714690d3",
    "Space Marines du Chaos"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Dégâts de zone</indent>\n• <indent=3%>Grande mobilité</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "9e252d77",
    "Defiler"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-infanterie"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Grande mobilité</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "9e252d77",
@@ -664,13 +728,33 @@
    "b6009a95",
    "Motards du Chaos"
   ],
+  "unit_spm_outrider_standard_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Tireur d'élite redoutable</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Invisible à distance</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "2f9db5c9",
    "Aspirant Champion"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparable en mêlée</indent>\n• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Lance des grenades</indent>\n• <indent=3%>Durabilité très élevée</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider du Chaos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Lance des grenades</indent>\n• <indent=3%>Durabilité très élevée</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -688,17 +772,21 @@
    "85ffd5c4",
    "Seigneur du Chaos"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>\n• <indent=3%>Faible mobilité</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "fe0e1943",
    "Terminators du Chaos"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "473f2f46",
@@ -714,11 +802,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "82d95089",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lanceur frag</b></indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lanceur frag</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "78a0ea89",
-   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de destructeur à plasma</b></indent>"
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de destructeur à plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "623db479",
@@ -730,7 +818,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Champion : Plasma surchargé</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "a8101391",
@@ -754,11 +842,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "ae4620df",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir mortel</b></indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir mortel</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "d941d583",
-   "• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Pistolet à feu du Warp : Surcharge</b></indent>"
+   "• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Pistolet à feu du Warp : Surcharge</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
@@ -790,7 +878,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "196c0adc",
-   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de destructeur à plasma</b></indent>"
+   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de destructeur à plasma</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "125491cd",
